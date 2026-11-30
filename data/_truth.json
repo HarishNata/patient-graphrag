@@ -1,0 +1,961 @@
+{
+ "patients": {
+  "T001": {
+   "first": "Jennifer",
+   "last": "Smith",
+   "dob": "1962-04-08",
+   "zip": "43201",
+   "in_b": true,
+   "scenario": "hidden_dx"
+  },
+  "T002": {
+   "first": "Anthony",
+   "last": "Martin",
+   "dob": "1947-01-03",
+   "zip": "43206",
+   "in_b": false,
+   "scenario": "ddi"
+  },
+  "T003": {
+   "first": "William",
+   "last": "Harris",
+   "dob": "1957-12-21",
+   "zip": "43206",
+   "in_b": true,
+   "scenario": "dup"
+  },
+  "T004": {
+   "first": "Richard",
+   "last": "Wright",
+   "dob": "1945-03-23",
+   "zip": "43214",
+   "in_b": true,
+   "scenario": "ddi"
+  },
+  "T005": {
+   "first": "James",
+   "last": "King",
+   "dob": "1966-02-03",
+   "zip": "43201",
+   "in_b": true,
+   "scenario": "dup"
+  },
+  "T006": {
+   "first": "Samantha",
+   "last": "Anderson",
+   "dob": "1947-12-15",
+   "zip": "43203",
+   "in_b": false,
+   "scenario": "adherence"
+  },
+  "T007": {
+   "first": "Patricia",
+   "last": "Scott",
+   "dob": "1985-10-28",
+   "zip": "43223",
+   "in_b": false,
+   "scenario": "food"
+  },
+  "T008": {
+   "first": "Robert",
+   "last": "Walker",
+   "dob": "1959-05-03",
+   "zip": "43201",
+   "in_b": true,
+   "scenario": "hidden_dx"
+  },
+  "T009": {
+   "first": "Christopher",
+   "last": "Robinson",
+   "dob": "1968-03-12",
+   "zip": "43206",
+   "in_b": true,
+   "scenario": "dup"
+  },
+  "T010": {
+   "first": "Elizabeth",
+   "last": "Lewis",
+   "dob": "1985-03-18",
+   "zip": "43206",
+   "in_b": true,
+   "scenario": "ddi"
+  },
+  "T011": {
+   "first": "Richard",
+   "last": "Adams",
+   "dob": "1985-12-18",
+   "zip": "43214",
+   "in_b": true,
+   "scenario": "allergy"
+  },
+  "T012": {
+   "first": "Robert",
+   "last": "Wright",
+   "dob": "1965-07-09",
+   "zip": "43207",
+   "in_b": true,
+   "scenario": "food"
+  },
+  "T013": {
+   "first": "Barbara",
+   "last": "Jackson",
+   "dob": "1974-03-09",
+   "zip": "43205",
+   "in_b": false,
+   "scenario": "food"
+  },
+  "T014": {
+   "first": "Anthony",
+   "last": "Jackson",
+   "dob": "1968-04-05",
+   "zip": "43201",
+   "in_b": true,
+   "scenario": "dup"
+  },
+  "T015": {
+   "first": "Michael",
+   "last": "Robinson",
+   "dob": "1955-11-14",
+   "zip": "43220",
+   "in_b": true,
+   "scenario": "allergy"
+  },
+  "T016": {
+   "first": "Christopher",
+   "last": "White",
+   "dob": "1961-09-28",
+   "zip": "43201",
+   "in_b": true,
+   "scenario": "ddi"
+  },
+  "T017": {
+   "first": "Thomas",
+   "last": "Brown",
+   "dob": "1963-07-06",
+   "zip": "43201",
+   "in_b": true,
+   "scenario": "allergy"
+  },
+  "T018": {
+   "first": "Katherine",
+   "last": "White",
+   "dob": "1951-11-10",
+   "zip": "43223",
+   "in_b": true,
+   "scenario": "adherence"
+  },
+  "T019": {
+   "first": "Jessica",
+   "last": "King",
+   "dob": "1978-01-20",
+   "zip": "43220",
+   "in_b": true,
+   "scenario": "hidden_dx"
+  },
+  "T020": {
+   "first": "Deborah",
+   "last": "Baker",
+   "dob": "1964-04-02",
+   "zip": "43223",
+   "in_b": true,
+   "scenario": "food"
+  },
+  "T021": {
+   "first": "Barbara",
+   "last": "Scott",
+   "dob": "1949-09-25",
+   "zip": "43211",
+   "in_b": true,
+   "scenario": "adherence"
+  },
+  "T022": {
+   "first": "Katherine",
+   "last": "Anderson",
+   "dob": "1978-10-14",
+   "zip": "43221",
+   "in_b": true,
+   "scenario": "hidden_dx"
+  },
+  "T023": {
+   "first": "Joseph",
+   "last": "Walker",
+   "dob": "1968-08-17",
+   "zip": "43201",
+   "in_b": true,
+   "scenario": "ddi"
+  },
+  "T024": {
+   "first": "Elizabeth",
+   "last": "Thomas",
+   "dob": "1946-10-18",
+   "zip": "43211",
+   "in_b": true,
+   "scenario": "adherence"
+  },
+  "T025": {
+   "first": "Elizabeth",
+   "last": "Young",
+   "dob": "1985-01-08",
+   "zip": "43201",
+   "in_b": true,
+   "scenario": "allergy"
+  },
+  "T026": {
+   "first": "Daniel",
+   "last": "Wilson",
+   "dob": "1962-11-16",
+   "zip": "43221",
+   "in_b": false,
+   "scenario": "dup"
+  },
+  "T027": {
+   "first": "Anthony",
+   "last": "Thompson",
+   "dob": "1960-08-26",
+   "zip": "43206",
+   "in_b": true,
+   "scenario": "hidden_dx"
+  },
+  "T028": {
+   "first": "Susan",
+   "last": "Moore",
+   "dob": "1972-07-15",
+   "zip": "43205",
+   "in_b": true,
+   "scenario": "adherence"
+  },
+  "T029": {
+   "first": "Thomas",
+   "last": "Wright",
+   "dob": "1951-04-07",
+   "zip": "43207",
+   "in_b": false,
+   "scenario": "food"
+  },
+  "T030": {
+   "first": "Susan",
+   "last": "Miller",
+   "dob": "1962-08-08",
+   "zip": "43220",
+   "in_b": false,
+   "scenario": "allergy"
+  },
+  "T031": {
+   "first": "Jessica",
+   "last": "Scott",
+   "dob": "1945-02-25",
+   "zip": "43206",
+   "in_b": true,
+   "scenario": null
+  },
+  "T032": {
+   "first": "Barbara",
+   "last": "Davis",
+   "dob": "1970-01-06",
+   "zip": "43201",
+   "in_b": true,
+   "scenario": null
+  },
+  "T033": {
+   "first": "Christopher",
+   "last": "Taylor",
+   "dob": "1972-12-24",
+   "zip": "43206",
+   "in_b": false,
+   "scenario": null
+  },
+  "T034": {
+   "first": "James",
+   "last": "Johnson",
+   "dob": "1982-12-18",
+   "zip": "43214",
+   "in_b": true,
+   "scenario": null
+  },
+  "T035": {
+   "first": "Daniel",
+   "last": "Adams",
+   "dob": "1978-03-02",
+   "zip": "43206",
+   "in_b": true,
+   "scenario": null
+  },
+  "T036": {
+   "first": "Elizabeth",
+   "last": "Walker",
+   "dob": "1960-07-04",
+   "zip": "43221",
+   "in_b": true,
+   "scenario": null
+  },
+  "T037": {
+   "first": "Elizabeth",
+   "last": "Martin",
+   "dob": "1982-10-17",
+   "zip": "43214",
+   "in_b": true,
+   "scenario": null
+  },
+  "T038": {
+   "first": "Thomas",
+   "last": "Wilson",
+   "dob": "1961-07-05",
+   "zip": "43220",
+   "in_b": true,
+   "scenario": null
+  },
+  "T039": {
+   "first": "William",
+   "last": "Lee",
+   "dob": "1984-10-04",
+   "zip": "43221",
+   "in_b": true,
+   "scenario": null
+  },
+  "T040": {
+   "first": "Richard",
+   "last": "Jones",
+   "dob": "1967-02-08",
+   "zip": "43214",
+   "in_b": true,
+   "scenario": null
+  }
+ },
+ "issues": [
+  {
+   "patient": "T001",
+   "type": "hidden_dx",
+   "key": [
+    "Chronic kidney disease",
+    "ibuprofen"
+   ],
+   "evidence": [
+    "B-00017",
+    "A-00032"
+   ],
+   "note": "CKD recorded elsewhere; System A prescribes an NSAID"
+  },
+  {
+   "patient": "T002",
+   "type": "ddi",
+   "key": [
+    "clarithromycin",
+    "simvastatin"
+   ],
+   "evidence": [
+    "A-00058",
+    "C-00059"
+   ],
+   "note": "simvastatin (System A) + clarithromycin (other prescriber)"
+  },
+  {
+   "patient": "T003",
+   "type": "dup",
+   "key": [
+    "enalapril",
+    "lisinopril"
+   ],
+   "evidence": [
+    "A-00081",
+    "B-00033"
+   ],
+   "note": "two ACE inhibitors from two prescribers"
+  },
+  {
+   "patient": "T004",
+   "type": "ddi",
+   "key": [
+    "sertraline",
+    "tramadol"
+   ],
+   "evidence": [
+    "A-00105",
+    "B-00048"
+   ],
+   "note": "sertraline (System A) + tramadol (other prescriber)"
+  },
+  {
+   "patient": "T005",
+   "type": "dup",
+   "key": [
+    "enalapril",
+    "lisinopril"
+   ],
+   "evidence": [
+    "A-00126",
+    "B-00067"
+   ],
+   "note": "two ACE inhibitors from two prescribers"
+  },
+  {
+   "patient": "T006",
+   "type": "adherence",
+   "key": [
+    "metformin"
+   ],
+   "evidence": [
+    "A-00152",
+    "C-00181",
+    "C-00176",
+    "C-00177",
+    "C-00178",
+    "C-00179",
+    "C-00180"
+   ],
+   "note": "metformin refilled late; transport barrier recorded elsewhere"
+  },
+  {
+   "patient": "T007",
+   "type": "food",
+   "key": [
+    "Food insecurity",
+    "Type 2 diabetes"
+   ],
+   "evidence": [
+    "A-00187",
+    "A-00190",
+    "C-00216"
+   ],
+   "note": "worsening HbA1c with food insecurity recorded elsewhere"
+  },
+  {
+   "patient": "T008",
+   "type": "hidden_dx",
+   "key": [
+    "Chronic kidney disease",
+    "ibuprofen"
+   ],
+   "evidence": [
+    "B-00092",
+    "A-00214"
+   ],
+   "note": "CKD recorded elsewhere; System A prescribes an NSAID"
+  },
+  {
+   "patient": "T009",
+   "type": "dup",
+   "key": [
+    "enalapril",
+    "lisinopril"
+   ],
+   "evidence": [
+    "A-00246",
+    "B-00114"
+   ],
+   "note": "two ACE inhibitors from two prescribers"
+  },
+  {
+   "patient": "T010",
+   "type": "ddi",
+   "key": [
+    "ibuprofen",
+    "warfarin"
+   ],
+   "evidence": [
+    "A-00280",
+    "B-00138"
+   ],
+   "note": "warfarin (System A) + ibuprofen (other prescriber)"
+  },
+  {
+   "patient": "T011",
+   "type": "allergy",
+   "key": [
+    "amoxicillin",
+    "penicillin"
+   ],
+   "evidence": [
+    "A-00309",
+    "B-00159"
+   ],
+   "note": "penicillin allergy known only to System A"
+  },
+  {
+   "patient": "T012",
+   "type": "food",
+   "key": [
+    "Food insecurity",
+    "Type 2 diabetes"
+   ],
+   "evidence": [
+    "A-00337",
+    "B-00181",
+    "B-00182"
+   ],
+   "note": "worsening HbA1c with food insecurity recorded elsewhere"
+  },
+  {
+   "patient": "T013",
+   "type": "food",
+   "key": [
+    "Food insecurity",
+    "Type 2 diabetes"
+   ],
+   "evidence": [
+    "A-00365",
+    "A-00368",
+    "C-00400"
+   ],
+   "note": "worsening HbA1c with food insecurity recorded elsewhere"
+  },
+  {
+   "patient": "T014",
+   "type": "dup",
+   "key": [
+    "enalapril",
+    "lisinopril"
+   ],
+   "evidence": [
+    "A-00394",
+    "B-00202"
+   ],
+   "note": "two ACE inhibitors from two prescribers"
+  },
+  {
+   "patient": "T015",
+   "type": "allergy",
+   "key": [
+    "amoxicillin",
+    "penicillin"
+   ],
+   "evidence": [
+    "A-00420",
+    "B-00226"
+   ],
+   "note": "penicillin allergy known only to System A"
+  },
+  {
+   "patient": "T016",
+   "type": "ddi",
+   "key": [
+    "lisinopril",
+    "spironolactone"
+   ],
+   "evidence": [
+    "A-00452",
+    "B-00250"
+   ],
+   "note": "lisinopril (System A) + spironolactone (other prescriber)"
+  },
+  {
+   "patient": "T017",
+   "type": "allergy",
+   "key": [
+    "amoxicillin",
+    "penicillin"
+   ],
+   "evidence": [
+    "A-00481",
+    "B-00267"
+   ],
+   "note": "penicillin allergy known only to System A"
+  },
+  {
+   "patient": "T018",
+   "type": "adherence",
+   "key": [
+    "metformin"
+   ],
+   "evidence": [
+    "A-00513",
+    "B-00288",
+    "C-00534",
+    "C-00535",
+    "C-00536",
+    "C-00537"
+   ],
+   "note": "metformin refilled late; transport barrier recorded elsewhere"
+  },
+  {
+   "patient": "T019",
+   "type": "hidden_dx",
+   "key": [
+    "Chronic kidney disease",
+    "ibuprofen"
+   ],
+   "evidence": [
+    "B-00312",
+    "A-00544"
+   ],
+   "note": "CKD recorded elsewhere; System A prescribes an NSAID"
+  },
+  {
+   "patient": "T020",
+   "type": "food",
+   "key": [
+    "Food insecurity",
+    "Type 2 diabetes"
+   ],
+   "evidence": [
+    "A-00568",
+    "B-00332",
+    "B-00333"
+   ],
+   "note": "worsening HbA1c with food insecurity recorded elsewhere"
+  },
+  {
+   "patient": "T021",
+   "type": "adherence",
+   "key": [
+    "metformin"
+   ],
+   "evidence": [
+    "A-00602",
+    "B-00352",
+    "C-00610",
+    "C-00611",
+    "C-00612",
+    "C-00613",
+    "C-00614"
+   ],
+   "note": "metformin refilled late; transport barrier recorded elsewhere"
+  },
+  {
+   "patient": "T022",
+   "type": "hidden_dx",
+   "key": [
+    "Chronic kidney disease",
+    "ibuprofen"
+   ],
+   "evidence": [
+    "B-00376",
+    "A-00625"
+   ],
+   "note": "CKD recorded elsewhere; System A prescribes an NSAID"
+  },
+  {
+   "patient": "T023",
+   "type": "ddi",
+   "key": [
+    "lisinopril",
+    "spironolactone"
+   ],
+   "evidence": [
+    "A-00655",
+    "B-00396"
+   ],
+   "note": "lisinopril (System A) + spironolactone (other prescriber)"
+  },
+  {
+   "patient": "T024",
+   "type": "adherence",
+   "key": [
+    "metformin"
+   ],
+   "evidence": [
+    "A-00688",
+    "B-00415",
+    "C-00688",
+    "C-00689",
+    "C-00690",
+    "C-00691",
+    "C-00692"
+   ],
+   "note": "metformin refilled late; transport barrier recorded elsewhere"
+  },
+  {
+   "patient": "T025",
+   "type": "allergy",
+   "key": [
+    "amoxicillin",
+    "penicillin"
+   ],
+   "evidence": [
+    "A-00719",
+    "B-00435"
+   ],
+   "note": "penicillin allergy known only to System A"
+  },
+  {
+   "patient": "T026",
+   "type": "dup",
+   "key": [
+    "enalapril",
+    "lisinopril"
+   ],
+   "evidence": [
+    "A-00741",
+    "C-00742"
+   ],
+   "note": "two ACE inhibitors from two prescribers"
+  },
+  {
+   "patient": "T027",
+   "type": "hidden_dx",
+   "key": [
+    "Chronic kidney disease",
+    "ibuprofen"
+   ],
+   "evidence": [
+    "B-00461",
+    "A-00773"
+   ],
+   "note": "CKD recorded elsewhere; System A prescribes an NSAID"
+  },
+  {
+   "patient": "T028",
+   "type": "adherence",
+   "key": [
+    "metformin"
+   ],
+   "evidence": [
+    "A-00805",
+    "B-00486",
+    "C-00794",
+    "C-00795",
+    "C-00796",
+    "C-00797",
+    "C-00798"
+   ],
+   "note": "metformin refilled late; transport barrier recorded elsewhere"
+  },
+  {
+   "patient": "T029",
+   "type": "food",
+   "key": [
+    "Food insecurity",
+    "Type 2 diabetes"
+   ],
+   "evidence": [
+    "A-00840",
+    "A-00843",
+    "C-00832"
+   ],
+   "note": "worsening HbA1c with food insecurity recorded elsewhere"
+  },
+  {
+   "patient": "T030",
+   "type": "allergy",
+   "key": [
+    "amoxicillin",
+    "penicillin"
+   ],
+   "evidence": [
+    "A-00873",
+    "C-00856"
+   ],
+   "note": "penicillin allergy known only to System A"
+  }
+ ],
+ "decoys": [
+  "D-T001-age",
+  "D-T002-age",
+  "D-T003-age",
+  "D-T001-twin",
+  "D-T008-twin"
+ ],
+ "source_ids": {
+  "T001": {
+   "A": "A-00001",
+   "B": "B-00001",
+   "C": "C-00001"
+  },
+  "T002": {
+   "A": "A-00033",
+   "C": "C-00035"
+  },
+  "T003": {
+   "A": "A-00060",
+   "B": "B-00019",
+   "C": "C-00066"
+  },
+  "T004": {
+   "A": "A-00082",
+   "B": "B-00034",
+   "C": "C-00096"
+  },
+  "T005": {
+   "A": "A-00107",
+   "B": "B-00049",
+   "C": "C-00134"
+  },
+  "T006": {
+   "A": "A-00127",
+   "C": "C-00162"
+  },
+  "T007": {
+   "A": "A-00154",
+   "C": "C-00182"
+  },
+  "T008": {
+   "A": "A-00191",
+   "B": "B-00068",
+   "C": "C-00217"
+  },
+  "T009": {
+   "A": "A-00215",
+   "B": "B-00094",
+   "C": "C-00250"
+  },
+  "T010": {
+   "A": "A-00247",
+   "B": "B-00115",
+   "C": "C-00288"
+  },
+  "T011": {
+   "A": "A-00282",
+   "B": "B-00139",
+   "C": "C-00327"
+  },
+  "T012": {
+   "A": "A-00310",
+   "B": "B-00160",
+   "C": "C-00344"
+  },
+  "T013": {
+   "A": "A-00340",
+   "C": "C-00378"
+  },
+  "T014": {
+   "A": "A-00369",
+   "B": "B-00183",
+   "C": "C-00401"
+  },
+  "T015": {
+   "A": "A-00395",
+   "B": "B-00203",
+   "C": "C-00433"
+  },
+  "T016": {
+   "A": "A-00421",
+   "B": "B-00227",
+   "C": "C-00451"
+  },
+  "T017": {
+   "A": "A-00454",
+   "B": "B-00251",
+   "C": "C-00493"
+  },
+  "T018": {
+   "A": "A-00482",
+   "B": "B-00268",
+   "C": "C-00510"
+  },
+  "T019": {
+   "A": "A-00515",
+   "B": "B-00289",
+   "C": "C-00538"
+  },
+  "T020": {
+   "A": "A-00545",
+   "B": "B-00314",
+   "C": "C-00570"
+  },
+  "T021": {
+   "A": "A-00571",
+   "B": "B-00334",
+   "C": "C-00595"
+  },
+  "T022": {
+   "A": "A-00604",
+   "B": "B-00353",
+   "C": "C-00615"
+  },
+  "T023": {
+   "A": "A-00626",
+   "B": "B-00378",
+   "C": "C-00638"
+  },
+  "T024": {
+   "A": "A-00657",
+   "B": "B-00397",
+   "C": "C-00675"
+  },
+  "T025": {
+   "A": "A-00690",
+   "B": "B-00416",
+   "C": "C-00693"
+  },
+  "T026": {
+   "A": "A-00720",
+   "C": "C-00719"
+  },
+  "T027": {
+   "A": "A-00742",
+   "B": "B-00436",
+   "C": "C-00747"
+  },
+  "T028": {
+   "A": "A-00774",
+   "B": "B-00463",
+   "C": "C-00770"
+  },
+  "T029": {
+   "A": "A-00807",
+   "C": "C-00799"
+  },
+  "T030": {
+   "A": "A-00844",
+   "C": "C-00833"
+  },
+  "T031": {
+   "A": "A-00874",
+   "B": "B-00487",
+   "C": "C-00860"
+  },
+  "T032": {
+   "A": "A-00897",
+   "B": "B-00512",
+   "C": "C-00873"
+  },
+  "T033": {
+   "A": "A-00922",
+   "C": "C-00896"
+  },
+  "T034": {
+   "A": "A-00953",
+   "B": "B-00538",
+   "C": "C-00921"
+  },
+  "T035": {
+   "A": "A-00980",
+   "B": "B-00559",
+   "C": "C-00935"
+  },
+  "T036": {
+   "A": "A-01011",
+   "B": "B-00582",
+   "C": "C-00948"
+  },
+  "T037": {
+   "A": "A-01032",
+   "B": "B-00607",
+   "C": "C-00971"
+  },
+  "T038": {
+   "A": "A-01061",
+   "B": "B-00627",
+   "C": "C-00985"
+  },
+  "T039": {
+   "A": "A-01088",
+   "B": "B-00644",
+   "C": "C-01007"
+  },
+  "T040": {
+   "A": "A-01111",
+   "B": "B-00669",
+   "C": "C-01019"
+  },
+  "D-T001-age": {
+   "B": "B-00692",
+   "C": "C-01033"
+  },
+  "D-T002-age": {
+   "B": "B-00709",
+   "C": "C-01052"
+  },
+  "D-T003-age": {
+   "B": "B-00720",
+   "C": "C-01072"
+  },
+  "D-T001-twin": {
+   "B": "B-00737",
+   "C": "C-01092"
+  },
+  "D-T008-twin": {
+   "B": "B-00756",
+   "C": "C-01113"
+  }
+ }
+}

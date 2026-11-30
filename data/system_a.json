@@ -1,0 +1,8655 @@
+[
+ {
+  "resourceType": "Patient",
+  "name": "Jennifer Smith",
+  "birthDate": "1962-04-08",
+  "gender": "M",
+  "zip": "43201",
+  "phone": "614-555-9935",
+  "mrn": "A1852264",
+  "id": "A-00001"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00001",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-02-05",
+  "status": "active",
+  "id": "A-00002"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00001",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-02-15",
+  "id": "A-00003"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00001",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-09",
+  "status": "active",
+  "id": "A-00004"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00001",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-01-03",
+  "id": "A-00005"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00001",
+  "code": "Blood pressure",
+  "value": "121/75 mmHg",
+  "date": "2026-03-25",
+  "id": "A-00006"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00001",
+  "type": "office visit",
+  "date": "2026-07-31",
+  "id": "A-00007"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00001",
+  "code": "Blood pressure",
+  "value": "113/73 mmHg",
+  "date": "2026-06-20",
+  "id": "A-00008"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00001",
+  "type": "telehealth",
+  "date": "2026-05-08",
+  "id": "A-00009"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00001",
+  "code": "Blood pressure",
+  "value": "129/73 mmHg",
+  "date": "2026-02-25",
+  "id": "A-00010"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00001",
+  "type": "telehealth",
+  "date": "2026-01-20",
+  "id": "A-00011"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00001",
+  "code": "Blood pressure",
+  "value": "142/75 mmHg",
+  "date": "2026-04-13",
+  "id": "A-00012"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00001",
+  "type": "telehealth",
+  "date": "2026-06-29",
+  "id": "A-00013"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00001",
+  "code": "Blood pressure",
+  "value": "131/75 mmHg",
+  "date": "2026-04-25",
+  "id": "A-00014"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00001",
+  "type": "office visit",
+  "date": "2026-04-09",
+  "id": "A-00015"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00001",
+  "code": "Blood pressure",
+  "value": "137/78 mmHg",
+  "date": "2026-05-23",
+  "id": "A-00016"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00001",
+  "type": "office visit",
+  "date": "2026-05-23",
+  "id": "A-00017"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00001",
+  "code": "Blood pressure",
+  "value": "134/88 mmHg",
+  "date": "2026-09-18",
+  "id": "A-00018"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00001",
+  "type": "telehealth",
+  "date": "2026-10-02",
+  "id": "A-00019"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00001",
+  "code": "Blood pressure",
+  "value": "133/68 mmHg",
+  "date": "2026-03-01",
+  "id": "A-00020"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00001",
+  "type": "telehealth",
+  "date": "2026-04-02",
+  "id": "A-00021"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00001",
+  "code": "Blood pressure",
+  "value": "128/69 mmHg",
+  "date": "2026-02-25",
+  "id": "A-00022"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00001",
+  "type": "lab visit",
+  "date": "2026-08-11",
+  "id": "A-00023"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00001",
+  "code": "Blood pressure",
+  "value": "134/91 mmHg",
+  "date": "2026-06-10",
+  "id": "A-00024"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00001",
+  "type": "telehealth",
+  "date": "2026-09-19",
+  "id": "A-00025"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00001",
+  "code": "Blood pressure",
+  "value": "119/80 mmHg",
+  "date": "2026-10-23",
+  "id": "A-00026"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00001",
+  "type": "office visit",
+  "date": "2026-05-11",
+  "id": "A-00027"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00001",
+  "code": "Blood pressure",
+  "value": "114/90 mmHg",
+  "date": "2026-08-12",
+  "id": "A-00028"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00001",
+  "type": "office visit",
+  "date": "2026-09-24",
+  "id": "A-00029"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00001",
+  "code": "Blood pressure",
+  "value": "146/89 mmHg",
+  "date": "2026-04-11",
+  "id": "A-00030"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00001",
+  "type": "telehealth",
+  "date": "2026-08-09",
+  "id": "A-00031"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00001",
+  "medication": "ibuprofen 600 mg",
+  "authoredOn": "2026-01-19",
+  "status": "active",
+  "id": "A-00032"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Anthony Martin",
+  "birthDate": "1947-01-03",
+  "gender": "M",
+  "zip": "43206",
+  "phone": "614-555-9279",
+  "mrn": "A3472189",
+  "id": "A-00033"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00033",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-16",
+  "status": "active",
+  "id": "A-00034"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00033",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-01-31",
+  "id": "A-00035"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00033",
+  "code": "Blood pressure",
+  "value": "137/75 mmHg",
+  "date": "2026-03-17",
+  "id": "A-00036"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00033",
+  "type": "lab visit",
+  "date": "2026-01-03",
+  "id": "A-00037"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00033",
+  "code": "Blood pressure",
+  "value": "118/92 mmHg",
+  "date": "2026-08-06",
+  "id": "A-00038"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00033",
+  "type": "office visit",
+  "date": "2026-04-01",
+  "id": "A-00039"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00033",
+  "code": "Blood pressure",
+  "value": "145/82 mmHg",
+  "date": "2026-01-26",
+  "id": "A-00040"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00033",
+  "type": "lab visit",
+  "date": "2026-05-08",
+  "id": "A-00041"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00033",
+  "code": "Blood pressure",
+  "value": "119/82 mmHg",
+  "date": "2026-03-10",
+  "id": "A-00042"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00033",
+  "type": "telehealth",
+  "date": "2026-09-29",
+  "id": "A-00043"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00033",
+  "code": "Blood pressure",
+  "value": "147/87 mmHg",
+  "date": "2026-06-12",
+  "id": "A-00044"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00033",
+  "type": "telehealth",
+  "date": "2026-09-16",
+  "id": "A-00045"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00033",
+  "code": "Blood pressure",
+  "value": "139/85 mmHg",
+  "date": "2026-08-17",
+  "id": "A-00046"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00033",
+  "type": "office visit",
+  "date": "2026-09-01",
+  "id": "A-00047"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00033",
+  "code": "Blood pressure",
+  "value": "140/76 mmHg",
+  "date": "2026-05-07",
+  "id": "A-00048"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00033",
+  "type": "lab visit",
+  "date": "2026-05-22",
+  "id": "A-00049"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00033",
+  "code": "Blood pressure",
+  "value": "145/83 mmHg",
+  "date": "2026-05-03",
+  "id": "A-00050"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00033",
+  "type": "telehealth",
+  "date": "2026-08-14",
+  "id": "A-00051"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00033",
+  "code": "Blood pressure",
+  "value": "116/90 mmHg",
+  "date": "2026-05-27",
+  "id": "A-00052"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00033",
+  "type": "office visit",
+  "date": "2026-05-20",
+  "id": "A-00053"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00033",
+  "code": "Blood pressure",
+  "value": "133/78 mmHg",
+  "date": "2026-10-04",
+  "id": "A-00054"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00033",
+  "type": "office visit",
+  "date": "2026-03-12",
+  "id": "A-00055"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00033",
+  "code": "Blood pressure",
+  "value": "121/75 mmHg",
+  "date": "2026-07-16",
+  "id": "A-00056"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00033",
+  "type": "lab visit",
+  "date": "2026-03-20",
+  "id": "A-00057"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00033",
+  "medication": "simvastatin 40 mg",
+  "authoredOn": "2026-02-04",
+  "status": "active",
+  "id": "A-00058"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00033",
+  "text": "Hyperlipidemia",
+  "code": "",
+  "recorded": "2026-01-30",
+  "id": "A-00059"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "William Harris",
+  "birthDate": "1957-12-21",
+  "gender": "F",
+  "zip": "43206",
+  "phone": "614-555-8359",
+  "mrn": "A4700025",
+  "id": "A-00060"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00060",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-02-28",
+  "status": "active",
+  "id": "A-00061"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00060",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-01-09",
+  "id": "A-00062"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00060",
+  "code": "Blood pressure",
+  "value": "141/73 mmHg",
+  "date": "2026-01-26",
+  "id": "A-00063"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00060",
+  "type": "telehealth",
+  "date": "2026-07-14",
+  "id": "A-00064"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00060",
+  "code": "Blood pressure",
+  "value": "132/74 mmHg",
+  "date": "2026-08-21",
+  "id": "A-00065"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00060",
+  "type": "telehealth",
+  "date": "2026-06-22",
+  "id": "A-00066"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00060",
+  "code": "Blood pressure",
+  "value": "136/76 mmHg",
+  "date": "2026-08-04",
+  "id": "A-00067"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00060",
+  "type": "telehealth",
+  "date": "2026-02-11",
+  "id": "A-00068"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00060",
+  "code": "Blood pressure",
+  "value": "142/68 mmHg",
+  "date": "2026-10-04",
+  "id": "A-00069"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00060",
+  "type": "office visit",
+  "date": "2026-06-29",
+  "id": "A-00070"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00060",
+  "code": "Blood pressure",
+  "value": "126/88 mmHg",
+  "date": "2026-02-05",
+  "id": "A-00071"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00060",
+  "type": "lab visit",
+  "date": "2026-01-21",
+  "id": "A-00072"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00060",
+  "code": "Blood pressure",
+  "value": "113/75 mmHg",
+  "date": "2026-04-13",
+  "id": "A-00073"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00060",
+  "type": "office visit",
+  "date": "2026-03-20",
+  "id": "A-00074"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00060",
+  "code": "Blood pressure",
+  "value": "127/72 mmHg",
+  "date": "2026-08-31",
+  "id": "A-00075"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00060",
+  "type": "lab visit",
+  "date": "2026-02-28",
+  "id": "A-00076"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00060",
+  "code": "Blood pressure",
+  "value": "148/74 mmHg",
+  "date": "2026-08-27",
+  "id": "A-00077"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00060",
+  "type": "lab visit",
+  "date": "2026-05-12",
+  "id": "A-00078"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00060",
+  "code": "Blood pressure",
+  "value": "135/73 mmHg",
+  "date": "2026-02-28",
+  "id": "A-00079"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00060",
+  "type": "office visit",
+  "date": "2026-06-09",
+  "id": "A-00080"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00060",
+  "medication": "lisinopril 20 mg",
+  "authoredOn": "2026-02-16",
+  "status": "active",
+  "id": "A-00081"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Richard Wright",
+  "birthDate": "1945-03-23",
+  "gender": "F",
+  "zip": "43214",
+  "phone": "614-555-5552",
+  "mrn": "A7358385",
+  "id": "A-00082"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00082",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-02-26",
+  "status": "active",
+  "id": "A-00083"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00082",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-02-08",
+  "id": "A-00084"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00082",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-18",
+  "status": "active",
+  "id": "A-00085"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00082",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-01-16",
+  "id": "A-00086"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00082",
+  "code": "Blood pressure",
+  "value": "131/89 mmHg",
+  "date": "2026-10-25",
+  "id": "A-00087"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00082",
+  "type": "telehealth",
+  "date": "2026-08-31",
+  "id": "A-00088"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00082",
+  "code": "Blood pressure",
+  "value": "147/84 mmHg",
+  "date": "2026-06-26",
+  "id": "A-00089"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00082",
+  "type": "telehealth",
+  "date": "2026-10-09",
+  "id": "A-00090"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00082",
+  "code": "Blood pressure",
+  "value": "133/79 mmHg",
+  "date": "2026-08-21",
+  "id": "A-00091"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00082",
+  "type": "telehealth",
+  "date": "2026-06-06",
+  "id": "A-00092"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00082",
+  "code": "Blood pressure",
+  "value": "128/75 mmHg",
+  "date": "2026-03-03",
+  "id": "A-00093"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00082",
+  "type": "lab visit",
+  "date": "2026-04-09",
+  "id": "A-00094"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00082",
+  "code": "Blood pressure",
+  "value": "132/71 mmHg",
+  "date": "2026-10-02",
+  "id": "A-00095"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00082",
+  "type": "lab visit",
+  "date": "2026-04-05",
+  "id": "A-00096"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00082",
+  "code": "Blood pressure",
+  "value": "124/74 mmHg",
+  "date": "2026-09-05",
+  "id": "A-00097"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00082",
+  "type": "telehealth",
+  "date": "2026-10-29",
+  "id": "A-00098"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00082",
+  "code": "Blood pressure",
+  "value": "145/87 mmHg",
+  "date": "2026-05-25",
+  "id": "A-00099"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00082",
+  "type": "office visit",
+  "date": "2026-04-10",
+  "id": "A-00100"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00082",
+  "code": "Blood pressure",
+  "value": "130/75 mmHg",
+  "date": "2026-07-04",
+  "id": "A-00101"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00082",
+  "type": "office visit",
+  "date": "2026-06-04",
+  "id": "A-00102"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00082",
+  "code": "Blood pressure",
+  "value": "112/90 mmHg",
+  "date": "2026-10-01",
+  "id": "A-00103"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00082",
+  "type": "office visit",
+  "date": "2026-05-21",
+  "id": "A-00104"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00082",
+  "medication": "sertraline 100 mg",
+  "authoredOn": "2026-01-20",
+  "status": "active",
+  "id": "A-00105"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00082",
+  "text": "Depression",
+  "code": "",
+  "recorded": "2026-02-25",
+  "id": "A-00106"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "James King",
+  "birthDate": "1966-02-03",
+  "gender": "F",
+  "zip": "43201",
+  "phone": "614-555-6881",
+  "mrn": "A2259379",
+  "id": "A-00107"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00107",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-02-15",
+  "status": "active",
+  "id": "A-00108"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00107",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-01-19",
+  "id": "A-00109"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00107",
+  "code": "Blood pressure",
+  "value": "146/75 mmHg",
+  "date": "2026-03-18",
+  "id": "A-00110"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00107",
+  "type": "telehealth",
+  "date": "2026-03-14",
+  "id": "A-00111"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00107",
+  "code": "Blood pressure",
+  "value": "116/69 mmHg",
+  "date": "2026-03-26",
+  "id": "A-00112"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00107",
+  "type": "telehealth",
+  "date": "2026-10-19",
+  "id": "A-00113"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00107",
+  "code": "Blood pressure",
+  "value": "130/82 mmHg",
+  "date": "2026-03-05",
+  "id": "A-00114"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00107",
+  "type": "telehealth",
+  "date": "2026-06-05",
+  "id": "A-00115"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00107",
+  "code": "Blood pressure",
+  "value": "137/76 mmHg",
+  "date": "2026-09-14",
+  "id": "A-00116"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00107",
+  "type": "lab visit",
+  "date": "2026-09-10",
+  "id": "A-00117"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00107",
+  "code": "Blood pressure",
+  "value": "140/70 mmHg",
+  "date": "2026-01-21",
+  "id": "A-00118"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00107",
+  "type": "telehealth",
+  "date": "2026-06-15",
+  "id": "A-00119"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00107",
+  "code": "Blood pressure",
+  "value": "128/68 mmHg",
+  "date": "2026-02-16",
+  "id": "A-00120"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00107",
+  "type": "office visit",
+  "date": "2026-10-22",
+  "id": "A-00121"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00107",
+  "code": "Blood pressure",
+  "value": "113/92 mmHg",
+  "date": "2026-05-18",
+  "id": "A-00122"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00107",
+  "type": "lab visit",
+  "date": "2026-01-21",
+  "id": "A-00123"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00107",
+  "code": "Blood pressure",
+  "value": "123/83 mmHg",
+  "date": "2026-09-23",
+  "id": "A-00124"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00107",
+  "type": "lab visit",
+  "date": "2026-08-15",
+  "id": "A-00125"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00107",
+  "medication": "lisinopril 20 mg",
+  "authoredOn": "2026-01-09",
+  "status": "active",
+  "id": "A-00126"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Samantha Anderson",
+  "birthDate": "1947-12-15",
+  "gender": "M",
+  "zip": "43203",
+  "phone": "614-555-2291",
+  "mrn": "A8741810",
+  "id": "A-00127"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00127",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-23",
+  "status": "active",
+  "id": "A-00128"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00127",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-01-10",
+  "id": "A-00129"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00127",
+  "code": "Blood pressure",
+  "value": "147/72 mmHg",
+  "date": "2026-07-16",
+  "id": "A-00130"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00127",
+  "type": "office visit",
+  "date": "2026-09-18",
+  "id": "A-00131"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00127",
+  "code": "Blood pressure",
+  "value": "120/70 mmHg",
+  "date": "2026-05-22",
+  "id": "A-00132"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00127",
+  "type": "telehealth",
+  "date": "2026-06-24",
+  "id": "A-00133"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00127",
+  "code": "Blood pressure",
+  "value": "144/76 mmHg",
+  "date": "2026-01-02",
+  "id": "A-00134"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00127",
+  "type": "telehealth",
+  "date": "2026-06-02",
+  "id": "A-00135"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00127",
+  "code": "Blood pressure",
+  "value": "143/72 mmHg",
+  "date": "2026-08-17",
+  "id": "A-00136"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00127",
+  "type": "lab visit",
+  "date": "2026-09-05",
+  "id": "A-00137"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00127",
+  "code": "Blood pressure",
+  "value": "134/78 mmHg",
+  "date": "2026-10-10",
+  "id": "A-00138"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00127",
+  "type": "lab visit",
+  "date": "2026-07-13",
+  "id": "A-00139"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00127",
+  "code": "Blood pressure",
+  "value": "141/78 mmHg",
+  "date": "2026-04-07",
+  "id": "A-00140"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00127",
+  "type": "lab visit",
+  "date": "2026-05-03",
+  "id": "A-00141"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00127",
+  "code": "Blood pressure",
+  "value": "148/80 mmHg",
+  "date": "2026-04-30",
+  "id": "A-00142"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00127",
+  "type": "telehealth",
+  "date": "2026-01-23",
+  "id": "A-00143"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00127",
+  "code": "Blood pressure",
+  "value": "132/91 mmHg",
+  "date": "2026-08-31",
+  "id": "A-00144"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00127",
+  "type": "lab visit",
+  "date": "2026-07-15",
+  "id": "A-00145"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00127",
+  "code": "Blood pressure",
+  "value": "136/89 mmHg",
+  "date": "2026-03-19",
+  "id": "A-00146"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00127",
+  "type": "telehealth",
+  "date": "2026-01-19",
+  "id": "A-00147"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00127",
+  "code": "Blood pressure",
+  "value": "120/84 mmHg",
+  "date": "2026-10-30",
+  "id": "A-00148"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00127",
+  "type": "telehealth",
+  "date": "2026-02-21",
+  "id": "A-00149"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00127",
+  "code": "Blood pressure",
+  "value": "140/71 mmHg",
+  "date": "2026-09-27",
+  "id": "A-00150"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00127",
+  "type": "telehealth",
+  "date": "2026-01-08",
+  "id": "A-00151"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00127",
+  "medication": "metformin 1000 mg",
+  "authoredOn": "2026-01-31",
+  "status": "active",
+  "id": "A-00152"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00127",
+  "text": "Type 2 diabetes mellitus",
+  "code": "E11.9",
+  "recorded": "2026-02-20",
+  "id": "A-00153"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Patricia Scott",
+  "birthDate": "1985-10-28",
+  "gender": "F",
+  "zip": "43223",
+  "phone": "614-555-4150",
+  "mrn": "A7375499",
+  "id": "A-00154"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00154",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-25",
+  "status": "active",
+  "id": "A-00155"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00154",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-02-04",
+  "id": "A-00156"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00154",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-07",
+  "status": "active",
+  "id": "A-00157"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00154",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-02-18",
+  "id": "A-00158"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00154",
+  "code": "Blood pressure",
+  "value": "115/77 mmHg",
+  "date": "2026-07-03",
+  "id": "A-00159"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00154",
+  "type": "telehealth",
+  "date": "2026-08-09",
+  "id": "A-00160"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00154",
+  "code": "Blood pressure",
+  "value": "121/75 mmHg",
+  "date": "2026-09-29",
+  "id": "A-00161"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00154",
+  "type": "telehealth",
+  "date": "2026-10-17",
+  "id": "A-00162"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00154",
+  "code": "Blood pressure",
+  "value": "123/73 mmHg",
+  "date": "2026-03-31",
+  "id": "A-00163"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00154",
+  "type": "office visit",
+  "date": "2026-07-15",
+  "id": "A-00164"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00154",
+  "code": "Blood pressure",
+  "value": "127/83 mmHg",
+  "date": "2026-10-26",
+  "id": "A-00165"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00154",
+  "type": "office visit",
+  "date": "2026-04-29",
+  "id": "A-00166"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00154",
+  "code": "Blood pressure",
+  "value": "141/88 mmHg",
+  "date": "2026-05-11",
+  "id": "A-00167"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00154",
+  "type": "telehealth",
+  "date": "2026-05-11",
+  "id": "A-00168"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00154",
+  "code": "Blood pressure",
+  "value": "112/82 mmHg",
+  "date": "2026-05-28",
+  "id": "A-00169"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00154",
+  "type": "lab visit",
+  "date": "2026-10-07",
+  "id": "A-00170"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00154",
+  "code": "Blood pressure",
+  "value": "122/70 mmHg",
+  "date": "2026-08-15",
+  "id": "A-00171"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00154",
+  "type": "telehealth",
+  "date": "2026-10-28",
+  "id": "A-00172"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00154",
+  "code": "Blood pressure",
+  "value": "131/88 mmHg",
+  "date": "2026-08-06",
+  "id": "A-00173"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00154",
+  "type": "lab visit",
+  "date": "2026-05-09",
+  "id": "A-00174"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00154",
+  "code": "Blood pressure",
+  "value": "141/77 mmHg",
+  "date": "2026-04-12",
+  "id": "A-00175"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00154",
+  "type": "telehealth",
+  "date": "2026-09-05",
+  "id": "A-00176"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00154",
+  "code": "Blood pressure",
+  "value": "118/75 mmHg",
+  "date": "2026-07-15",
+  "id": "A-00177"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00154",
+  "type": "lab visit",
+  "date": "2026-07-03",
+  "id": "A-00178"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00154",
+  "code": "Blood pressure",
+  "value": "148/77 mmHg",
+  "date": "2026-06-01",
+  "id": "A-00179"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00154",
+  "type": "office visit",
+  "date": "2026-07-22",
+  "id": "A-00180"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00154",
+  "code": "Blood pressure",
+  "value": "129/68 mmHg",
+  "date": "2026-10-17",
+  "id": "A-00181"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00154",
+  "type": "lab visit",
+  "date": "2026-01-26",
+  "id": "A-00182"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00154",
+  "code": "Blood pressure",
+  "value": "143/77 mmHg",
+  "date": "2026-04-28",
+  "id": "A-00183"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00154",
+  "type": "lab visit",
+  "date": "2026-06-30",
+  "id": "A-00184"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00154",
+  "code": "Blood pressure",
+  "value": "126/88 mmHg",
+  "date": "2026-04-08",
+  "id": "A-00185"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00154",
+  "type": "lab visit",
+  "date": "2026-05-09",
+  "id": "A-00186"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00154",
+  "text": "Type 2 diabetes mellitus",
+  "code": "E11.9",
+  "recorded": "2026-02-20",
+  "id": "A-00187"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00154",
+  "medication": "metformin 1000 mg",
+  "authoredOn": "2026-01-29",
+  "status": "active",
+  "id": "A-00188"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00154",
+  "code": "HbA1c",
+  "value": "7.1 %",
+  "date": "2026-02-10",
+  "id": "A-00189"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00154",
+  "code": "HbA1c",
+  "value": "8.9 %",
+  "date": "2026-08-20",
+  "id": "A-00190"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Robert Walker",
+  "birthDate": "1959-05-03",
+  "gender": "M",
+  "zip": "43201",
+  "phone": "614-555-7227",
+  "mrn": "A7138070",
+  "id": "A-00191"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00191",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-21",
+  "status": "active",
+  "id": "A-00192"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00191",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-01-08",
+  "id": "A-00193"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00191",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-17",
+  "status": "active",
+  "id": "A-00194"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00191",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-02-04",
+  "id": "A-00195"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00191",
+  "code": "Blood pressure",
+  "value": "142/68 mmHg",
+  "date": "2026-10-15",
+  "id": "A-00196"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00191",
+  "type": "telehealth",
+  "date": "2026-04-24",
+  "id": "A-00197"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00191",
+  "code": "Blood pressure",
+  "value": "116/88 mmHg",
+  "date": "2026-08-26",
+  "id": "A-00198"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00191",
+  "type": "lab visit",
+  "date": "2026-06-04",
+  "id": "A-00199"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00191",
+  "code": "Blood pressure",
+  "value": "138/71 mmHg",
+  "date": "2026-03-13",
+  "id": "A-00200"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00191",
+  "type": "office visit",
+  "date": "2026-01-20",
+  "id": "A-00201"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00191",
+  "code": "Blood pressure",
+  "value": "131/83 mmHg",
+  "date": "2026-03-01",
+  "id": "A-00202"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00191",
+  "type": "office visit",
+  "date": "2026-05-01",
+  "id": "A-00203"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00191",
+  "code": "Blood pressure",
+  "value": "146/72 mmHg",
+  "date": "2026-07-18",
+  "id": "A-00204"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00191",
+  "type": "telehealth",
+  "date": "2026-07-09",
+  "id": "A-00205"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00191",
+  "code": "Blood pressure",
+  "value": "146/81 mmHg",
+  "date": "2026-10-28",
+  "id": "A-00206"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00191",
+  "type": "lab visit",
+  "date": "2026-03-21",
+  "id": "A-00207"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00191",
+  "code": "Blood pressure",
+  "value": "138/88 mmHg",
+  "date": "2026-02-20",
+  "id": "A-00208"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00191",
+  "type": "telehealth",
+  "date": "2026-07-28",
+  "id": "A-00209"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00191",
+  "code": "Blood pressure",
+  "value": "129/69 mmHg",
+  "date": "2026-07-09",
+  "id": "A-00210"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00191",
+  "type": "office visit",
+  "date": "2026-08-16",
+  "id": "A-00211"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00191",
+  "code": "Blood pressure",
+  "value": "140/75 mmHg",
+  "date": "2026-07-05",
+  "id": "A-00212"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00191",
+  "type": "office visit",
+  "date": "2026-07-08",
+  "id": "A-00213"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00191",
+  "medication": "ibuprofen 600 mg",
+  "authoredOn": "2026-02-03",
+  "status": "active",
+  "id": "A-00214"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Christopher Robinson",
+  "birthDate": "1968-03-12",
+  "gender": "F",
+  "zip": "43206",
+  "phone": "614-555-5374",
+  "mrn": "A8441741",
+  "id": "A-00215"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00215",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-01-30",
+  "status": "active",
+  "id": "A-00216"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00215",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-02-02",
+  "id": "A-00217"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00215",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-27",
+  "status": "active",
+  "id": "A-00218"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00215",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-01-22",
+  "id": "A-00219"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00215",
+  "code": "Blood pressure",
+  "value": "142/70 mmHg",
+  "date": "2026-02-16",
+  "id": "A-00220"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00215",
+  "type": "office visit",
+  "date": "2026-02-17",
+  "id": "A-00221"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00215",
+  "code": "Blood pressure",
+  "value": "139/71 mmHg",
+  "date": "2026-07-10",
+  "id": "A-00222"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00215",
+  "type": "office visit",
+  "date": "2026-10-12",
+  "id": "A-00223"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00215",
+  "code": "Blood pressure",
+  "value": "115/86 mmHg",
+  "date": "2026-10-15",
+  "id": "A-00224"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00215",
+  "type": "lab visit",
+  "date": "2026-06-18",
+  "id": "A-00225"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00215",
+  "code": "Blood pressure",
+  "value": "119/81 mmHg",
+  "date": "2026-07-01",
+  "id": "A-00226"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00215",
+  "type": "lab visit",
+  "date": "2026-08-05",
+  "id": "A-00227"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00215",
+  "code": "Blood pressure",
+  "value": "115/77 mmHg",
+  "date": "2026-06-09",
+  "id": "A-00228"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00215",
+  "type": "telehealth",
+  "date": "2026-02-23",
+  "id": "A-00229"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00215",
+  "code": "Blood pressure",
+  "value": "148/84 mmHg",
+  "date": "2026-04-19",
+  "id": "A-00230"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00215",
+  "type": "office visit",
+  "date": "2026-09-04",
+  "id": "A-00231"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00215",
+  "code": "Blood pressure",
+  "value": "126/71 mmHg",
+  "date": "2026-06-29",
+  "id": "A-00232"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00215",
+  "type": "lab visit",
+  "date": "2026-07-08",
+  "id": "A-00233"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00215",
+  "code": "Blood pressure",
+  "value": "119/92 mmHg",
+  "date": "2026-05-23",
+  "id": "A-00234"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00215",
+  "type": "lab visit",
+  "date": "2026-04-26",
+  "id": "A-00235"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00215",
+  "code": "Blood pressure",
+  "value": "139/85 mmHg",
+  "date": "2026-10-13",
+  "id": "A-00236"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00215",
+  "type": "office visit",
+  "date": "2026-05-17",
+  "id": "A-00237"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00215",
+  "code": "Blood pressure",
+  "value": "113/73 mmHg",
+  "date": "2026-05-20",
+  "id": "A-00238"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00215",
+  "type": "lab visit",
+  "date": "2026-06-08",
+  "id": "A-00239"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00215",
+  "code": "Blood pressure",
+  "value": "133/79 mmHg",
+  "date": "2026-01-04",
+  "id": "A-00240"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00215",
+  "type": "office visit",
+  "date": "2026-03-15",
+  "id": "A-00241"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00215",
+  "code": "Blood pressure",
+  "value": "148/89 mmHg",
+  "date": "2026-07-25",
+  "id": "A-00242"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00215",
+  "type": "office visit",
+  "date": "2026-03-14",
+  "id": "A-00243"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00215",
+  "code": "Blood pressure",
+  "value": "113/70 mmHg",
+  "date": "2026-09-29",
+  "id": "A-00244"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00215",
+  "type": "office visit",
+  "date": "2026-07-12",
+  "id": "A-00245"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00215",
+  "medication": "lisinopril 20 mg",
+  "authoredOn": "2026-01-01",
+  "status": "active",
+  "id": "A-00246"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Elizabeth Lewis",
+  "birthDate": "1985-03-18",
+  "gender": "M",
+  "zip": "43206",
+  "phone": "614-555-8573",
+  "mrn": "A1314430",
+  "id": "A-00247"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00247",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-02",
+  "status": "active",
+  "id": "A-00248"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00247",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-01-21",
+  "id": "A-00249"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00247",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-06",
+  "status": "active",
+  "id": "A-00250"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00247",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-01-26",
+  "id": "A-00251"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00247",
+  "code": "Blood pressure",
+  "value": "134/79 mmHg",
+  "date": "2026-03-17",
+  "id": "A-00252"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00247",
+  "type": "office visit",
+  "date": "2026-02-22",
+  "id": "A-00253"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00247",
+  "code": "Blood pressure",
+  "value": "121/76 mmHg",
+  "date": "2026-04-12",
+  "id": "A-00254"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00247",
+  "type": "office visit",
+  "date": "2026-03-20",
+  "id": "A-00255"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00247",
+  "code": "Blood pressure",
+  "value": "116/73 mmHg",
+  "date": "2026-09-10",
+  "id": "A-00256"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00247",
+  "type": "telehealth",
+  "date": "2026-10-16",
+  "id": "A-00257"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00247",
+  "code": "Blood pressure",
+  "value": "140/89 mmHg",
+  "date": "2026-10-17",
+  "id": "A-00258"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00247",
+  "type": "lab visit",
+  "date": "2026-06-15",
+  "id": "A-00259"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00247",
+  "code": "Blood pressure",
+  "value": "132/72 mmHg",
+  "date": "2026-08-14",
+  "id": "A-00260"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00247",
+  "type": "office visit",
+  "date": "2026-08-29",
+  "id": "A-00261"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00247",
+  "code": "Blood pressure",
+  "value": "140/88 mmHg",
+  "date": "2026-06-05",
+  "id": "A-00262"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00247",
+  "type": "telehealth",
+  "date": "2026-10-30",
+  "id": "A-00263"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00247",
+  "code": "Blood pressure",
+  "value": "115/79 mmHg",
+  "date": "2026-09-17",
+  "id": "A-00264"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00247",
+  "type": "office visit",
+  "date": "2026-06-08",
+  "id": "A-00265"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00247",
+  "code": "Blood pressure",
+  "value": "141/82 mmHg",
+  "date": "2026-01-20",
+  "id": "A-00266"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00247",
+  "type": "office visit",
+  "date": "2026-07-08",
+  "id": "A-00267"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00247",
+  "code": "Blood pressure",
+  "value": "130/70 mmHg",
+  "date": "2026-02-16",
+  "id": "A-00268"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00247",
+  "type": "lab visit",
+  "date": "2026-09-17",
+  "id": "A-00269"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00247",
+  "code": "Blood pressure",
+  "value": "136/82 mmHg",
+  "date": "2026-10-25",
+  "id": "A-00270"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00247",
+  "type": "lab visit",
+  "date": "2026-01-22",
+  "id": "A-00271"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00247",
+  "code": "Blood pressure",
+  "value": "140/86 mmHg",
+  "date": "2026-04-07",
+  "id": "A-00272"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00247",
+  "type": "telehealth",
+  "date": "2026-09-01",
+  "id": "A-00273"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00247",
+  "code": "Blood pressure",
+  "value": "144/72 mmHg",
+  "date": "2026-02-01",
+  "id": "A-00274"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00247",
+  "type": "telehealth",
+  "date": "2026-02-22",
+  "id": "A-00275"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00247",
+  "code": "Blood pressure",
+  "value": "133/90 mmHg",
+  "date": "2026-02-13",
+  "id": "A-00276"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00247",
+  "type": "lab visit",
+  "date": "2026-03-30",
+  "id": "A-00277"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00247",
+  "code": "Blood pressure",
+  "value": "114/75 mmHg",
+  "date": "2026-08-13",
+  "id": "A-00278"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00247",
+  "type": "telehealth",
+  "date": "2026-09-26",
+  "id": "A-00279"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00247",
+  "medication": "Coumadin 5 mg",
+  "authoredOn": "2026-02-02",
+  "status": "active",
+  "id": "A-00280"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00247",
+  "text": "Atrial fibrillation",
+  "code": "",
+  "recorded": "2026-02-19",
+  "id": "A-00281"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Richard Adams",
+  "birthDate": "1985-12-18",
+  "gender": "M",
+  "zip": "43214",
+  "phone": "614-555-1916",
+  "mrn": "A7111929",
+  "id": "A-00282"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00282",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-01-16",
+  "status": "active",
+  "id": "A-00283"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00282",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-01-20",
+  "id": "A-00284"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00282",
+  "code": "Blood pressure",
+  "value": "138/73 mmHg",
+  "date": "2026-04-13",
+  "id": "A-00285"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00282",
+  "type": "lab visit",
+  "date": "2026-03-12",
+  "id": "A-00286"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00282",
+  "code": "Blood pressure",
+  "value": "128/69 mmHg",
+  "date": "2026-09-04",
+  "id": "A-00287"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00282",
+  "type": "telehealth",
+  "date": "2026-10-11",
+  "id": "A-00288"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00282",
+  "code": "Blood pressure",
+  "value": "118/90 mmHg",
+  "date": "2026-09-22",
+  "id": "A-00289"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00282",
+  "type": "office visit",
+  "date": "2026-05-26",
+  "id": "A-00290"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00282",
+  "code": "Blood pressure",
+  "value": "117/92 mmHg",
+  "date": "2026-03-24",
+  "id": "A-00291"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00282",
+  "type": "telehealth",
+  "date": "2026-08-19",
+  "id": "A-00292"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00282",
+  "code": "Blood pressure",
+  "value": "144/72 mmHg",
+  "date": "2026-08-12",
+  "id": "A-00293"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00282",
+  "type": "office visit",
+  "date": "2026-04-24",
+  "id": "A-00294"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00282",
+  "code": "Blood pressure",
+  "value": "140/79 mmHg",
+  "date": "2026-01-14",
+  "id": "A-00295"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00282",
+  "type": "telehealth",
+  "date": "2026-01-28",
+  "id": "A-00296"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00282",
+  "code": "Blood pressure",
+  "value": "137/84 mmHg",
+  "date": "2026-07-11",
+  "id": "A-00297"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00282",
+  "type": "office visit",
+  "date": "2026-07-17",
+  "id": "A-00298"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00282",
+  "code": "Blood pressure",
+  "value": "117/79 mmHg",
+  "date": "2026-04-25",
+  "id": "A-00299"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00282",
+  "type": "office visit",
+  "date": "2026-06-13",
+  "id": "A-00300"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00282",
+  "code": "Blood pressure",
+  "value": "118/90 mmHg",
+  "date": "2026-06-21",
+  "id": "A-00301"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00282",
+  "type": "office visit",
+  "date": "2026-03-12",
+  "id": "A-00302"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00282",
+  "code": "Blood pressure",
+  "value": "114/77 mmHg",
+  "date": "2026-08-30",
+  "id": "A-00303"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00282",
+  "type": "lab visit",
+  "date": "2026-03-13",
+  "id": "A-00304"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00282",
+  "code": "Blood pressure",
+  "value": "142/82 mmHg",
+  "date": "2026-01-03",
+  "id": "A-00305"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00282",
+  "type": "office visit",
+  "date": "2026-01-10",
+  "id": "A-00306"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00282",
+  "code": "Blood pressure",
+  "value": "128/74 mmHg",
+  "date": "2026-03-18",
+  "id": "A-00307"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00282",
+  "type": "lab visit",
+  "date": "2026-09-28",
+  "id": "A-00308"
+ },
+ {
+  "resourceType": "AllergyIntolerance",
+  "patient": "A-00282",
+  "substance": "Penicillin",
+  "reaction": "hives",
+  "recorded": "2019-05-02",
+  "id": "A-00309"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Robert Wright",
+  "birthDate": "1965-07-09",
+  "gender": "M",
+  "zip": "43207",
+  "phone": "614-555-6155",
+  "mrn": "A3238241",
+  "id": "A-00310"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00310",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-21",
+  "status": "active",
+  "id": "A-00311"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00310",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-01-09",
+  "id": "A-00312"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00310",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-02-22",
+  "status": "active",
+  "id": "A-00313"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00310",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-02-04",
+  "id": "A-00314"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00310",
+  "code": "Blood pressure",
+  "value": "137/91 mmHg",
+  "date": "2026-08-14",
+  "id": "A-00315"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00310",
+  "type": "telehealth",
+  "date": "2026-06-23",
+  "id": "A-00316"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00310",
+  "code": "Blood pressure",
+  "value": "123/83 mmHg",
+  "date": "2026-09-12",
+  "id": "A-00317"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00310",
+  "type": "telehealth",
+  "date": "2026-09-23",
+  "id": "A-00318"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00310",
+  "code": "Blood pressure",
+  "value": "129/70 mmHg",
+  "date": "2026-08-06",
+  "id": "A-00319"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00310",
+  "type": "office visit",
+  "date": "2026-08-09",
+  "id": "A-00320"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00310",
+  "code": "Blood pressure",
+  "value": "123/85 mmHg",
+  "date": "2026-05-31",
+  "id": "A-00321"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00310",
+  "type": "telehealth",
+  "date": "2026-02-22",
+  "id": "A-00322"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00310",
+  "code": "Blood pressure",
+  "value": "117/78 mmHg",
+  "date": "2026-06-01",
+  "id": "A-00323"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00310",
+  "type": "telehealth",
+  "date": "2026-08-17",
+  "id": "A-00324"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00310",
+  "code": "Blood pressure",
+  "value": "139/73 mmHg",
+  "date": "2026-08-16",
+  "id": "A-00325"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00310",
+  "type": "telehealth",
+  "date": "2026-08-17",
+  "id": "A-00326"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00310",
+  "code": "Blood pressure",
+  "value": "114/91 mmHg",
+  "date": "2026-06-30",
+  "id": "A-00327"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00310",
+  "type": "lab visit",
+  "date": "2026-08-11",
+  "id": "A-00328"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00310",
+  "code": "Blood pressure",
+  "value": "129/88 mmHg",
+  "date": "2026-01-30",
+  "id": "A-00329"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00310",
+  "type": "office visit",
+  "date": "2026-07-27",
+  "id": "A-00330"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00310",
+  "code": "Blood pressure",
+  "value": "135/84 mmHg",
+  "date": "2026-03-23",
+  "id": "A-00331"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00310",
+  "type": "office visit",
+  "date": "2026-03-15",
+  "id": "A-00332"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00310",
+  "code": "Blood pressure",
+  "value": "140/69 mmHg",
+  "date": "2026-03-06",
+  "id": "A-00333"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00310",
+  "type": "office visit",
+  "date": "2026-05-01",
+  "id": "A-00334"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00310",
+  "code": "Blood pressure",
+  "value": "135/79 mmHg",
+  "date": "2026-07-16",
+  "id": "A-00335"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00310",
+  "type": "lab visit",
+  "date": "2026-01-17",
+  "id": "A-00336"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00310",
+  "text": "Type 2 diabetes mellitus",
+  "code": "E11.9",
+  "recorded": "2026-01-19",
+  "id": "A-00337"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00310",
+  "medication": "metformin 1000 mg",
+  "authoredOn": "2026-02-27",
+  "status": "active",
+  "id": "A-00338"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00310",
+  "code": "HbA1c",
+  "value": "7.1 %",
+  "date": "2026-02-10",
+  "id": "A-00339"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Barbara Jackson",
+  "birthDate": "1974-03-09",
+  "gender": "M",
+  "zip": "43205",
+  "phone": "614-555-9830",
+  "mrn": "A9288312",
+  "id": "A-00340"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00340",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-02-05",
+  "status": "active",
+  "id": "A-00341"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00340",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-02-06",
+  "id": "A-00342"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00340",
+  "code": "Blood pressure",
+  "value": "145/81 mmHg",
+  "date": "2026-07-29",
+  "id": "A-00343"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00340",
+  "type": "lab visit",
+  "date": "2026-02-07",
+  "id": "A-00344"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00340",
+  "code": "Blood pressure",
+  "value": "120/78 mmHg",
+  "date": "2026-02-07",
+  "id": "A-00345"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00340",
+  "type": "telehealth",
+  "date": "2026-08-27",
+  "id": "A-00346"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00340",
+  "code": "Blood pressure",
+  "value": "145/79 mmHg",
+  "date": "2026-03-07",
+  "id": "A-00347"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00340",
+  "type": "lab visit",
+  "date": "2026-10-28",
+  "id": "A-00348"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00340",
+  "code": "Blood pressure",
+  "value": "123/92 mmHg",
+  "date": "2026-03-08",
+  "id": "A-00349"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00340",
+  "type": "telehealth",
+  "date": "2026-09-15",
+  "id": "A-00350"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00340",
+  "code": "Blood pressure",
+  "value": "115/71 mmHg",
+  "date": "2026-09-23",
+  "id": "A-00351"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00340",
+  "type": "office visit",
+  "date": "2026-06-05",
+  "id": "A-00352"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00340",
+  "code": "Blood pressure",
+  "value": "122/73 mmHg",
+  "date": "2026-06-15",
+  "id": "A-00353"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00340",
+  "type": "lab visit",
+  "date": "2026-04-26",
+  "id": "A-00354"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00340",
+  "code": "Blood pressure",
+  "value": "134/84 mmHg",
+  "date": "2026-05-26",
+  "id": "A-00355"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00340",
+  "type": "office visit",
+  "date": "2026-05-09",
+  "id": "A-00356"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00340",
+  "code": "Blood pressure",
+  "value": "124/88 mmHg",
+  "date": "2026-10-10",
+  "id": "A-00357"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00340",
+  "type": "telehealth",
+  "date": "2026-03-06",
+  "id": "A-00358"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00340",
+  "code": "Blood pressure",
+  "value": "131/87 mmHg",
+  "date": "2026-10-01",
+  "id": "A-00359"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00340",
+  "type": "office visit",
+  "date": "2026-09-15",
+  "id": "A-00360"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00340",
+  "code": "Blood pressure",
+  "value": "122/86 mmHg",
+  "date": "2026-10-25",
+  "id": "A-00361"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00340",
+  "type": "office visit",
+  "date": "2026-03-29",
+  "id": "A-00362"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00340",
+  "code": "Blood pressure",
+  "value": "133/86 mmHg",
+  "date": "2026-01-22",
+  "id": "A-00363"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00340",
+  "type": "office visit",
+  "date": "2026-02-11",
+  "id": "A-00364"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00340",
+  "text": "Type 2 diabetes mellitus",
+  "code": "E11.9",
+  "recorded": "2026-02-11",
+  "id": "A-00365"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00340",
+  "medication": "metformin 1000 mg",
+  "authoredOn": "2026-01-14",
+  "status": "active",
+  "id": "A-00366"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00340",
+  "code": "HbA1c",
+  "value": "7.1 %",
+  "date": "2026-02-10",
+  "id": "A-00367"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00340",
+  "code": "HbA1c",
+  "value": "8.9 %",
+  "date": "2026-08-20",
+  "id": "A-00368"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Anthony Jackson",
+  "birthDate": "1968-04-05",
+  "gender": "F",
+  "zip": "43201",
+  "phone": "614-555-1771",
+  "mrn": "A7813102",
+  "id": "A-00369"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00369",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-02-08",
+  "status": "active",
+  "id": "A-00370"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00369",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-01-10",
+  "id": "A-00371"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00369",
+  "code": "Blood pressure",
+  "value": "119/76 mmHg",
+  "date": "2026-08-19",
+  "id": "A-00372"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00369",
+  "type": "office visit",
+  "date": "2026-03-14",
+  "id": "A-00373"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00369",
+  "code": "Blood pressure",
+  "value": "118/69 mmHg",
+  "date": "2026-05-29",
+  "id": "A-00374"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00369",
+  "type": "telehealth",
+  "date": "2026-08-03",
+  "id": "A-00375"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00369",
+  "code": "Blood pressure",
+  "value": "127/73 mmHg",
+  "date": "2026-06-17",
+  "id": "A-00376"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00369",
+  "type": "lab visit",
+  "date": "2026-06-10",
+  "id": "A-00377"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00369",
+  "code": "Blood pressure",
+  "value": "124/92 mmHg",
+  "date": "2026-03-23",
+  "id": "A-00378"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00369",
+  "type": "telehealth",
+  "date": "2026-09-21",
+  "id": "A-00379"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00369",
+  "code": "Blood pressure",
+  "value": "141/83 mmHg",
+  "date": "2026-06-07",
+  "id": "A-00380"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00369",
+  "type": "telehealth",
+  "date": "2026-01-12",
+  "id": "A-00381"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00369",
+  "code": "Blood pressure",
+  "value": "117/80 mmHg",
+  "date": "2026-09-16",
+  "id": "A-00382"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00369",
+  "type": "telehealth",
+  "date": "2026-05-04",
+  "id": "A-00383"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00369",
+  "code": "Blood pressure",
+  "value": "125/86 mmHg",
+  "date": "2026-06-30",
+  "id": "A-00384"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00369",
+  "type": "office visit",
+  "date": "2026-01-26",
+  "id": "A-00385"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00369",
+  "code": "Blood pressure",
+  "value": "130/83 mmHg",
+  "date": "2026-08-29",
+  "id": "A-00386"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00369",
+  "type": "telehealth",
+  "date": "2026-10-02",
+  "id": "A-00387"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00369",
+  "code": "Blood pressure",
+  "value": "112/71 mmHg",
+  "date": "2026-08-09",
+  "id": "A-00388"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00369",
+  "type": "office visit",
+  "date": "2026-05-16",
+  "id": "A-00389"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00369",
+  "code": "Blood pressure",
+  "value": "135/92 mmHg",
+  "date": "2026-07-26",
+  "id": "A-00390"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00369",
+  "type": "telehealth",
+  "date": "2026-01-24",
+  "id": "A-00391"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00369",
+  "code": "Blood pressure",
+  "value": "137/69 mmHg",
+  "date": "2026-10-19",
+  "id": "A-00392"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00369",
+  "type": "lab visit",
+  "date": "2026-04-10",
+  "id": "A-00393"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00369",
+  "medication": "lisinopril 20 mg",
+  "authoredOn": "2026-01-31",
+  "status": "active",
+  "id": "A-00394"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Michael Robinson",
+  "birthDate": "1955-11-14",
+  "gender": "M",
+  "zip": "43220",
+  "phone": "614-555-7252",
+  "mrn": "A9060593",
+  "id": "A-00395"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00395",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-02-06",
+  "status": "active",
+  "id": "A-00396"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00395",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-02-14",
+  "id": "A-00397"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00395",
+  "code": "Blood pressure",
+  "value": "115/90 mmHg",
+  "date": "2026-03-12",
+  "id": "A-00398"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00395",
+  "type": "lab visit",
+  "date": "2026-04-17",
+  "id": "A-00399"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00395",
+  "code": "Blood pressure",
+  "value": "147/78 mmHg",
+  "date": "2026-09-02",
+  "id": "A-00400"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00395",
+  "type": "lab visit",
+  "date": "2026-07-12",
+  "id": "A-00401"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00395",
+  "code": "Blood pressure",
+  "value": "132/73 mmHg",
+  "date": "2026-08-24",
+  "id": "A-00402"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00395",
+  "type": "lab visit",
+  "date": "2026-06-25",
+  "id": "A-00403"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00395",
+  "code": "Blood pressure",
+  "value": "146/79 mmHg",
+  "date": "2026-05-16",
+  "id": "A-00404"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00395",
+  "type": "lab visit",
+  "date": "2026-09-05",
+  "id": "A-00405"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00395",
+  "code": "Blood pressure",
+  "value": "124/75 mmHg",
+  "date": "2026-05-23",
+  "id": "A-00406"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00395",
+  "type": "lab visit",
+  "date": "2026-06-02",
+  "id": "A-00407"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00395",
+  "code": "Blood pressure",
+  "value": "126/77 mmHg",
+  "date": "2026-05-28",
+  "id": "A-00408"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00395",
+  "type": "lab visit",
+  "date": "2026-04-17",
+  "id": "A-00409"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00395",
+  "code": "Blood pressure",
+  "value": "143/78 mmHg",
+  "date": "2026-09-03",
+  "id": "A-00410"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00395",
+  "type": "telehealth",
+  "date": "2026-10-14",
+  "id": "A-00411"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00395",
+  "code": "Blood pressure",
+  "value": "129/77 mmHg",
+  "date": "2026-03-04",
+  "id": "A-00412"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00395",
+  "type": "lab visit",
+  "date": "2026-10-06",
+  "id": "A-00413"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00395",
+  "code": "Blood pressure",
+  "value": "136/80 mmHg",
+  "date": "2026-06-26",
+  "id": "A-00414"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00395",
+  "type": "office visit",
+  "date": "2026-05-29",
+  "id": "A-00415"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00395",
+  "code": "Blood pressure",
+  "value": "114/77 mmHg",
+  "date": "2026-02-10",
+  "id": "A-00416"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00395",
+  "type": "telehealth",
+  "date": "2026-08-15",
+  "id": "A-00417"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00395",
+  "code": "Blood pressure",
+  "value": "128/91 mmHg",
+  "date": "2026-09-03",
+  "id": "A-00418"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00395",
+  "type": "office visit",
+  "date": "2026-04-14",
+  "id": "A-00419"
+ },
+ {
+  "resourceType": "AllergyIntolerance",
+  "patient": "A-00395",
+  "substance": "Penicillin",
+  "reaction": "hives",
+  "recorded": "2019-05-02",
+  "id": "A-00420"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Christopher White",
+  "birthDate": "1961-09-28",
+  "gender": "M",
+  "zip": "43201",
+  "phone": "614-555-9797",
+  "mrn": "A2889899",
+  "id": "A-00421"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00421",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-12",
+  "status": "active",
+  "id": "A-00422"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00421",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-02-09",
+  "id": "A-00423"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00421",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-21",
+  "status": "active",
+  "id": "A-00424"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00421",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-03-01",
+  "id": "A-00425"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00421",
+  "code": "Blood pressure",
+  "value": "135/90 mmHg",
+  "date": "2026-05-01",
+  "id": "A-00426"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00421",
+  "type": "office visit",
+  "date": "2026-03-02",
+  "id": "A-00427"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00421",
+  "code": "Blood pressure",
+  "value": "141/77 mmHg",
+  "date": "2026-03-23",
+  "id": "A-00428"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00421",
+  "type": "telehealth",
+  "date": "2026-09-15",
+  "id": "A-00429"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00421",
+  "code": "Blood pressure",
+  "value": "131/90 mmHg",
+  "date": "2026-03-02",
+  "id": "A-00430"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00421",
+  "type": "lab visit",
+  "date": "2026-06-01",
+  "id": "A-00431"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00421",
+  "code": "Blood pressure",
+  "value": "135/87 mmHg",
+  "date": "2026-04-24",
+  "id": "A-00432"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00421",
+  "type": "office visit",
+  "date": "2026-03-10",
+  "id": "A-00433"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00421",
+  "code": "Blood pressure",
+  "value": "142/72 mmHg",
+  "date": "2026-08-21",
+  "id": "A-00434"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00421",
+  "type": "lab visit",
+  "date": "2026-07-11",
+  "id": "A-00435"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00421",
+  "code": "Blood pressure",
+  "value": "138/90 mmHg",
+  "date": "2026-10-09",
+  "id": "A-00436"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00421",
+  "type": "telehealth",
+  "date": "2026-10-03",
+  "id": "A-00437"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00421",
+  "code": "Blood pressure",
+  "value": "125/92 mmHg",
+  "date": "2026-05-07",
+  "id": "A-00438"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00421",
+  "type": "lab visit",
+  "date": "2026-02-11",
+  "id": "A-00439"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00421",
+  "code": "Blood pressure",
+  "value": "145/82 mmHg",
+  "date": "2026-09-28",
+  "id": "A-00440"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00421",
+  "type": "lab visit",
+  "date": "2026-07-05",
+  "id": "A-00441"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00421",
+  "code": "Blood pressure",
+  "value": "116/86 mmHg",
+  "date": "2026-02-27",
+  "id": "A-00442"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00421",
+  "type": "office visit",
+  "date": "2026-10-08",
+  "id": "A-00443"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00421",
+  "code": "Blood pressure",
+  "value": "144/74 mmHg",
+  "date": "2026-10-21",
+  "id": "A-00444"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00421",
+  "type": "lab visit",
+  "date": "2026-03-18",
+  "id": "A-00445"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00421",
+  "code": "Blood pressure",
+  "value": "122/78 mmHg",
+  "date": "2026-09-24",
+  "id": "A-00446"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00421",
+  "type": "telehealth",
+  "date": "2026-03-01",
+  "id": "A-00447"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00421",
+  "code": "Blood pressure",
+  "value": "125/90 mmHg",
+  "date": "2026-10-26",
+  "id": "A-00448"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00421",
+  "type": "telehealth",
+  "date": "2026-02-16",
+  "id": "A-00449"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00421",
+  "code": "Blood pressure",
+  "value": "144/82 mmHg",
+  "date": "2026-01-29",
+  "id": "A-00450"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00421",
+  "type": "telehealth",
+  "date": "2026-03-09",
+  "id": "A-00451"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00421",
+  "medication": "lisinopril 20 mg",
+  "authoredOn": "2026-01-16",
+  "status": "active",
+  "id": "A-00452"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00421",
+  "text": "Hypertension",
+  "code": "",
+  "recorded": "2026-01-30",
+  "id": "A-00453"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Thomas Brown",
+  "birthDate": "1963-07-06",
+  "gender": "F",
+  "zip": "43201",
+  "phone": "614-555-5315",
+  "mrn": "A1816653",
+  "id": "A-00454"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00454",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-01-19",
+  "status": "active",
+  "id": "A-00455"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00454",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-01-15",
+  "id": "A-00456"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00454",
+  "code": "Blood pressure",
+  "value": "126/81 mmHg",
+  "date": "2026-06-03",
+  "id": "A-00457"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00454",
+  "type": "telehealth",
+  "date": "2026-02-01",
+  "id": "A-00458"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00454",
+  "code": "Blood pressure",
+  "value": "147/86 mmHg",
+  "date": "2026-03-31",
+  "id": "A-00459"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00454",
+  "type": "lab visit",
+  "date": "2026-08-07",
+  "id": "A-00460"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00454",
+  "code": "Blood pressure",
+  "value": "147/83 mmHg",
+  "date": "2026-01-25",
+  "id": "A-00461"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00454",
+  "type": "telehealth",
+  "date": "2026-07-15",
+  "id": "A-00462"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00454",
+  "code": "Blood pressure",
+  "value": "145/78 mmHg",
+  "date": "2026-08-02",
+  "id": "A-00463"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00454",
+  "type": "telehealth",
+  "date": "2026-03-18",
+  "id": "A-00464"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00454",
+  "code": "Blood pressure",
+  "value": "131/80 mmHg",
+  "date": "2026-04-05",
+  "id": "A-00465"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00454",
+  "type": "lab visit",
+  "date": "2026-08-31",
+  "id": "A-00466"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00454",
+  "code": "Blood pressure",
+  "value": "127/75 mmHg",
+  "date": "2026-06-03",
+  "id": "A-00467"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00454",
+  "type": "lab visit",
+  "date": "2026-03-15",
+  "id": "A-00468"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00454",
+  "code": "Blood pressure",
+  "value": "141/69 mmHg",
+  "date": "2026-10-15",
+  "id": "A-00469"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00454",
+  "type": "telehealth",
+  "date": "2026-08-02",
+  "id": "A-00470"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00454",
+  "code": "Blood pressure",
+  "value": "147/84 mmHg",
+  "date": "2026-03-10",
+  "id": "A-00471"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00454",
+  "type": "telehealth",
+  "date": "2026-05-05",
+  "id": "A-00472"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00454",
+  "code": "Blood pressure",
+  "value": "128/74 mmHg",
+  "date": "2026-06-19",
+  "id": "A-00473"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00454",
+  "type": "lab visit",
+  "date": "2026-02-10",
+  "id": "A-00474"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00454",
+  "code": "Blood pressure",
+  "value": "140/79 mmHg",
+  "date": "2026-02-17",
+  "id": "A-00475"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00454",
+  "type": "lab visit",
+  "date": "2026-04-08",
+  "id": "A-00476"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00454",
+  "code": "Blood pressure",
+  "value": "115/76 mmHg",
+  "date": "2026-07-13",
+  "id": "A-00477"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00454",
+  "type": "lab visit",
+  "date": "2026-01-21",
+  "id": "A-00478"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00454",
+  "code": "Blood pressure",
+  "value": "116/74 mmHg",
+  "date": "2026-10-28",
+  "id": "A-00479"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00454",
+  "type": "lab visit",
+  "date": "2026-10-14",
+  "id": "A-00480"
+ },
+ {
+  "resourceType": "AllergyIntolerance",
+  "patient": "A-00454",
+  "substance": "Penicillin",
+  "reaction": "hives",
+  "recorded": "2019-05-02",
+  "id": "A-00481"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Katherine White",
+  "birthDate": "1951-11-10",
+  "gender": "M",
+  "zip": "43223",
+  "phone": "614-555-7126",
+  "mrn": "A8005797",
+  "id": "A-00482"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00482",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-02-16",
+  "status": "active",
+  "id": "A-00483"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00482",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-02-11",
+  "id": "A-00484"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00482",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-28",
+  "status": "active",
+  "id": "A-00485"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00482",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-02-26",
+  "id": "A-00486"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00482",
+  "code": "Blood pressure",
+  "value": "121/68 mmHg",
+  "date": "2026-04-22",
+  "id": "A-00487"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00482",
+  "type": "lab visit",
+  "date": "2026-08-22",
+  "id": "A-00488"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00482",
+  "code": "Blood pressure",
+  "value": "135/69 mmHg",
+  "date": "2026-09-05",
+  "id": "A-00489"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00482",
+  "type": "lab visit",
+  "date": "2026-09-07",
+  "id": "A-00490"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00482",
+  "code": "Blood pressure",
+  "value": "113/68 mmHg",
+  "date": "2026-09-30",
+  "id": "A-00491"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00482",
+  "type": "lab visit",
+  "date": "2026-07-30",
+  "id": "A-00492"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00482",
+  "code": "Blood pressure",
+  "value": "112/68 mmHg",
+  "date": "2026-09-29",
+  "id": "A-00493"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00482",
+  "type": "lab visit",
+  "date": "2026-05-21",
+  "id": "A-00494"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00482",
+  "code": "Blood pressure",
+  "value": "146/77 mmHg",
+  "date": "2026-01-09",
+  "id": "A-00495"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00482",
+  "type": "lab visit",
+  "date": "2026-08-09",
+  "id": "A-00496"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00482",
+  "code": "Blood pressure",
+  "value": "123/71 mmHg",
+  "date": "2026-02-19",
+  "id": "A-00497"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00482",
+  "type": "lab visit",
+  "date": "2026-03-18",
+  "id": "A-00498"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00482",
+  "code": "Blood pressure",
+  "value": "127/74 mmHg",
+  "date": "2026-09-27",
+  "id": "A-00499"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00482",
+  "type": "telehealth",
+  "date": "2026-07-01",
+  "id": "A-00500"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00482",
+  "code": "Blood pressure",
+  "value": "129/80 mmHg",
+  "date": "2026-02-10",
+  "id": "A-00501"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00482",
+  "type": "telehealth",
+  "date": "2026-07-27",
+  "id": "A-00502"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00482",
+  "code": "Blood pressure",
+  "value": "141/86 mmHg",
+  "date": "2026-05-05",
+  "id": "A-00503"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00482",
+  "type": "lab visit",
+  "date": "2026-04-26",
+  "id": "A-00504"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00482",
+  "code": "Blood pressure",
+  "value": "131/89 mmHg",
+  "date": "2026-02-11",
+  "id": "A-00505"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00482",
+  "type": "lab visit",
+  "date": "2026-01-17",
+  "id": "A-00506"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00482",
+  "code": "Blood pressure",
+  "value": "117/80 mmHg",
+  "date": "2026-07-14",
+  "id": "A-00507"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00482",
+  "type": "telehealth",
+  "date": "2026-10-10",
+  "id": "A-00508"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00482",
+  "code": "Blood pressure",
+  "value": "142/69 mmHg",
+  "date": "2026-01-05",
+  "id": "A-00509"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00482",
+  "type": "lab visit",
+  "date": "2026-03-29",
+  "id": "A-00510"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00482",
+  "code": "Blood pressure",
+  "value": "117/83 mmHg",
+  "date": "2026-08-11",
+  "id": "A-00511"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00482",
+  "type": "lab visit",
+  "date": "2026-06-19",
+  "id": "A-00512"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00482",
+  "medication": "metformin 1000 mg",
+  "authoredOn": "2026-02-01",
+  "status": "active",
+  "id": "A-00513"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00482",
+  "text": "Type 2 diabetes mellitus",
+  "code": "E11.9",
+  "recorded": "2026-01-15",
+  "id": "A-00514"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Jessica King",
+  "birthDate": "1978-01-20",
+  "gender": "F",
+  "zip": "43220",
+  "phone": "614-555-1319",
+  "mrn": "A7376562",
+  "id": "A-00515"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00515",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-02-15",
+  "status": "active",
+  "id": "A-00516"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00515",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-02-20",
+  "id": "A-00517"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00515",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-09",
+  "status": "active",
+  "id": "A-00518"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00515",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-01-06",
+  "id": "A-00519"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00515",
+  "code": "Blood pressure",
+  "value": "132/80 mmHg",
+  "date": "2026-01-07",
+  "id": "A-00520"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00515",
+  "type": "telehealth",
+  "date": "2026-07-31",
+  "id": "A-00521"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00515",
+  "code": "Blood pressure",
+  "value": "136/92 mmHg",
+  "date": "2026-02-13",
+  "id": "A-00522"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00515",
+  "type": "lab visit",
+  "date": "2026-10-14",
+  "id": "A-00523"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00515",
+  "code": "Blood pressure",
+  "value": "127/86 mmHg",
+  "date": "2026-09-24",
+  "id": "A-00524"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00515",
+  "type": "office visit",
+  "date": "2026-07-14",
+  "id": "A-00525"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00515",
+  "code": "Blood pressure",
+  "value": "122/72 mmHg",
+  "date": "2026-05-18",
+  "id": "A-00526"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00515",
+  "type": "telehealth",
+  "date": "2026-05-18",
+  "id": "A-00527"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00515",
+  "code": "Blood pressure",
+  "value": "143/72 mmHg",
+  "date": "2026-02-02",
+  "id": "A-00528"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00515",
+  "type": "office visit",
+  "date": "2026-08-11",
+  "id": "A-00529"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00515",
+  "code": "Blood pressure",
+  "value": "129/81 mmHg",
+  "date": "2026-06-03",
+  "id": "A-00530"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00515",
+  "type": "telehealth",
+  "date": "2026-02-09",
+  "id": "A-00531"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00515",
+  "code": "Blood pressure",
+  "value": "135/76 mmHg",
+  "date": "2026-05-07",
+  "id": "A-00532"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00515",
+  "type": "lab visit",
+  "date": "2026-09-11",
+  "id": "A-00533"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00515",
+  "code": "Blood pressure",
+  "value": "124/82 mmHg",
+  "date": "2026-02-24",
+  "id": "A-00534"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00515",
+  "type": "office visit",
+  "date": "2026-06-05",
+  "id": "A-00535"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00515",
+  "code": "Blood pressure",
+  "value": "112/80 mmHg",
+  "date": "2026-06-20",
+  "id": "A-00536"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00515",
+  "type": "lab visit",
+  "date": "2026-07-14",
+  "id": "A-00537"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00515",
+  "code": "Blood pressure",
+  "value": "133/82 mmHg",
+  "date": "2026-06-21",
+  "id": "A-00538"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00515",
+  "type": "telehealth",
+  "date": "2026-03-11",
+  "id": "A-00539"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00515",
+  "code": "Blood pressure",
+  "value": "131/78 mmHg",
+  "date": "2026-04-13",
+  "id": "A-00540"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00515",
+  "type": "telehealth",
+  "date": "2026-06-10",
+  "id": "A-00541"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00515",
+  "code": "Blood pressure",
+  "value": "123/80 mmHg",
+  "date": "2026-06-13",
+  "id": "A-00542"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00515",
+  "type": "telehealth",
+  "date": "2026-09-09",
+  "id": "A-00543"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00515",
+  "medication": "ibuprofen 600 mg",
+  "authoredOn": "2026-02-11",
+  "status": "active",
+  "id": "A-00544"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Deborah Baker",
+  "birthDate": "1964-04-02",
+  "gender": "M",
+  "zip": "43223",
+  "phone": "614-555-2290",
+  "mrn": "A4708297",
+  "id": "A-00545"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00545",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-02",
+  "status": "active",
+  "id": "A-00546"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00545",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-01-31",
+  "id": "A-00547"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00545",
+  "code": "Blood pressure",
+  "value": "142/71 mmHg",
+  "date": "2026-08-13",
+  "id": "A-00548"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00545",
+  "type": "lab visit",
+  "date": "2026-08-20",
+  "id": "A-00549"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00545",
+  "code": "Blood pressure",
+  "value": "132/70 mmHg",
+  "date": "2026-06-03",
+  "id": "A-00550"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00545",
+  "type": "office visit",
+  "date": "2026-02-28",
+  "id": "A-00551"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00545",
+  "code": "Blood pressure",
+  "value": "113/78 mmHg",
+  "date": "2026-02-25",
+  "id": "A-00552"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00545",
+  "type": "lab visit",
+  "date": "2026-03-26",
+  "id": "A-00553"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00545",
+  "code": "Blood pressure",
+  "value": "127/84 mmHg",
+  "date": "2026-03-31",
+  "id": "A-00554"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00545",
+  "type": "lab visit",
+  "date": "2026-03-23",
+  "id": "A-00555"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00545",
+  "code": "Blood pressure",
+  "value": "133/85 mmHg",
+  "date": "2026-08-07",
+  "id": "A-00556"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00545",
+  "type": "telehealth",
+  "date": "2026-04-29",
+  "id": "A-00557"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00545",
+  "code": "Blood pressure",
+  "value": "137/88 mmHg",
+  "date": "2026-04-05",
+  "id": "A-00558"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00545",
+  "type": "office visit",
+  "date": "2026-08-10",
+  "id": "A-00559"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00545",
+  "code": "Blood pressure",
+  "value": "137/68 mmHg",
+  "date": "2026-04-12",
+  "id": "A-00560"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00545",
+  "type": "telehealth",
+  "date": "2026-10-31",
+  "id": "A-00561"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00545",
+  "code": "Blood pressure",
+  "value": "139/80 mmHg",
+  "date": "2026-01-03",
+  "id": "A-00562"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00545",
+  "type": "lab visit",
+  "date": "2026-04-20",
+  "id": "A-00563"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00545",
+  "code": "Blood pressure",
+  "value": "125/76 mmHg",
+  "date": "2026-02-02",
+  "id": "A-00564"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00545",
+  "type": "lab visit",
+  "date": "2026-02-22",
+  "id": "A-00565"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00545",
+  "code": "Blood pressure",
+  "value": "146/73 mmHg",
+  "date": "2026-07-07",
+  "id": "A-00566"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00545",
+  "type": "telehealth",
+  "date": "2026-04-11",
+  "id": "A-00567"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00545",
+  "text": "Type 2 diabetes mellitus",
+  "code": "E11.9",
+  "recorded": "2026-01-19",
+  "id": "A-00568"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00545",
+  "medication": "metformin 1000 mg",
+  "authoredOn": "2026-01-09",
+  "status": "active",
+  "id": "A-00569"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00545",
+  "code": "HbA1c",
+  "value": "7.1 %",
+  "date": "2026-02-10",
+  "id": "A-00570"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Barbara Scott",
+  "birthDate": "1949-09-25",
+  "gender": "M",
+  "zip": "43211",
+  "phone": "614-555-8787",
+  "mrn": "A9249791",
+  "id": "A-00571"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00571",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-03",
+  "status": "active",
+  "id": "A-00572"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00571",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-01-18",
+  "id": "A-00573"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00571",
+  "code": "Blood pressure",
+  "value": "146/79 mmHg",
+  "date": "2026-10-05",
+  "id": "A-00574"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00571",
+  "type": "office visit",
+  "date": "2026-08-14",
+  "id": "A-00575"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00571",
+  "code": "Blood pressure",
+  "value": "146/74 mmHg",
+  "date": "2026-08-06",
+  "id": "A-00576"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00571",
+  "type": "office visit",
+  "date": "2026-05-07",
+  "id": "A-00577"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00571",
+  "code": "Blood pressure",
+  "value": "131/69 mmHg",
+  "date": "2026-08-19",
+  "id": "A-00578"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00571",
+  "type": "telehealth",
+  "date": "2026-06-28",
+  "id": "A-00579"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00571",
+  "code": "Blood pressure",
+  "value": "117/82 mmHg",
+  "date": "2026-03-02",
+  "id": "A-00580"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00571",
+  "type": "office visit",
+  "date": "2026-04-18",
+  "id": "A-00581"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00571",
+  "code": "Blood pressure",
+  "value": "134/90 mmHg",
+  "date": "2026-08-08",
+  "id": "A-00582"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00571",
+  "type": "office visit",
+  "date": "2026-03-13",
+  "id": "A-00583"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00571",
+  "code": "Blood pressure",
+  "value": "125/74 mmHg",
+  "date": "2026-01-31",
+  "id": "A-00584"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00571",
+  "type": "lab visit",
+  "date": "2026-06-29",
+  "id": "A-00585"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00571",
+  "code": "Blood pressure",
+  "value": "146/76 mmHg",
+  "date": "2026-10-03",
+  "id": "A-00586"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00571",
+  "type": "office visit",
+  "date": "2026-06-15",
+  "id": "A-00587"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00571",
+  "code": "Blood pressure",
+  "value": "130/77 mmHg",
+  "date": "2026-10-21",
+  "id": "A-00588"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00571",
+  "type": "telehealth",
+  "date": "2026-09-21",
+  "id": "A-00589"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00571",
+  "code": "Blood pressure",
+  "value": "118/72 mmHg",
+  "date": "2026-07-30",
+  "id": "A-00590"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00571",
+  "type": "office visit",
+  "date": "2026-05-22",
+  "id": "A-00591"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00571",
+  "code": "Blood pressure",
+  "value": "120/90 mmHg",
+  "date": "2026-03-09",
+  "id": "A-00592"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00571",
+  "type": "office visit",
+  "date": "2026-03-16",
+  "id": "A-00593"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00571",
+  "code": "Blood pressure",
+  "value": "132/75 mmHg",
+  "date": "2026-07-21",
+  "id": "A-00594"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00571",
+  "type": "telehealth",
+  "date": "2026-03-14",
+  "id": "A-00595"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00571",
+  "code": "Blood pressure",
+  "value": "148/88 mmHg",
+  "date": "2026-05-18",
+  "id": "A-00596"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00571",
+  "type": "lab visit",
+  "date": "2026-08-01",
+  "id": "A-00597"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00571",
+  "code": "Blood pressure",
+  "value": "136/82 mmHg",
+  "date": "2026-02-08",
+  "id": "A-00598"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00571",
+  "type": "lab visit",
+  "date": "2026-02-17",
+  "id": "A-00599"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00571",
+  "code": "Blood pressure",
+  "value": "137/84 mmHg",
+  "date": "2026-05-23",
+  "id": "A-00600"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00571",
+  "type": "lab visit",
+  "date": "2026-07-08",
+  "id": "A-00601"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00571",
+  "medication": "metformin 1000 mg",
+  "authoredOn": "2026-02-11",
+  "status": "active",
+  "id": "A-00602"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00571",
+  "text": "Type 2 diabetes mellitus",
+  "code": "E11.9",
+  "recorded": "2026-01-24",
+  "id": "A-00603"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Katherine Anderson",
+  "birthDate": "1978-10-14",
+  "gender": "M",
+  "zip": "43221",
+  "phone": "614-555-4295",
+  "mrn": "A6125594",
+  "id": "A-00604"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00604",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-31",
+  "status": "active",
+  "id": "A-00605"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00604",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-01-05",
+  "id": "A-00606"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00604",
+  "code": "Blood pressure",
+  "value": "142/70 mmHg",
+  "date": "2026-04-28",
+  "id": "A-00607"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00604",
+  "type": "telehealth",
+  "date": "2026-02-15",
+  "id": "A-00608"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00604",
+  "code": "Blood pressure",
+  "value": "118/71 mmHg",
+  "date": "2026-06-10",
+  "id": "A-00609"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00604",
+  "type": "telehealth",
+  "date": "2026-06-03",
+  "id": "A-00610"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00604",
+  "code": "Blood pressure",
+  "value": "120/80 mmHg",
+  "date": "2026-03-10",
+  "id": "A-00611"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00604",
+  "type": "lab visit",
+  "date": "2026-03-15",
+  "id": "A-00612"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00604",
+  "code": "Blood pressure",
+  "value": "116/84 mmHg",
+  "date": "2026-10-16",
+  "id": "A-00613"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00604",
+  "type": "office visit",
+  "date": "2026-03-26",
+  "id": "A-00614"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00604",
+  "code": "Blood pressure",
+  "value": "140/79 mmHg",
+  "date": "2026-04-20",
+  "id": "A-00615"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00604",
+  "type": "lab visit",
+  "date": "2026-03-19",
+  "id": "A-00616"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00604",
+  "code": "Blood pressure",
+  "value": "138/87 mmHg",
+  "date": "2026-08-15",
+  "id": "A-00617"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00604",
+  "type": "office visit",
+  "date": "2026-02-14",
+  "id": "A-00618"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00604",
+  "code": "Blood pressure",
+  "value": "118/72 mmHg",
+  "date": "2026-03-05",
+  "id": "A-00619"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00604",
+  "type": "lab visit",
+  "date": "2026-07-16",
+  "id": "A-00620"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00604",
+  "code": "Blood pressure",
+  "value": "134/81 mmHg",
+  "date": "2026-06-11",
+  "id": "A-00621"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00604",
+  "type": "office visit",
+  "date": "2026-05-07",
+  "id": "A-00622"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00604",
+  "code": "Blood pressure",
+  "value": "129/88 mmHg",
+  "date": "2026-02-13",
+  "id": "A-00623"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00604",
+  "type": "office visit",
+  "date": "2026-10-11",
+  "id": "A-00624"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00604",
+  "medication": "ibuprofen 600 mg",
+  "authoredOn": "2026-02-21",
+  "status": "active",
+  "id": "A-00625"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Joseph Walker",
+  "birthDate": "1968-08-17",
+  "gender": "F",
+  "zip": "43201",
+  "phone": "614-555-5061",
+  "mrn": "A5003671",
+  "id": "A-00626"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00626",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-01-08",
+  "status": "active",
+  "id": "A-00627"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00626",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-01-01",
+  "id": "A-00628"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00626",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-24",
+  "status": "active",
+  "id": "A-00629"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00626",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-01-09",
+  "id": "A-00630"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00626",
+  "code": "Blood pressure",
+  "value": "116/83 mmHg",
+  "date": "2026-08-22",
+  "id": "A-00631"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00626",
+  "type": "lab visit",
+  "date": "2026-07-04",
+  "id": "A-00632"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00626",
+  "code": "Blood pressure",
+  "value": "115/83 mmHg",
+  "date": "2026-10-18",
+  "id": "A-00633"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00626",
+  "type": "office visit",
+  "date": "2026-07-08",
+  "id": "A-00634"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00626",
+  "code": "Blood pressure",
+  "value": "122/76 mmHg",
+  "date": "2026-02-22",
+  "id": "A-00635"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00626",
+  "type": "lab visit",
+  "date": "2026-03-01",
+  "id": "A-00636"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00626",
+  "code": "Blood pressure",
+  "value": "126/91 mmHg",
+  "date": "2026-09-18",
+  "id": "A-00637"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00626",
+  "type": "office visit",
+  "date": "2026-01-23",
+  "id": "A-00638"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00626",
+  "code": "Blood pressure",
+  "value": "112/75 mmHg",
+  "date": "2026-01-24",
+  "id": "A-00639"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00626",
+  "type": "telehealth",
+  "date": "2026-07-06",
+  "id": "A-00640"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00626",
+  "code": "Blood pressure",
+  "value": "136/72 mmHg",
+  "date": "2026-04-02",
+  "id": "A-00641"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00626",
+  "type": "office visit",
+  "date": "2026-10-11",
+  "id": "A-00642"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00626",
+  "code": "Blood pressure",
+  "value": "138/75 mmHg",
+  "date": "2026-06-14",
+  "id": "A-00643"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00626",
+  "type": "office visit",
+  "date": "2026-08-02",
+  "id": "A-00644"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00626",
+  "code": "Blood pressure",
+  "value": "132/76 mmHg",
+  "date": "2026-02-09",
+  "id": "A-00645"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00626",
+  "type": "lab visit",
+  "date": "2026-07-10",
+  "id": "A-00646"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00626",
+  "code": "Blood pressure",
+  "value": "119/84 mmHg",
+  "date": "2026-01-27",
+  "id": "A-00647"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00626",
+  "type": "office visit",
+  "date": "2026-04-25",
+  "id": "A-00648"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00626",
+  "code": "Blood pressure",
+  "value": "145/69 mmHg",
+  "date": "2026-07-25",
+  "id": "A-00649"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00626",
+  "type": "office visit",
+  "date": "2026-08-27",
+  "id": "A-00650"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00626",
+  "code": "Blood pressure",
+  "value": "130/92 mmHg",
+  "date": "2026-06-09",
+  "id": "A-00651"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00626",
+  "type": "telehealth",
+  "date": "2026-02-14",
+  "id": "A-00652"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00626",
+  "code": "Blood pressure",
+  "value": "147/82 mmHg",
+  "date": "2026-01-05",
+  "id": "A-00653"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00626",
+  "type": "telehealth",
+  "date": "2026-04-13",
+  "id": "A-00654"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00626",
+  "medication": "lisinopril 20 mg",
+  "authoredOn": "2026-02-10",
+  "status": "active",
+  "id": "A-00655"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00626",
+  "text": "Hypertension",
+  "code": "",
+  "recorded": "2026-02-22",
+  "id": "A-00656"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Elizabeth Thomas",
+  "birthDate": "1946-10-18",
+  "gender": "M",
+  "zip": "43211",
+  "phone": "614-555-4608",
+  "mrn": "A5562662",
+  "id": "A-00657"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00657",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-11",
+  "status": "active",
+  "id": "A-00658"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00657",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-01-29",
+  "id": "A-00659"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00657",
+  "code": "Blood pressure",
+  "value": "131/90 mmHg",
+  "date": "2026-01-21",
+  "id": "A-00660"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00657",
+  "type": "office visit",
+  "date": "2026-06-17",
+  "id": "A-00661"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00657",
+  "code": "Blood pressure",
+  "value": "121/70 mmHg",
+  "date": "2026-05-08",
+  "id": "A-00662"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00657",
+  "type": "telehealth",
+  "date": "2026-07-22",
+  "id": "A-00663"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00657",
+  "code": "Blood pressure",
+  "value": "144/69 mmHg",
+  "date": "2026-06-03",
+  "id": "A-00664"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00657",
+  "type": "telehealth",
+  "date": "2026-03-31",
+  "id": "A-00665"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00657",
+  "code": "Blood pressure",
+  "value": "113/80 mmHg",
+  "date": "2026-08-20",
+  "id": "A-00666"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00657",
+  "type": "lab visit",
+  "date": "2026-10-09",
+  "id": "A-00667"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00657",
+  "code": "Blood pressure",
+  "value": "127/71 mmHg",
+  "date": "2026-08-25",
+  "id": "A-00668"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00657",
+  "type": "office visit",
+  "date": "2026-03-13",
+  "id": "A-00669"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00657",
+  "code": "Blood pressure",
+  "value": "119/68 mmHg",
+  "date": "2026-02-01",
+  "id": "A-00670"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00657",
+  "type": "office visit",
+  "date": "2026-03-08",
+  "id": "A-00671"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00657",
+  "code": "Blood pressure",
+  "value": "124/80 mmHg",
+  "date": "2026-07-10",
+  "id": "A-00672"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00657",
+  "type": "lab visit",
+  "date": "2026-02-13",
+  "id": "A-00673"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00657",
+  "code": "Blood pressure",
+  "value": "128/70 mmHg",
+  "date": "2026-01-12",
+  "id": "A-00674"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00657",
+  "type": "office visit",
+  "date": "2026-04-12",
+  "id": "A-00675"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00657",
+  "code": "Blood pressure",
+  "value": "140/72 mmHg",
+  "date": "2026-02-17",
+  "id": "A-00676"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00657",
+  "type": "telehealth",
+  "date": "2026-03-04",
+  "id": "A-00677"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00657",
+  "code": "Blood pressure",
+  "value": "114/82 mmHg",
+  "date": "2026-01-26",
+  "id": "A-00678"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00657",
+  "type": "office visit",
+  "date": "2026-10-21",
+  "id": "A-00679"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00657",
+  "code": "Blood pressure",
+  "value": "139/91 mmHg",
+  "date": "2026-07-22",
+  "id": "A-00680"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00657",
+  "type": "telehealth",
+  "date": "2026-01-16",
+  "id": "A-00681"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00657",
+  "code": "Blood pressure",
+  "value": "136/89 mmHg",
+  "date": "2026-08-07",
+  "id": "A-00682"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00657",
+  "type": "office visit",
+  "date": "2026-07-01",
+  "id": "A-00683"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00657",
+  "code": "Blood pressure",
+  "value": "125/73 mmHg",
+  "date": "2026-05-21",
+  "id": "A-00684"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00657",
+  "type": "telehealth",
+  "date": "2026-08-17",
+  "id": "A-00685"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00657",
+  "code": "Blood pressure",
+  "value": "121/69 mmHg",
+  "date": "2026-05-06",
+  "id": "A-00686"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00657",
+  "type": "lab visit",
+  "date": "2026-06-01",
+  "id": "A-00687"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00657",
+  "medication": "metformin 1000 mg",
+  "authoredOn": "2026-01-18",
+  "status": "active",
+  "id": "A-00688"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00657",
+  "text": "Type 2 diabetes mellitus",
+  "code": "E11.9",
+  "recorded": "2026-02-04",
+  "id": "A-00689"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Elizabeth Young",
+  "birthDate": "1985-01-08",
+  "gender": "M",
+  "zip": "43201",
+  "phone": "614-555-6413",
+  "mrn": "A3914404",
+  "id": "A-00690"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00690",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-06",
+  "status": "active",
+  "id": "A-00691"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00690",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-01-13",
+  "id": "A-00692"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00690",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-02",
+  "status": "active",
+  "id": "A-00693"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00690",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-02-03",
+  "id": "A-00694"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00690",
+  "code": "Blood pressure",
+  "value": "121/92 mmHg",
+  "date": "2026-02-26",
+  "id": "A-00695"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00690",
+  "type": "lab visit",
+  "date": "2026-07-06",
+  "id": "A-00696"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00690",
+  "code": "Blood pressure",
+  "value": "116/79 mmHg",
+  "date": "2026-07-22",
+  "id": "A-00697"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00690",
+  "type": "lab visit",
+  "date": "2026-02-21",
+  "id": "A-00698"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00690",
+  "code": "Blood pressure",
+  "value": "133/77 mmHg",
+  "date": "2026-06-15",
+  "id": "A-00699"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00690",
+  "type": "office visit",
+  "date": "2026-03-22",
+  "id": "A-00700"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00690",
+  "code": "Blood pressure",
+  "value": "139/88 mmHg",
+  "date": "2026-09-07",
+  "id": "A-00701"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00690",
+  "type": "lab visit",
+  "date": "2026-06-12",
+  "id": "A-00702"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00690",
+  "code": "Blood pressure",
+  "value": "123/90 mmHg",
+  "date": "2026-10-15",
+  "id": "A-00703"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00690",
+  "type": "lab visit",
+  "date": "2026-07-02",
+  "id": "A-00704"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00690",
+  "code": "Blood pressure",
+  "value": "126/89 mmHg",
+  "date": "2026-10-29",
+  "id": "A-00705"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00690",
+  "type": "office visit",
+  "date": "2026-07-13",
+  "id": "A-00706"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00690",
+  "code": "Blood pressure",
+  "value": "131/91 mmHg",
+  "date": "2026-05-31",
+  "id": "A-00707"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00690",
+  "type": "office visit",
+  "date": "2026-04-01",
+  "id": "A-00708"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00690",
+  "code": "Blood pressure",
+  "value": "112/90 mmHg",
+  "date": "2026-10-21",
+  "id": "A-00709"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00690",
+  "type": "telehealth",
+  "date": "2026-10-18",
+  "id": "A-00710"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00690",
+  "code": "Blood pressure",
+  "value": "114/73 mmHg",
+  "date": "2026-06-12",
+  "id": "A-00711"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00690",
+  "type": "lab visit",
+  "date": "2026-04-24",
+  "id": "A-00712"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00690",
+  "code": "Blood pressure",
+  "value": "148/71 mmHg",
+  "date": "2026-09-12",
+  "id": "A-00713"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00690",
+  "type": "office visit",
+  "date": "2026-06-19",
+  "id": "A-00714"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00690",
+  "code": "Blood pressure",
+  "value": "116/75 mmHg",
+  "date": "2026-06-27",
+  "id": "A-00715"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00690",
+  "type": "telehealth",
+  "date": "2026-03-27",
+  "id": "A-00716"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00690",
+  "code": "Blood pressure",
+  "value": "117/90 mmHg",
+  "date": "2026-06-21",
+  "id": "A-00717"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00690",
+  "type": "telehealth",
+  "date": "2026-01-06",
+  "id": "A-00718"
+ },
+ {
+  "resourceType": "AllergyIntolerance",
+  "patient": "A-00690",
+  "substance": "Penicillin",
+  "reaction": "hives",
+  "recorded": "2019-05-02",
+  "id": "A-00719"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Daniel Wilson",
+  "birthDate": "1962-11-16",
+  "gender": "M",
+  "zip": "43221",
+  "phone": "614-555-3167",
+  "mrn": "A3635764",
+  "id": "A-00720"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00720",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-22",
+  "status": "active",
+  "id": "A-00721"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00720",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-01-14",
+  "id": "A-00722"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00720",
+  "code": "Blood pressure",
+  "value": "118/69 mmHg",
+  "date": "2026-07-21",
+  "id": "A-00723"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00720",
+  "type": "lab visit",
+  "date": "2026-10-09",
+  "id": "A-00724"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00720",
+  "code": "Blood pressure",
+  "value": "143/72 mmHg",
+  "date": "2026-01-28",
+  "id": "A-00725"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00720",
+  "type": "telehealth",
+  "date": "2026-01-02",
+  "id": "A-00726"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00720",
+  "code": "Blood pressure",
+  "value": "139/70 mmHg",
+  "date": "2026-05-31",
+  "id": "A-00727"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00720",
+  "type": "lab visit",
+  "date": "2026-09-03",
+  "id": "A-00728"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00720",
+  "code": "Blood pressure",
+  "value": "124/71 mmHg",
+  "date": "2026-01-14",
+  "id": "A-00729"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00720",
+  "type": "office visit",
+  "date": "2026-03-29",
+  "id": "A-00730"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00720",
+  "code": "Blood pressure",
+  "value": "130/70 mmHg",
+  "date": "2026-08-31",
+  "id": "A-00731"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00720",
+  "type": "office visit",
+  "date": "2026-06-07",
+  "id": "A-00732"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00720",
+  "code": "Blood pressure",
+  "value": "137/83 mmHg",
+  "date": "2026-09-08",
+  "id": "A-00733"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00720",
+  "type": "lab visit",
+  "date": "2026-05-16",
+  "id": "A-00734"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00720",
+  "code": "Blood pressure",
+  "value": "117/88 mmHg",
+  "date": "2026-10-06",
+  "id": "A-00735"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00720",
+  "type": "telehealth",
+  "date": "2026-04-05",
+  "id": "A-00736"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00720",
+  "code": "Blood pressure",
+  "value": "135/80 mmHg",
+  "date": "2026-07-09",
+  "id": "A-00737"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00720",
+  "type": "office visit",
+  "date": "2026-08-17",
+  "id": "A-00738"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00720",
+  "code": "Blood pressure",
+  "value": "114/76 mmHg",
+  "date": "2026-08-14",
+  "id": "A-00739"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00720",
+  "type": "telehealth",
+  "date": "2026-05-15",
+  "id": "A-00740"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00720",
+  "medication": "lisinopril 20 mg",
+  "authoredOn": "2026-01-04",
+  "status": "active",
+  "id": "A-00741"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Anthony Thompson",
+  "birthDate": "1960-08-26",
+  "gender": "F",
+  "zip": "43206",
+  "phone": "614-555-2545",
+  "mrn": "A8966231",
+  "id": "A-00742"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00742",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-02-18",
+  "status": "active",
+  "id": "A-00743"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00742",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-01-29",
+  "id": "A-00744"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00742",
+  "code": "Blood pressure",
+  "value": "128/78 mmHg",
+  "date": "2026-02-04",
+  "id": "A-00745"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00742",
+  "type": "office visit",
+  "date": "2026-07-18",
+  "id": "A-00746"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00742",
+  "code": "Blood pressure",
+  "value": "147/80 mmHg",
+  "date": "2026-10-10",
+  "id": "A-00747"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00742",
+  "type": "telehealth",
+  "date": "2026-05-22",
+  "id": "A-00748"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00742",
+  "code": "Blood pressure",
+  "value": "145/82 mmHg",
+  "date": "2026-01-07",
+  "id": "A-00749"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00742",
+  "type": "lab visit",
+  "date": "2026-10-28",
+  "id": "A-00750"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00742",
+  "code": "Blood pressure",
+  "value": "145/81 mmHg",
+  "date": "2026-02-27",
+  "id": "A-00751"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00742",
+  "type": "telehealth",
+  "date": "2026-03-18",
+  "id": "A-00752"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00742",
+  "code": "Blood pressure",
+  "value": "121/86 mmHg",
+  "date": "2026-10-29",
+  "id": "A-00753"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00742",
+  "type": "lab visit",
+  "date": "2026-02-21",
+  "id": "A-00754"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00742",
+  "code": "Blood pressure",
+  "value": "118/86 mmHg",
+  "date": "2026-02-21",
+  "id": "A-00755"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00742",
+  "type": "telehealth",
+  "date": "2026-10-02",
+  "id": "A-00756"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00742",
+  "code": "Blood pressure",
+  "value": "134/81 mmHg",
+  "date": "2026-05-16",
+  "id": "A-00757"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00742",
+  "type": "telehealth",
+  "date": "2026-09-06",
+  "id": "A-00758"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00742",
+  "code": "Blood pressure",
+  "value": "148/87 mmHg",
+  "date": "2026-08-31",
+  "id": "A-00759"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00742",
+  "type": "office visit",
+  "date": "2026-03-30",
+  "id": "A-00760"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00742",
+  "code": "Blood pressure",
+  "value": "129/80 mmHg",
+  "date": "2026-03-15",
+  "id": "A-00761"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00742",
+  "type": "lab visit",
+  "date": "2026-07-25",
+  "id": "A-00762"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00742",
+  "code": "Blood pressure",
+  "value": "114/80 mmHg",
+  "date": "2026-06-19",
+  "id": "A-00763"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00742",
+  "type": "lab visit",
+  "date": "2026-05-02",
+  "id": "A-00764"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00742",
+  "code": "Blood pressure",
+  "value": "115/91 mmHg",
+  "date": "2026-09-01",
+  "id": "A-00765"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00742",
+  "type": "telehealth",
+  "date": "2026-07-10",
+  "id": "A-00766"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00742",
+  "code": "Blood pressure",
+  "value": "113/78 mmHg",
+  "date": "2026-06-05",
+  "id": "A-00767"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00742",
+  "type": "telehealth",
+  "date": "2026-05-24",
+  "id": "A-00768"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00742",
+  "code": "Blood pressure",
+  "value": "143/90 mmHg",
+  "date": "2026-02-20",
+  "id": "A-00769"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00742",
+  "type": "office visit",
+  "date": "2026-03-10",
+  "id": "A-00770"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00742",
+  "code": "Blood pressure",
+  "value": "131/91 mmHg",
+  "date": "2026-08-15",
+  "id": "A-00771"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00742",
+  "type": "telehealth",
+  "date": "2026-05-18",
+  "id": "A-00772"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00742",
+  "medication": "ibuprofen 600 mg",
+  "authoredOn": "2026-02-24",
+  "status": "active",
+  "id": "A-00773"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Susan Moore",
+  "birthDate": "1972-07-15",
+  "gender": "M",
+  "zip": "43205",
+  "phone": "614-555-1993",
+  "mrn": "A3905824",
+  "id": "A-00774"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00774",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-30",
+  "status": "active",
+  "id": "A-00775"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00774",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-01-17",
+  "id": "A-00776"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00774",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-05",
+  "status": "active",
+  "id": "A-00777"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00774",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-02-11",
+  "id": "A-00778"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00774",
+  "code": "Blood pressure",
+  "value": "131/74 mmHg",
+  "date": "2026-03-18",
+  "id": "A-00779"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00774",
+  "type": "lab visit",
+  "date": "2026-05-04",
+  "id": "A-00780"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00774",
+  "code": "Blood pressure",
+  "value": "115/87 mmHg",
+  "date": "2026-07-26",
+  "id": "A-00781"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00774",
+  "type": "lab visit",
+  "date": "2026-06-13",
+  "id": "A-00782"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00774",
+  "code": "Blood pressure",
+  "value": "120/91 mmHg",
+  "date": "2026-01-14",
+  "id": "A-00783"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00774",
+  "type": "lab visit",
+  "date": "2026-09-12",
+  "id": "A-00784"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00774",
+  "code": "Blood pressure",
+  "value": "130/76 mmHg",
+  "date": "2026-08-03",
+  "id": "A-00785"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00774",
+  "type": "telehealth",
+  "date": "2026-07-18",
+  "id": "A-00786"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00774",
+  "code": "Blood pressure",
+  "value": "114/86 mmHg",
+  "date": "2026-10-20",
+  "id": "A-00787"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00774",
+  "type": "office visit",
+  "date": "2026-06-25",
+  "id": "A-00788"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00774",
+  "code": "Blood pressure",
+  "value": "126/89 mmHg",
+  "date": "2026-10-01",
+  "id": "A-00789"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00774",
+  "type": "lab visit",
+  "date": "2026-09-01",
+  "id": "A-00790"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00774",
+  "code": "Blood pressure",
+  "value": "134/84 mmHg",
+  "date": "2026-06-03",
+  "id": "A-00791"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00774",
+  "type": "office visit",
+  "date": "2026-10-13",
+  "id": "A-00792"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00774",
+  "code": "Blood pressure",
+  "value": "123/77 mmHg",
+  "date": "2026-02-19",
+  "id": "A-00793"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00774",
+  "type": "telehealth",
+  "date": "2026-03-07",
+  "id": "A-00794"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00774",
+  "code": "Blood pressure",
+  "value": "128/91 mmHg",
+  "date": "2026-10-14",
+  "id": "A-00795"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00774",
+  "type": "office visit",
+  "date": "2026-06-21",
+  "id": "A-00796"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00774",
+  "code": "Blood pressure",
+  "value": "117/75 mmHg",
+  "date": "2026-07-01",
+  "id": "A-00797"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00774",
+  "type": "office visit",
+  "date": "2026-06-07",
+  "id": "A-00798"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00774",
+  "code": "Blood pressure",
+  "value": "138/78 mmHg",
+  "date": "2026-07-10",
+  "id": "A-00799"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00774",
+  "type": "telehealth",
+  "date": "2026-10-27",
+  "id": "A-00800"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00774",
+  "code": "Blood pressure",
+  "value": "130/82 mmHg",
+  "date": "2026-03-02",
+  "id": "A-00801"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00774",
+  "type": "telehealth",
+  "date": "2026-01-28",
+  "id": "A-00802"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00774",
+  "code": "Blood pressure",
+  "value": "116/83 mmHg",
+  "date": "2026-04-10",
+  "id": "A-00803"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00774",
+  "type": "lab visit",
+  "date": "2026-03-03",
+  "id": "A-00804"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00774",
+  "medication": "metformin 1000 mg",
+  "authoredOn": "2026-01-20",
+  "status": "active",
+  "id": "A-00805"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00774",
+  "text": "Type 2 diabetes mellitus",
+  "code": "E11.9",
+  "recorded": "2026-01-09",
+  "id": "A-00806"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Thomas Wright",
+  "birthDate": "1951-04-07",
+  "gender": "M",
+  "zip": "43207",
+  "phone": "614-555-8350",
+  "mrn": "A5879280",
+  "id": "A-00807"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00807",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-01-28",
+  "status": "active",
+  "id": "A-00808"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00807",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-02-26",
+  "id": "A-00809"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00807",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-15",
+  "status": "active",
+  "id": "A-00810"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00807",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-02-16",
+  "id": "A-00811"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00807",
+  "code": "Blood pressure",
+  "value": "114/80 mmHg",
+  "date": "2026-05-11",
+  "id": "A-00812"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00807",
+  "type": "lab visit",
+  "date": "2026-01-25",
+  "id": "A-00813"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00807",
+  "code": "Blood pressure",
+  "value": "115/89 mmHg",
+  "date": "2026-02-25",
+  "id": "A-00814"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00807",
+  "type": "lab visit",
+  "date": "2026-01-11",
+  "id": "A-00815"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00807",
+  "code": "Blood pressure",
+  "value": "115/90 mmHg",
+  "date": "2026-03-01",
+  "id": "A-00816"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00807",
+  "type": "telehealth",
+  "date": "2026-08-16",
+  "id": "A-00817"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00807",
+  "code": "Blood pressure",
+  "value": "136/71 mmHg",
+  "date": "2026-10-08",
+  "id": "A-00818"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00807",
+  "type": "telehealth",
+  "date": "2026-08-31",
+  "id": "A-00819"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00807",
+  "code": "Blood pressure",
+  "value": "121/74 mmHg",
+  "date": "2026-01-05",
+  "id": "A-00820"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00807",
+  "type": "telehealth",
+  "date": "2026-08-04",
+  "id": "A-00821"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00807",
+  "code": "Blood pressure",
+  "value": "118/89 mmHg",
+  "date": "2026-09-24",
+  "id": "A-00822"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00807",
+  "type": "telehealth",
+  "date": "2026-03-12",
+  "id": "A-00823"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00807",
+  "code": "Blood pressure",
+  "value": "138/71 mmHg",
+  "date": "2026-09-19",
+  "id": "A-00824"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00807",
+  "type": "lab visit",
+  "date": "2026-03-02",
+  "id": "A-00825"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00807",
+  "code": "Blood pressure",
+  "value": "130/71 mmHg",
+  "date": "2026-02-24",
+  "id": "A-00826"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00807",
+  "type": "telehealth",
+  "date": "2026-04-12",
+  "id": "A-00827"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00807",
+  "code": "Blood pressure",
+  "value": "124/92 mmHg",
+  "date": "2026-05-15",
+  "id": "A-00828"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00807",
+  "type": "lab visit",
+  "date": "2026-04-14",
+  "id": "A-00829"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00807",
+  "code": "Blood pressure",
+  "value": "134/90 mmHg",
+  "date": "2026-07-29",
+  "id": "A-00830"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00807",
+  "type": "telehealth",
+  "date": "2026-03-24",
+  "id": "A-00831"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00807",
+  "code": "Blood pressure",
+  "value": "114/85 mmHg",
+  "date": "2026-09-12",
+  "id": "A-00832"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00807",
+  "type": "office visit",
+  "date": "2026-09-04",
+  "id": "A-00833"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00807",
+  "code": "Blood pressure",
+  "value": "133/75 mmHg",
+  "date": "2026-01-02",
+  "id": "A-00834"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00807",
+  "type": "office visit",
+  "date": "2026-02-15",
+  "id": "A-00835"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00807",
+  "code": "Blood pressure",
+  "value": "119/86 mmHg",
+  "date": "2026-09-10",
+  "id": "A-00836"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00807",
+  "type": "office visit",
+  "date": "2026-02-16",
+  "id": "A-00837"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00807",
+  "code": "Blood pressure",
+  "value": "144/70 mmHg",
+  "date": "2026-02-21",
+  "id": "A-00838"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00807",
+  "type": "telehealth",
+  "date": "2026-04-29",
+  "id": "A-00839"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00807",
+  "text": "Type 2 diabetes mellitus",
+  "code": "E11.9",
+  "recorded": "2026-01-04",
+  "id": "A-00840"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00807",
+  "medication": "metformin 1000 mg",
+  "authoredOn": "2026-01-07",
+  "status": "active",
+  "id": "A-00841"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00807",
+  "code": "HbA1c",
+  "value": "7.1 %",
+  "date": "2026-02-10",
+  "id": "A-00842"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00807",
+  "code": "HbA1c",
+  "value": "8.9 %",
+  "date": "2026-08-20",
+  "id": "A-00843"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Susan Miller",
+  "birthDate": "1962-08-08",
+  "gender": "M",
+  "zip": "43220",
+  "phone": "614-555-2604",
+  "mrn": "A3860721",
+  "id": "A-00844"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00844",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-02-09",
+  "status": "active",
+  "id": "A-00845"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00844",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-01-18",
+  "id": "A-00846"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00844",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-24",
+  "status": "active",
+  "id": "A-00847"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00844",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-01-31",
+  "id": "A-00848"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00844",
+  "code": "Blood pressure",
+  "value": "142/86 mmHg",
+  "date": "2026-08-13",
+  "id": "A-00849"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00844",
+  "type": "office visit",
+  "date": "2026-07-14",
+  "id": "A-00850"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00844",
+  "code": "Blood pressure",
+  "value": "134/87 mmHg",
+  "date": "2026-01-15",
+  "id": "A-00851"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00844",
+  "type": "lab visit",
+  "date": "2026-03-08",
+  "id": "A-00852"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00844",
+  "code": "Blood pressure",
+  "value": "142/83 mmHg",
+  "date": "2026-02-27",
+  "id": "A-00853"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00844",
+  "type": "telehealth",
+  "date": "2026-08-14",
+  "id": "A-00854"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00844",
+  "code": "Blood pressure",
+  "value": "114/70 mmHg",
+  "date": "2026-05-14",
+  "id": "A-00855"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00844",
+  "type": "lab visit",
+  "date": "2026-06-10",
+  "id": "A-00856"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00844",
+  "code": "Blood pressure",
+  "value": "112/90 mmHg",
+  "date": "2026-09-26",
+  "id": "A-00857"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00844",
+  "type": "lab visit",
+  "date": "2026-10-23",
+  "id": "A-00858"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00844",
+  "code": "Blood pressure",
+  "value": "148/75 mmHg",
+  "date": "2026-06-23",
+  "id": "A-00859"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00844",
+  "type": "lab visit",
+  "date": "2026-09-25",
+  "id": "A-00860"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00844",
+  "code": "Blood pressure",
+  "value": "118/81 mmHg",
+  "date": "2026-05-08",
+  "id": "A-00861"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00844",
+  "type": "telehealth",
+  "date": "2026-06-27",
+  "id": "A-00862"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00844",
+  "code": "Blood pressure",
+  "value": "136/72 mmHg",
+  "date": "2026-10-13",
+  "id": "A-00863"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00844",
+  "type": "lab visit",
+  "date": "2026-01-28",
+  "id": "A-00864"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00844",
+  "code": "Blood pressure",
+  "value": "112/88 mmHg",
+  "date": "2026-03-22",
+  "id": "A-00865"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00844",
+  "type": "lab visit",
+  "date": "2026-08-29",
+  "id": "A-00866"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00844",
+  "code": "Blood pressure",
+  "value": "143/73 mmHg",
+  "date": "2026-02-08",
+  "id": "A-00867"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00844",
+  "type": "telehealth",
+  "date": "2026-06-14",
+  "id": "A-00868"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00844",
+  "code": "Blood pressure",
+  "value": "127/78 mmHg",
+  "date": "2026-05-23",
+  "id": "A-00869"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00844",
+  "type": "office visit",
+  "date": "2026-09-17",
+  "id": "A-00870"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00844",
+  "code": "Blood pressure",
+  "value": "126/85 mmHg",
+  "date": "2026-07-13",
+  "id": "A-00871"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00844",
+  "type": "telehealth",
+  "date": "2026-05-01",
+  "id": "A-00872"
+ },
+ {
+  "resourceType": "AllergyIntolerance",
+  "patient": "A-00844",
+  "substance": "Penicillin",
+  "reaction": "hives",
+  "recorded": "2019-05-02",
+  "id": "A-00873"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Jessica Scott",
+  "birthDate": "1945-02-25",
+  "gender": "M",
+  "zip": "43206",
+  "phone": "614-555-7658",
+  "mrn": "A2991570",
+  "id": "A-00874"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00874",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-09",
+  "status": "active",
+  "id": "A-00875"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00874",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-02-10",
+  "id": "A-00876"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00874",
+  "code": "Blood pressure",
+  "value": "147/92 mmHg",
+  "date": "2026-08-31",
+  "id": "A-00877"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00874",
+  "type": "lab visit",
+  "date": "2026-07-06",
+  "id": "A-00878"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00874",
+  "code": "Blood pressure",
+  "value": "140/71 mmHg",
+  "date": "2026-02-19",
+  "id": "A-00879"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00874",
+  "type": "lab visit",
+  "date": "2026-04-24",
+  "id": "A-00880"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00874",
+  "code": "Blood pressure",
+  "value": "112/78 mmHg",
+  "date": "2026-07-01",
+  "id": "A-00881"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00874",
+  "type": "lab visit",
+  "date": "2026-05-30",
+  "id": "A-00882"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00874",
+  "code": "Blood pressure",
+  "value": "147/84 mmHg",
+  "date": "2026-07-11",
+  "id": "A-00883"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00874",
+  "type": "lab visit",
+  "date": "2026-02-24",
+  "id": "A-00884"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00874",
+  "code": "Blood pressure",
+  "value": "114/73 mmHg",
+  "date": "2026-09-10",
+  "id": "A-00885"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00874",
+  "type": "office visit",
+  "date": "2026-07-29",
+  "id": "A-00886"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00874",
+  "code": "Blood pressure",
+  "value": "118/76 mmHg",
+  "date": "2026-04-11",
+  "id": "A-00887"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00874",
+  "type": "office visit",
+  "date": "2026-03-03",
+  "id": "A-00888"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00874",
+  "code": "Blood pressure",
+  "value": "137/74 mmHg",
+  "date": "2026-08-23",
+  "id": "A-00889"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00874",
+  "type": "office visit",
+  "date": "2026-06-23",
+  "id": "A-00890"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00874",
+  "code": "Blood pressure",
+  "value": "118/92 mmHg",
+  "date": "2026-08-01",
+  "id": "A-00891"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00874",
+  "type": "office visit",
+  "date": "2026-10-29",
+  "id": "A-00892"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00874",
+  "code": "Blood pressure",
+  "value": "119/92 mmHg",
+  "date": "2026-08-19",
+  "id": "A-00893"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00874",
+  "type": "telehealth",
+  "date": "2026-10-29",
+  "id": "A-00894"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00874",
+  "code": "Blood pressure",
+  "value": "144/72 mmHg",
+  "date": "2026-09-13",
+  "id": "A-00895"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00874",
+  "type": "office visit",
+  "date": "2026-09-29",
+  "id": "A-00896"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Barbara Davis",
+  "birthDate": "1970-01-06",
+  "gender": "F",
+  "zip": "43201",
+  "phone": "614-555-7396",
+  "mrn": "A3438177",
+  "id": "A-00897"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00897",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-02-14",
+  "status": "active",
+  "id": "A-00898"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00897",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-02-20",
+  "id": "A-00899"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00897",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-17",
+  "status": "active",
+  "id": "A-00900"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00897",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-02-11",
+  "id": "A-00901"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00897",
+  "code": "Blood pressure",
+  "value": "147/69 mmHg",
+  "date": "2026-01-07",
+  "id": "A-00902"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00897",
+  "type": "lab visit",
+  "date": "2026-05-09",
+  "id": "A-00903"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00897",
+  "code": "Blood pressure",
+  "value": "124/87 mmHg",
+  "date": "2026-08-15",
+  "id": "A-00904"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00897",
+  "type": "office visit",
+  "date": "2026-07-08",
+  "id": "A-00905"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00897",
+  "code": "Blood pressure",
+  "value": "146/91 mmHg",
+  "date": "2026-04-11",
+  "id": "A-00906"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00897",
+  "type": "lab visit",
+  "date": "2026-04-10",
+  "id": "A-00907"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00897",
+  "code": "Blood pressure",
+  "value": "130/82 mmHg",
+  "date": "2026-04-01",
+  "id": "A-00908"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00897",
+  "type": "lab visit",
+  "date": "2026-02-08",
+  "id": "A-00909"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00897",
+  "code": "Blood pressure",
+  "value": "123/73 mmHg",
+  "date": "2026-09-21",
+  "id": "A-00910"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00897",
+  "type": "office visit",
+  "date": "2026-07-13",
+  "id": "A-00911"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00897",
+  "code": "Blood pressure",
+  "value": "114/81 mmHg",
+  "date": "2026-05-23",
+  "id": "A-00912"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00897",
+  "type": "lab visit",
+  "date": "2026-05-16",
+  "id": "A-00913"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00897",
+  "code": "Blood pressure",
+  "value": "120/73 mmHg",
+  "date": "2026-10-27",
+  "id": "A-00914"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00897",
+  "type": "telehealth",
+  "date": "2026-01-03",
+  "id": "A-00915"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00897",
+  "code": "Blood pressure",
+  "value": "133/82 mmHg",
+  "date": "2026-03-21",
+  "id": "A-00916"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00897",
+  "type": "office visit",
+  "date": "2026-03-20",
+  "id": "A-00917"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00897",
+  "code": "Blood pressure",
+  "value": "132/87 mmHg",
+  "date": "2026-01-27",
+  "id": "A-00918"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00897",
+  "type": "lab visit",
+  "date": "2026-06-04",
+  "id": "A-00919"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00897",
+  "code": "Blood pressure",
+  "value": "143/86 mmHg",
+  "date": "2026-10-09",
+  "id": "A-00920"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00897",
+  "type": "telehealth",
+  "date": "2026-02-07",
+  "id": "A-00921"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Christopher Taylor",
+  "birthDate": "1972-12-24",
+  "gender": "F",
+  "zip": "43206",
+  "phone": "614-555-4111",
+  "mrn": "A4449052",
+  "id": "A-00922"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00922",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-17",
+  "status": "active",
+  "id": "A-00923"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00922",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-02-13",
+  "id": "A-00924"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00922",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-05",
+  "status": "active",
+  "id": "A-00925"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00922",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-02-06",
+  "id": "A-00926"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00922",
+  "code": "Blood pressure",
+  "value": "119/85 mmHg",
+  "date": "2026-01-04",
+  "id": "A-00927"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00922",
+  "type": "lab visit",
+  "date": "2026-02-02",
+  "id": "A-00928"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00922",
+  "code": "Blood pressure",
+  "value": "114/90 mmHg",
+  "date": "2026-02-07",
+  "id": "A-00929"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00922",
+  "type": "telehealth",
+  "date": "2026-09-15",
+  "id": "A-00930"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00922",
+  "code": "Blood pressure",
+  "value": "118/77 mmHg",
+  "date": "2026-06-04",
+  "id": "A-00931"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00922",
+  "type": "lab visit",
+  "date": "2026-02-14",
+  "id": "A-00932"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00922",
+  "code": "Blood pressure",
+  "value": "130/92 mmHg",
+  "date": "2026-08-13",
+  "id": "A-00933"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00922",
+  "type": "telehealth",
+  "date": "2026-07-22",
+  "id": "A-00934"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00922",
+  "code": "Blood pressure",
+  "value": "113/83 mmHg",
+  "date": "2026-03-22",
+  "id": "A-00935"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00922",
+  "type": "lab visit",
+  "date": "2026-04-23",
+  "id": "A-00936"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00922",
+  "code": "Blood pressure",
+  "value": "120/91 mmHg",
+  "date": "2026-07-20",
+  "id": "A-00937"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00922",
+  "type": "lab visit",
+  "date": "2026-06-01",
+  "id": "A-00938"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00922",
+  "code": "Blood pressure",
+  "value": "121/77 mmHg",
+  "date": "2026-07-11",
+  "id": "A-00939"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00922",
+  "type": "office visit",
+  "date": "2026-10-11",
+  "id": "A-00940"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00922",
+  "code": "Blood pressure",
+  "value": "147/72 mmHg",
+  "date": "2026-03-05",
+  "id": "A-00941"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00922",
+  "type": "office visit",
+  "date": "2026-01-03",
+  "id": "A-00942"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00922",
+  "code": "Blood pressure",
+  "value": "148/87 mmHg",
+  "date": "2026-07-21",
+  "id": "A-00943"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00922",
+  "type": "lab visit",
+  "date": "2026-10-08",
+  "id": "A-00944"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00922",
+  "code": "Blood pressure",
+  "value": "117/77 mmHg",
+  "date": "2026-04-18",
+  "id": "A-00945"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00922",
+  "type": "lab visit",
+  "date": "2026-06-26",
+  "id": "A-00946"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00922",
+  "code": "Blood pressure",
+  "value": "125/81 mmHg",
+  "date": "2026-09-20",
+  "id": "A-00947"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00922",
+  "type": "office visit",
+  "date": "2026-03-24",
+  "id": "A-00948"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00922",
+  "code": "Blood pressure",
+  "value": "123/75 mmHg",
+  "date": "2026-05-10",
+  "id": "A-00949"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00922",
+  "type": "office visit",
+  "date": "2026-02-28",
+  "id": "A-00950"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00922",
+  "code": "Blood pressure",
+  "value": "123/89 mmHg",
+  "date": "2026-10-18",
+  "id": "A-00951"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00922",
+  "type": "office visit",
+  "date": "2026-10-09",
+  "id": "A-00952"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "James Johnson",
+  "birthDate": "1982-12-18",
+  "gender": "M",
+  "zip": "43214",
+  "phone": "614-555-1936",
+  "mrn": "A5205840",
+  "id": "A-00953"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00953",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-19",
+  "status": "active",
+  "id": "A-00954"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00953",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-02-09",
+  "id": "A-00955"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00953",
+  "code": "Blood pressure",
+  "value": "135/78 mmHg",
+  "date": "2026-08-08",
+  "id": "A-00956"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00953",
+  "type": "office visit",
+  "date": "2026-01-03",
+  "id": "A-00957"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00953",
+  "code": "Blood pressure",
+  "value": "132/75 mmHg",
+  "date": "2026-04-24",
+  "id": "A-00958"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00953",
+  "type": "lab visit",
+  "date": "2026-08-12",
+  "id": "A-00959"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00953",
+  "code": "Blood pressure",
+  "value": "129/79 mmHg",
+  "date": "2026-03-10",
+  "id": "A-00960"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00953",
+  "type": "lab visit",
+  "date": "2026-06-19",
+  "id": "A-00961"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00953",
+  "code": "Blood pressure",
+  "value": "142/82 mmHg",
+  "date": "2026-08-17",
+  "id": "A-00962"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00953",
+  "type": "telehealth",
+  "date": "2026-06-06",
+  "id": "A-00963"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00953",
+  "code": "Blood pressure",
+  "value": "143/85 mmHg",
+  "date": "2026-02-25",
+  "id": "A-00964"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00953",
+  "type": "office visit",
+  "date": "2026-02-11",
+  "id": "A-00965"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00953",
+  "code": "Blood pressure",
+  "value": "129/72 mmHg",
+  "date": "2026-10-03",
+  "id": "A-00966"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00953",
+  "type": "office visit",
+  "date": "2026-05-15",
+  "id": "A-00967"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00953",
+  "code": "Blood pressure",
+  "value": "116/91 mmHg",
+  "date": "2026-02-08",
+  "id": "A-00968"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00953",
+  "type": "office visit",
+  "date": "2026-09-17",
+  "id": "A-00969"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00953",
+  "code": "Blood pressure",
+  "value": "113/86 mmHg",
+  "date": "2026-10-24",
+  "id": "A-00970"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00953",
+  "type": "telehealth",
+  "date": "2026-10-30",
+  "id": "A-00971"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00953",
+  "code": "Blood pressure",
+  "value": "125/69 mmHg",
+  "date": "2026-10-10",
+  "id": "A-00972"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00953",
+  "type": "telehealth",
+  "date": "2026-10-06",
+  "id": "A-00973"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00953",
+  "code": "Blood pressure",
+  "value": "146/83 mmHg",
+  "date": "2026-03-18",
+  "id": "A-00974"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00953",
+  "type": "telehealth",
+  "date": "2026-07-20",
+  "id": "A-00975"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00953",
+  "code": "Blood pressure",
+  "value": "126/92 mmHg",
+  "date": "2026-10-29",
+  "id": "A-00976"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00953",
+  "type": "lab visit",
+  "date": "2026-05-29",
+  "id": "A-00977"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00953",
+  "code": "Blood pressure",
+  "value": "120/82 mmHg",
+  "date": "2026-09-14",
+  "id": "A-00978"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00953",
+  "type": "lab visit",
+  "date": "2026-02-16",
+  "id": "A-00979"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Daniel Adams",
+  "birthDate": "1978-03-02",
+  "gender": "M",
+  "zip": "43206",
+  "phone": "614-555-2122",
+  "mrn": "A4739628",
+  "id": "A-00980"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-00980",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-26",
+  "status": "active",
+  "id": "A-00981"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-00980",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-01-09",
+  "id": "A-00982"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00980",
+  "code": "Blood pressure",
+  "value": "119/89 mmHg",
+  "date": "2026-04-28",
+  "id": "A-00983"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00980",
+  "type": "telehealth",
+  "date": "2026-06-19",
+  "id": "A-00984"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00980",
+  "code": "Blood pressure",
+  "value": "119/83 mmHg",
+  "date": "2026-09-03",
+  "id": "A-00985"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00980",
+  "type": "telehealth",
+  "date": "2026-04-18",
+  "id": "A-00986"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00980",
+  "code": "Blood pressure",
+  "value": "122/88 mmHg",
+  "date": "2026-07-30",
+  "id": "A-00987"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00980",
+  "type": "office visit",
+  "date": "2026-05-05",
+  "id": "A-00988"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00980",
+  "code": "Blood pressure",
+  "value": "114/72 mmHg",
+  "date": "2026-10-21",
+  "id": "A-00989"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00980",
+  "type": "lab visit",
+  "date": "2026-03-24",
+  "id": "A-00990"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00980",
+  "code": "Blood pressure",
+  "value": "120/88 mmHg",
+  "date": "2026-09-20",
+  "id": "A-00991"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00980",
+  "type": "office visit",
+  "date": "2026-10-21",
+  "id": "A-00992"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00980",
+  "code": "Blood pressure",
+  "value": "121/69 mmHg",
+  "date": "2026-03-27",
+  "id": "A-00993"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00980",
+  "type": "telehealth",
+  "date": "2026-04-03",
+  "id": "A-00994"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00980",
+  "code": "Blood pressure",
+  "value": "145/80 mmHg",
+  "date": "2026-10-16",
+  "id": "A-00995"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00980",
+  "type": "lab visit",
+  "date": "2026-01-10",
+  "id": "A-00996"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00980",
+  "code": "Blood pressure",
+  "value": "130/70 mmHg",
+  "date": "2026-04-21",
+  "id": "A-00997"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00980",
+  "type": "telehealth",
+  "date": "2026-08-30",
+  "id": "A-00998"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00980",
+  "code": "Blood pressure",
+  "value": "142/73 mmHg",
+  "date": "2026-04-23",
+  "id": "A-00999"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00980",
+  "type": "telehealth",
+  "date": "2026-03-15",
+  "id": "A-01000"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00980",
+  "code": "Blood pressure",
+  "value": "123/87 mmHg",
+  "date": "2026-09-19",
+  "id": "A-01001"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00980",
+  "type": "telehealth",
+  "date": "2026-03-27",
+  "id": "A-01002"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00980",
+  "code": "Blood pressure",
+  "value": "133/82 mmHg",
+  "date": "2026-10-30",
+  "id": "A-01003"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00980",
+  "type": "office visit",
+  "date": "2026-04-28",
+  "id": "A-01004"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00980",
+  "code": "Blood pressure",
+  "value": "136/80 mmHg",
+  "date": "2026-03-09",
+  "id": "A-01005"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00980",
+  "type": "office visit",
+  "date": "2026-01-09",
+  "id": "A-01006"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00980",
+  "code": "Blood pressure",
+  "value": "124/84 mmHg",
+  "date": "2026-09-16",
+  "id": "A-01007"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00980",
+  "type": "lab visit",
+  "date": "2026-08-03",
+  "id": "A-01008"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-00980",
+  "code": "Blood pressure",
+  "value": "121/87 mmHg",
+  "date": "2026-02-19",
+  "id": "A-01009"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-00980",
+  "type": "office visit",
+  "date": "2026-09-01",
+  "id": "A-01010"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Elizabeth Walker",
+  "birthDate": "1960-07-04",
+  "gender": "M",
+  "zip": "43221",
+  "phone": "614-555-1651",
+  "mrn": "A9994347",
+  "id": "A-01011"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-01011",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-01-12",
+  "status": "active",
+  "id": "A-01012"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-01011",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-01-24",
+  "id": "A-01013"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-01011",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-15",
+  "status": "active",
+  "id": "A-01014"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-01011",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-01-29",
+  "id": "A-01015"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01011",
+  "code": "Blood pressure",
+  "value": "122/80 mmHg",
+  "date": "2026-01-03",
+  "id": "A-01016"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01011",
+  "type": "office visit",
+  "date": "2026-03-16",
+  "id": "A-01017"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01011",
+  "code": "Blood pressure",
+  "value": "142/87 mmHg",
+  "date": "2026-08-11",
+  "id": "A-01018"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01011",
+  "type": "office visit",
+  "date": "2026-02-02",
+  "id": "A-01019"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01011",
+  "code": "Blood pressure",
+  "value": "128/75 mmHg",
+  "date": "2026-07-09",
+  "id": "A-01020"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01011",
+  "type": "office visit",
+  "date": "2026-01-20",
+  "id": "A-01021"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01011",
+  "code": "Blood pressure",
+  "value": "136/80 mmHg",
+  "date": "2026-09-24",
+  "id": "A-01022"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01011",
+  "type": "telehealth",
+  "date": "2026-01-30",
+  "id": "A-01023"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01011",
+  "code": "Blood pressure",
+  "value": "123/88 mmHg",
+  "date": "2026-09-11",
+  "id": "A-01024"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01011",
+  "type": "telehealth",
+  "date": "2026-01-06",
+  "id": "A-01025"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01011",
+  "code": "Blood pressure",
+  "value": "124/89 mmHg",
+  "date": "2026-09-23",
+  "id": "A-01026"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01011",
+  "type": "telehealth",
+  "date": "2026-04-10",
+  "id": "A-01027"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01011",
+  "code": "Blood pressure",
+  "value": "114/87 mmHg",
+  "date": "2026-09-19",
+  "id": "A-01028"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01011",
+  "type": "lab visit",
+  "date": "2026-04-29",
+  "id": "A-01029"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01011",
+  "code": "Blood pressure",
+  "value": "122/89 mmHg",
+  "date": "2026-01-19",
+  "id": "A-01030"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01011",
+  "type": "telehealth",
+  "date": "2026-05-03",
+  "id": "A-01031"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Elizabeth Martin",
+  "birthDate": "1982-10-17",
+  "gender": "F",
+  "zip": "43214",
+  "phone": "614-555-4346",
+  "mrn": "A4857587",
+  "id": "A-01032"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-01032",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-06",
+  "status": "active",
+  "id": "A-01033"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-01032",
+  "text": "Hypothyroidism",
+  "code": "E03.9",
+  "recorded": "2026-01-26",
+  "id": "A-01034"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01032",
+  "code": "Blood pressure",
+  "value": "124/83 mmHg",
+  "date": "2026-04-13",
+  "id": "A-01035"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01032",
+  "type": "office visit",
+  "date": "2026-05-04",
+  "id": "A-01036"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01032",
+  "code": "Blood pressure",
+  "value": "128/74 mmHg",
+  "date": "2026-04-28",
+  "id": "A-01037"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01032",
+  "type": "office visit",
+  "date": "2026-05-08",
+  "id": "A-01038"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01032",
+  "code": "Blood pressure",
+  "value": "134/72 mmHg",
+  "date": "2026-02-24",
+  "id": "A-01039"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01032",
+  "type": "office visit",
+  "date": "2026-02-10",
+  "id": "A-01040"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01032",
+  "code": "Blood pressure",
+  "value": "143/87 mmHg",
+  "date": "2026-01-04",
+  "id": "A-01041"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01032",
+  "type": "lab visit",
+  "date": "2026-01-22",
+  "id": "A-01042"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01032",
+  "code": "Blood pressure",
+  "value": "142/79 mmHg",
+  "date": "2026-06-11",
+  "id": "A-01043"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01032",
+  "type": "telehealth",
+  "date": "2026-10-22",
+  "id": "A-01044"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01032",
+  "code": "Blood pressure",
+  "value": "129/83 mmHg",
+  "date": "2026-04-04",
+  "id": "A-01045"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01032",
+  "type": "lab visit",
+  "date": "2026-05-24",
+  "id": "A-01046"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01032",
+  "code": "Blood pressure",
+  "value": "137/75 mmHg",
+  "date": "2026-10-23",
+  "id": "A-01047"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01032",
+  "type": "office visit",
+  "date": "2026-01-28",
+  "id": "A-01048"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01032",
+  "code": "Blood pressure",
+  "value": "145/81 mmHg",
+  "date": "2026-09-02",
+  "id": "A-01049"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01032",
+  "type": "lab visit",
+  "date": "2026-01-17",
+  "id": "A-01050"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01032",
+  "code": "Blood pressure",
+  "value": "144/79 mmHg",
+  "date": "2026-07-21",
+  "id": "A-01051"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01032",
+  "type": "lab visit",
+  "date": "2026-03-31",
+  "id": "A-01052"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01032",
+  "code": "Blood pressure",
+  "value": "141/71 mmHg",
+  "date": "2026-09-23",
+  "id": "A-01053"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01032",
+  "type": "telehealth",
+  "date": "2026-06-11",
+  "id": "A-01054"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01032",
+  "code": "Blood pressure",
+  "value": "112/68 mmHg",
+  "date": "2026-04-18",
+  "id": "A-01055"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01032",
+  "type": "telehealth",
+  "date": "2026-10-25",
+  "id": "A-01056"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01032",
+  "code": "Blood pressure",
+  "value": "118/78 mmHg",
+  "date": "2026-07-05",
+  "id": "A-01057"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01032",
+  "type": "lab visit",
+  "date": "2026-05-13",
+  "id": "A-01058"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01032",
+  "code": "Blood pressure",
+  "value": "123/85 mmHg",
+  "date": "2026-05-15",
+  "id": "A-01059"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01032",
+  "type": "office visit",
+  "date": "2026-05-18",
+  "id": "A-01060"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Thomas Wilson",
+  "birthDate": "1961-07-05",
+  "gender": "F",
+  "zip": "43220",
+  "phone": "614-555-6180",
+  "mrn": "A7044941",
+  "id": "A-01061"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-01061",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-06",
+  "status": "active",
+  "id": "A-01062"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-01061",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-02-06",
+  "id": "A-01063"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-01061",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-02-26",
+  "status": "active",
+  "id": "A-01064"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-01061",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-01-06",
+  "id": "A-01065"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01061",
+  "code": "Blood pressure",
+  "value": "116/70 mmHg",
+  "date": "2026-03-24",
+  "id": "A-01066"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01061",
+  "type": "telehealth",
+  "date": "2026-04-27",
+  "id": "A-01067"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01061",
+  "code": "Blood pressure",
+  "value": "132/78 mmHg",
+  "date": "2026-05-30",
+  "id": "A-01068"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01061",
+  "type": "lab visit",
+  "date": "2026-05-17",
+  "id": "A-01069"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01061",
+  "code": "Blood pressure",
+  "value": "137/76 mmHg",
+  "date": "2026-08-16",
+  "id": "A-01070"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01061",
+  "type": "telehealth",
+  "date": "2026-10-28",
+  "id": "A-01071"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01061",
+  "code": "Blood pressure",
+  "value": "145/82 mmHg",
+  "date": "2026-07-31",
+  "id": "A-01072"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01061",
+  "type": "office visit",
+  "date": "2026-04-05",
+  "id": "A-01073"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01061",
+  "code": "Blood pressure",
+  "value": "113/72 mmHg",
+  "date": "2026-05-01",
+  "id": "A-01074"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01061",
+  "type": "lab visit",
+  "date": "2026-05-09",
+  "id": "A-01075"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01061",
+  "code": "Blood pressure",
+  "value": "117/74 mmHg",
+  "date": "2026-03-27",
+  "id": "A-01076"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01061",
+  "type": "telehealth",
+  "date": "2026-02-22",
+  "id": "A-01077"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01061",
+  "code": "Blood pressure",
+  "value": "118/70 mmHg",
+  "date": "2026-08-31",
+  "id": "A-01078"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01061",
+  "type": "lab visit",
+  "date": "2026-01-28",
+  "id": "A-01079"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01061",
+  "code": "Blood pressure",
+  "value": "113/92 mmHg",
+  "date": "2026-07-23",
+  "id": "A-01080"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01061",
+  "type": "lab visit",
+  "date": "2026-02-12",
+  "id": "A-01081"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01061",
+  "code": "Blood pressure",
+  "value": "118/76 mmHg",
+  "date": "2026-03-21",
+  "id": "A-01082"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01061",
+  "type": "office visit",
+  "date": "2026-07-19",
+  "id": "A-01083"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01061",
+  "code": "Blood pressure",
+  "value": "131/75 mmHg",
+  "date": "2026-05-07",
+  "id": "A-01084"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01061",
+  "type": "lab visit",
+  "date": "2026-05-26",
+  "id": "A-01085"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01061",
+  "code": "Blood pressure",
+  "value": "140/88 mmHg",
+  "date": "2026-03-06",
+  "id": "A-01086"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01061",
+  "type": "office visit",
+  "date": "2026-09-27",
+  "id": "A-01087"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "William Lee",
+  "birthDate": "1984-10-04",
+  "gender": "M",
+  "zip": "43221",
+  "phone": "614-555-4492",
+  "mrn": "A9253243",
+  "id": "A-01088"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-01088",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-01-24",
+  "status": "active",
+  "id": "A-01089"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-01088",
+  "text": "Gastro-esophageal reflux disease",
+  "code": "K21.9",
+  "recorded": "2026-01-13",
+  "id": "A-01090"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01088",
+  "code": "Blood pressure",
+  "value": "117/81 mmHg",
+  "date": "2026-05-03",
+  "id": "A-01091"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01088",
+  "type": "lab visit",
+  "date": "2026-05-20",
+  "id": "A-01092"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01088",
+  "code": "Blood pressure",
+  "value": "130/88 mmHg",
+  "date": "2026-09-30",
+  "id": "A-01093"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01088",
+  "type": "telehealth",
+  "date": "2026-07-31",
+  "id": "A-01094"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01088",
+  "code": "Blood pressure",
+  "value": "124/70 mmHg",
+  "date": "2026-04-04",
+  "id": "A-01095"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01088",
+  "type": "office visit",
+  "date": "2026-05-29",
+  "id": "A-01096"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01088",
+  "code": "Blood pressure",
+  "value": "119/88 mmHg",
+  "date": "2026-08-22",
+  "id": "A-01097"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01088",
+  "type": "lab visit",
+  "date": "2026-08-20",
+  "id": "A-01098"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01088",
+  "code": "Blood pressure",
+  "value": "129/90 mmHg",
+  "date": "2026-09-09",
+  "id": "A-01099"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01088",
+  "type": "office visit",
+  "date": "2026-06-14",
+  "id": "A-01100"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01088",
+  "code": "Blood pressure",
+  "value": "113/72 mmHg",
+  "date": "2026-01-26",
+  "id": "A-01101"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01088",
+  "type": "lab visit",
+  "date": "2026-01-12",
+  "id": "A-01102"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01088",
+  "code": "Blood pressure",
+  "value": "123/71 mmHg",
+  "date": "2026-05-25",
+  "id": "A-01103"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01088",
+  "type": "telehealth",
+  "date": "2026-03-06",
+  "id": "A-01104"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01088",
+  "code": "Blood pressure",
+  "value": "140/91 mmHg",
+  "date": "2026-01-05",
+  "id": "A-01105"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01088",
+  "type": "office visit",
+  "date": "2026-02-16",
+  "id": "A-01106"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01088",
+  "code": "Blood pressure",
+  "value": "121/68 mmHg",
+  "date": "2026-09-10",
+  "id": "A-01107"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01088",
+  "type": "office visit",
+  "date": "2026-06-25",
+  "id": "A-01108"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01088",
+  "code": "Blood pressure",
+  "value": "138/77 mmHg",
+  "date": "2026-09-13",
+  "id": "A-01109"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01088",
+  "type": "telehealth",
+  "date": "2026-08-26",
+  "id": "A-01110"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Richard Jones",
+  "birthDate": "1967-02-08",
+  "gender": "F",
+  "zip": "43214",
+  "phone": "614-555-3584",
+  "mrn": "A3600333",
+  "id": "A-01111"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "A-01111",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-23",
+  "status": "active",
+  "id": "A-01112"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "A-01111",
+  "text": "Hypertension",
+  "code": "I10",
+  "recorded": "2026-02-11",
+  "id": "A-01113"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01111",
+  "code": "Blood pressure",
+  "value": "136/79 mmHg",
+  "date": "2026-03-10",
+  "id": "A-01114"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01111",
+  "type": "telehealth",
+  "date": "2026-01-21",
+  "id": "A-01115"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01111",
+  "code": "Blood pressure",
+  "value": "143/90 mmHg",
+  "date": "2026-08-13",
+  "id": "A-01116"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01111",
+  "type": "lab visit",
+  "date": "2026-05-31",
+  "id": "A-01117"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01111",
+  "code": "Blood pressure",
+  "value": "146/90 mmHg",
+  "date": "2026-09-08",
+  "id": "A-01118"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01111",
+  "type": "office visit",
+  "date": "2026-10-18",
+  "id": "A-01119"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01111",
+  "code": "Blood pressure",
+  "value": "123/85 mmHg",
+  "date": "2026-06-28",
+  "id": "A-01120"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01111",
+  "type": "telehealth",
+  "date": "2026-08-28",
+  "id": "A-01121"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01111",
+  "code": "Blood pressure",
+  "value": "129/87 mmHg",
+  "date": "2026-10-11",
+  "id": "A-01122"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01111",
+  "type": "office visit",
+  "date": "2026-02-05",
+  "id": "A-01123"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01111",
+  "code": "Blood pressure",
+  "value": "145/72 mmHg",
+  "date": "2026-08-19",
+  "id": "A-01124"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01111",
+  "type": "telehealth",
+  "date": "2026-05-15",
+  "id": "A-01125"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01111",
+  "code": "Blood pressure",
+  "value": "146/79 mmHg",
+  "date": "2026-08-21",
+  "id": "A-01126"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01111",
+  "type": "office visit",
+  "date": "2026-09-17",
+  "id": "A-01127"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "A-01111",
+  "code": "Blood pressure",
+  "value": "136/91 mmHg",
+  "date": "2026-04-05",
+  "id": "A-01128"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "A-01111",
+  "type": "office visit",
+  "date": "2026-07-06",
+  "id": "A-01129"
+ }
+]

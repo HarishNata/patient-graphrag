@@ -1,0 +1,6057 @@
+[
+ {
+  "resourceType": "Patient",
+  "name": "Smith, Jen",
+  "birthDate": "04/08/1962",
+  "gender": "M",
+  "zip": "43201",
+  "phone": null,
+  "mrn": "B3194789",
+  "id": "B-00001"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00001",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-01",
+  "status": "active",
+  "id": "B-00002"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00001",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-02-27",
+  "status": "active",
+  "id": "B-00003"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00001",
+  "code": "Blood pressure",
+  "value": "133/87 mmHg",
+  "date": "2026-06-10",
+  "id": "B-00004"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00001",
+  "type": "lab visit",
+  "date": "2026-03-05",
+  "id": "B-00005"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00001",
+  "code": "Blood pressure",
+  "value": "131/84 mmHg",
+  "date": "2026-06-08",
+  "id": "B-00006"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00001",
+  "type": "lab visit",
+  "date": "2026-07-29",
+  "id": "B-00007"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00001",
+  "code": "Blood pressure",
+  "value": "132/80 mmHg",
+  "date": "2026-06-01",
+  "id": "B-00008"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00001",
+  "type": "lab visit",
+  "date": "2026-03-07",
+  "id": "B-00009"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00001",
+  "code": "Blood pressure",
+  "value": "124/81 mmHg",
+  "date": "2026-07-14",
+  "id": "B-00010"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00001",
+  "type": "lab visit",
+  "date": "2026-03-31",
+  "id": "B-00011"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00001",
+  "code": "Blood pressure",
+  "value": "148/77 mmHg",
+  "date": "2026-07-27",
+  "id": "B-00012"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00001",
+  "type": "lab visit",
+  "date": "2026-01-01",
+  "id": "B-00013"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00001",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-05-19",
+  "id": "B-00014"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00001",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-07-15",
+  "id": "B-00015"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00001",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-09-15",
+  "id": "B-00016"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "B-00001",
+  "text": "Chronic kidney disease, stage 3 (moderate)",
+  "code": "N18.30",
+  "recorded": "2026-02-12",
+  "id": "B-00017"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00001",
+  "code": "eGFR",
+  "value": "42 mL/min/1.73m2",
+  "date": "2026-02-11",
+  "id": "B-00018"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Harris, Bill",
+  "birthDate": "12/21/1957",
+  "gender": "F",
+  "zip": "43206",
+  "phone": "614-555-8359",
+  "mrn": "B7783308",
+  "id": "B-00019"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00019",
+  "code": "Blood pressure",
+  "value": "113/77 mmHg",
+  "date": "2026-10-22",
+  "id": "B-00020"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00019",
+  "type": "lab visit",
+  "date": "2026-07-12",
+  "id": "B-00021"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00019",
+  "code": "Blood pressure",
+  "value": "137/90 mmHg",
+  "date": "2026-04-12",
+  "id": "B-00022"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00019",
+  "type": "office visit",
+  "date": "2026-10-31",
+  "id": "B-00023"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00019",
+  "code": "Blood pressure",
+  "value": "127/71 mmHg",
+  "date": "2026-06-04",
+  "id": "B-00024"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00019",
+  "type": "lab visit",
+  "date": "2026-03-03",
+  "id": "B-00025"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00019",
+  "code": "Blood pressure",
+  "value": "148/69 mmHg",
+  "date": "2026-06-27",
+  "id": "B-00026"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00019",
+  "type": "lab visit",
+  "date": "2026-08-08",
+  "id": "B-00027"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00019",
+  "code": "Blood pressure",
+  "value": "135/70 mmHg",
+  "date": "2026-09-17",
+  "id": "B-00028"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00019",
+  "type": "lab visit",
+  "date": "2026-06-24",
+  "id": "B-00029"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00019",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "positive",
+  "date": "2026-09-04",
+  "id": "B-00030"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00019",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-03-27",
+  "id": "B-00031"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00019",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-08-05",
+  "id": "B-00032"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00019",
+  "medication": "Vasotec 10 mg",
+  "authoredOn": "2026-05-05",
+  "status": "active",
+  "id": "B-00033"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Wright, Rick",
+  "birthDate": "03/23/1945",
+  "gender": "F",
+  "zip": "43214",
+  "phone": "614-555-5552",
+  "mrn": "B6952975",
+  "id": "B-00034"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00034",
+  "code": "Blood pressure",
+  "value": "115/85 mmHg",
+  "date": "2026-05-30",
+  "id": "B-00035"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00034",
+  "type": "lab visit",
+  "date": "2026-03-06",
+  "id": "B-00036"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00034",
+  "code": "Blood pressure",
+  "value": "143/71 mmHg",
+  "date": "2026-01-07",
+  "id": "B-00037"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00034",
+  "type": "lab visit",
+  "date": "2026-05-26",
+  "id": "B-00038"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00034",
+  "code": "Blood pressure",
+  "value": "142/83 mmHg",
+  "date": "2026-08-14",
+  "id": "B-00039"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00034",
+  "type": "telehealth",
+  "date": "2026-04-05",
+  "id": "B-00040"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00034",
+  "code": "Blood pressure",
+  "value": "115/76 mmHg",
+  "date": "2026-09-02",
+  "id": "B-00041"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00034",
+  "type": "office visit",
+  "date": "2026-02-03",
+  "id": "B-00042"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00034",
+  "code": "Blood pressure",
+  "value": "137/83 mmHg",
+  "date": "2026-02-07",
+  "id": "B-00043"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00034",
+  "type": "lab visit",
+  "date": "2026-01-28",
+  "id": "B-00044"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00034",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-07-06",
+  "id": "B-00045"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00034",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-06-08",
+  "id": "B-00046"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00034",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-09-02",
+  "id": "B-00047"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00034",
+  "medication": "Ultram 50 mg",
+  "authoredOn": "2026-06-20",
+  "status": "active",
+  "id": "B-00048"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "King, Jim",
+  "birthDate": "02/03/1966",
+  "gender": "F",
+  "zip": "43201",
+  "phone": "614-555-6881",
+  "mrn": "B1547605",
+  "id": "B-00049"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00049",
+  "code": "Blood pressure",
+  "value": "123/86 mmHg",
+  "date": "2026-08-12",
+  "id": "B-00050"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00049",
+  "type": "lab visit",
+  "date": "2026-09-09",
+  "id": "B-00051"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00049",
+  "code": "Blood pressure",
+  "value": "117/83 mmHg",
+  "date": "2026-06-28",
+  "id": "B-00052"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00049",
+  "type": "telehealth",
+  "date": "2026-06-20",
+  "id": "B-00053"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00049",
+  "code": "Blood pressure",
+  "value": "132/89 mmHg",
+  "date": "2026-02-23",
+  "id": "B-00054"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00049",
+  "type": "office visit",
+  "date": "2026-06-18",
+  "id": "B-00055"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00049",
+  "code": "Blood pressure",
+  "value": "138/90 mmHg",
+  "date": "2026-09-11",
+  "id": "B-00056"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00049",
+  "type": "telehealth",
+  "date": "2026-07-25",
+  "id": "B-00057"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00049",
+  "code": "Blood pressure",
+  "value": "147/69 mmHg",
+  "date": "2026-08-21",
+  "id": "B-00058"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00049",
+  "type": "office visit",
+  "date": "2026-06-11",
+  "id": "B-00059"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00049",
+  "code": "Blood pressure",
+  "value": "128/78 mmHg",
+  "date": "2026-03-01",
+  "id": "B-00060"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00049",
+  "type": "telehealth",
+  "date": "2026-09-21",
+  "id": "B-00061"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00049",
+  "code": "Blood pressure",
+  "value": "112/89 mmHg",
+  "date": "2026-10-05",
+  "id": "B-00062"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00049",
+  "type": "telehealth",
+  "date": "2026-07-31",
+  "id": "B-00063"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00049",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "positive",
+  "date": "2026-10-24",
+  "id": "B-00064"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00049",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-10-14",
+  "id": "B-00065"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00049",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-02-27",
+  "id": "B-00066"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00049",
+  "medication": "Vasotec 10 mg",
+  "authoredOn": "2026-05-10",
+  "status": "active",
+  "id": "B-00067"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Walker, Robert",
+  "birthDate": "05/03/1959",
+  "gender": "M",
+  "zip": "43201",
+  "phone": null,
+  "mrn": "B9084065",
+  "id": "B-00068"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00068",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-01-05",
+  "status": "active",
+  "id": "B-00069"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00068",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-24",
+  "status": "active",
+  "id": "B-00070"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00068",
+  "code": "Blood pressure",
+  "value": "134/69 mmHg",
+  "date": "2026-07-23",
+  "id": "B-00071"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00068",
+  "type": "telehealth",
+  "date": "2026-04-08",
+  "id": "B-00072"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00068",
+  "code": "Blood pressure",
+  "value": "119/82 mmHg",
+  "date": "2026-02-16",
+  "id": "B-00073"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00068",
+  "type": "lab visit",
+  "date": "2026-04-19",
+  "id": "B-00074"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00068",
+  "code": "Blood pressure",
+  "value": "113/69 mmHg",
+  "date": "2026-06-20",
+  "id": "B-00075"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00068",
+  "type": "office visit",
+  "date": "2026-03-06",
+  "id": "B-00076"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00068",
+  "code": "Blood pressure",
+  "value": "148/74 mmHg",
+  "date": "2026-02-05",
+  "id": "B-00077"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00068",
+  "type": "lab visit",
+  "date": "2026-04-17",
+  "id": "B-00078"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00068",
+  "code": "Blood pressure",
+  "value": "125/75 mmHg",
+  "date": "2026-06-18",
+  "id": "B-00079"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00068",
+  "type": "office visit",
+  "date": "2026-01-02",
+  "id": "B-00080"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00068",
+  "code": "Blood pressure",
+  "value": "129/72 mmHg",
+  "date": "2026-03-08",
+  "id": "B-00081"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00068",
+  "type": "lab visit",
+  "date": "2026-05-09",
+  "id": "B-00082"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00068",
+  "code": "Blood pressure",
+  "value": "123/71 mmHg",
+  "date": "2026-01-14",
+  "id": "B-00083"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00068",
+  "type": "office visit",
+  "date": "2026-01-08",
+  "id": "B-00084"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00068",
+  "code": "Blood pressure",
+  "value": "134/75 mmHg",
+  "date": "2026-10-29",
+  "id": "B-00085"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00068",
+  "type": "telehealth",
+  "date": "2026-01-09",
+  "id": "B-00086"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00068",
+  "code": "Blood pressure",
+  "value": "123/76 mmHg",
+  "date": "2026-01-27",
+  "id": "B-00087"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00068",
+  "type": "office visit",
+  "date": "2026-08-04",
+  "id": "B-00088"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00068",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-03-05",
+  "id": "B-00089"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00068",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-08-05",
+  "id": "B-00090"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00068",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-03-28",
+  "id": "B-00091"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "B-00068",
+  "text": "Chronic kidney disease, stage 3 (moderate)",
+  "code": "N18.30",
+  "recorded": "2026-02-16",
+  "id": "B-00092"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00068",
+  "code": "eGFR",
+  "value": "42 mL/min/1.73m2",
+  "date": "2026-04-26",
+  "id": "B-00093"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Robinson-Lewis, Chris",
+  "birthDate": "03/12/1968",
+  "gender": "F",
+  "zip": "43206",
+  "phone": null,
+  "mrn": "B6455706",
+  "id": "B-00094"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00094",
+  "code": "Blood pressure",
+  "value": "141/78 mmHg",
+  "date": "2026-03-22",
+  "id": "B-00095"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00094",
+  "type": "telehealth",
+  "date": "2026-06-09",
+  "id": "B-00096"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00094",
+  "code": "Blood pressure",
+  "value": "132/92 mmHg",
+  "date": "2026-10-18",
+  "id": "B-00097"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00094",
+  "type": "lab visit",
+  "date": "2026-02-13",
+  "id": "B-00098"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00094",
+  "code": "Blood pressure",
+  "value": "115/72 mmHg",
+  "date": "2026-03-22",
+  "id": "B-00099"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00094",
+  "type": "lab visit",
+  "date": "2026-01-26",
+  "id": "B-00100"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00094",
+  "code": "Blood pressure",
+  "value": "117/76 mmHg",
+  "date": "2026-08-15",
+  "id": "B-00101"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00094",
+  "type": "lab visit",
+  "date": "2026-08-06",
+  "id": "B-00102"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00094",
+  "code": "Blood pressure",
+  "value": "143/87 mmHg",
+  "date": "2026-08-15",
+  "id": "B-00103"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00094",
+  "type": "telehealth",
+  "date": "2026-05-20",
+  "id": "B-00104"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00094",
+  "code": "Blood pressure",
+  "value": "125/92 mmHg",
+  "date": "2026-09-20",
+  "id": "B-00105"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00094",
+  "type": "office visit",
+  "date": "2026-06-26",
+  "id": "B-00106"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00094",
+  "code": "Blood pressure",
+  "value": "139/71 mmHg",
+  "date": "2026-05-26",
+  "id": "B-00107"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00094",
+  "type": "lab visit",
+  "date": "2026-10-31",
+  "id": "B-00108"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00094",
+  "code": "Blood pressure",
+  "value": "143/84 mmHg",
+  "date": "2026-06-07",
+  "id": "B-00109"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00094",
+  "type": "office visit",
+  "date": "2026-04-23",
+  "id": "B-00110"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00094",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-03-01",
+  "id": "B-00111"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00094",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "positive",
+  "date": "2026-07-05",
+  "id": "B-00112"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00094",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-04-12",
+  "id": "B-00113"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00094",
+  "medication": "Vasotec 10 mg",
+  "authoredOn": "2026-06-11",
+  "status": "active",
+  "id": "B-00114"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Lewis-Thomas, Liz",
+  "birthDate": "03/18/1985",
+  "gender": "M",
+  "zip": "43206",
+  "phone": "614-555-8573",
+  "mrn": "B8007741",
+  "id": "B-00115"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00115",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-02-09",
+  "status": "active",
+  "id": "B-00116"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00115",
+  "code": "Blood pressure",
+  "value": "122/79 mmHg",
+  "date": "2026-07-10",
+  "id": "B-00117"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00115",
+  "type": "telehealth",
+  "date": "2026-07-18",
+  "id": "B-00118"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00115",
+  "code": "Blood pressure",
+  "value": "138/92 mmHg",
+  "date": "2026-06-23",
+  "id": "B-00119"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00115",
+  "type": "lab visit",
+  "date": "2026-01-27",
+  "id": "B-00120"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00115",
+  "code": "Blood pressure",
+  "value": "133/70 mmHg",
+  "date": "2026-06-18",
+  "id": "B-00121"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00115",
+  "type": "office visit",
+  "date": "2026-10-13",
+  "id": "B-00122"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00115",
+  "code": "Blood pressure",
+  "value": "136/77 mmHg",
+  "date": "2026-05-10",
+  "id": "B-00123"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00115",
+  "type": "lab visit",
+  "date": "2026-03-18",
+  "id": "B-00124"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00115",
+  "code": "Blood pressure",
+  "value": "133/70 mmHg",
+  "date": "2026-10-26",
+  "id": "B-00125"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00115",
+  "type": "lab visit",
+  "date": "2026-03-14",
+  "id": "B-00126"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00115",
+  "code": "Blood pressure",
+  "value": "134/77 mmHg",
+  "date": "2026-07-20",
+  "id": "B-00127"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00115",
+  "type": "office visit",
+  "date": "2026-02-13",
+  "id": "B-00128"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00115",
+  "code": "Blood pressure",
+  "value": "131/85 mmHg",
+  "date": "2026-07-12",
+  "id": "B-00129"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00115",
+  "type": "lab visit",
+  "date": "2026-06-18",
+  "id": "B-00130"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00115",
+  "code": "Blood pressure",
+  "value": "120/89 mmHg",
+  "date": "2026-09-27",
+  "id": "B-00131"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00115",
+  "type": "office visit",
+  "date": "2026-08-05",
+  "id": "B-00132"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00115",
+  "code": "Blood pressure",
+  "value": "144/79 mmHg",
+  "date": "2026-01-10",
+  "id": "B-00133"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00115",
+  "type": "telehealth",
+  "date": "2026-06-08",
+  "id": "B-00134"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00115",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-05-21",
+  "id": "B-00135"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00115",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-10-07",
+  "id": "B-00136"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00115",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-04-12",
+  "id": "B-00137"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00115",
+  "medication": "Motrin 600 mg",
+  "authoredOn": "2026-04-20",
+  "status": "active",
+  "id": "B-00138"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Adams, Richard",
+  "birthDate": "12/18/1985",
+  "gender": "M",
+  "zip": "43214",
+  "phone": null,
+  "mrn": "B8531761",
+  "id": "B-00139"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00139",
+  "code": "Blood pressure",
+  "value": "119/92 mmHg",
+  "date": "2026-05-28",
+  "id": "B-00140"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00139",
+  "type": "office visit",
+  "date": "2026-06-04",
+  "id": "B-00141"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00139",
+  "code": "Blood pressure",
+  "value": "119/69 mmHg",
+  "date": "2026-05-03",
+  "id": "B-00142"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00139",
+  "type": "telehealth",
+  "date": "2026-08-23",
+  "id": "B-00143"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00139",
+  "code": "Blood pressure",
+  "value": "116/71 mmHg",
+  "date": "2026-09-13",
+  "id": "B-00144"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00139",
+  "type": "lab visit",
+  "date": "2026-10-02",
+  "id": "B-00145"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00139",
+  "code": "Blood pressure",
+  "value": "113/88 mmHg",
+  "date": "2026-09-21",
+  "id": "B-00146"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00139",
+  "type": "lab visit",
+  "date": "2026-05-04",
+  "id": "B-00147"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00139",
+  "code": "Blood pressure",
+  "value": "121/77 mmHg",
+  "date": "2026-08-08",
+  "id": "B-00148"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00139",
+  "type": "office visit",
+  "date": "2026-06-30",
+  "id": "B-00149"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00139",
+  "code": "Blood pressure",
+  "value": "127/86 mmHg",
+  "date": "2026-08-02",
+  "id": "B-00150"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00139",
+  "type": "office visit",
+  "date": "2026-02-13",
+  "id": "B-00151"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00139",
+  "code": "Blood pressure",
+  "value": "145/79 mmHg",
+  "date": "2026-02-04",
+  "id": "B-00152"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00139",
+  "type": "lab visit",
+  "date": "2026-10-06",
+  "id": "B-00153"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00139",
+  "code": "Blood pressure",
+  "value": "144/84 mmHg",
+  "date": "2026-10-11",
+  "id": "B-00154"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00139",
+  "type": "office visit",
+  "date": "2026-07-19",
+  "id": "B-00155"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00139",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-02-23",
+  "id": "B-00156"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00139",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-08-11",
+  "id": "B-00157"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00139",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-02-09",
+  "id": "B-00158"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00139",
+  "medication": "Amoxil 500 mg",
+  "authoredOn": "2026-07-03",
+  "status": "active",
+  "id": "B-00159"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Wright, Bob",
+  "birthDate": "07/09/1965",
+  "gender": "M",
+  "zip": "43207",
+  "phone": null,
+  "mrn": "B8795078",
+  "id": "B-00160"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00160",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-19",
+  "status": "active",
+  "id": "B-00161"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00160",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-03",
+  "status": "active",
+  "id": "B-00162"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00160",
+  "code": "Blood pressure",
+  "value": "121/89 mmHg",
+  "date": "2026-08-19",
+  "id": "B-00163"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00160",
+  "type": "telehealth",
+  "date": "2026-07-10",
+  "id": "B-00164"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00160",
+  "code": "Blood pressure",
+  "value": "140/92 mmHg",
+  "date": "2026-02-09",
+  "id": "B-00165"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00160",
+  "type": "lab visit",
+  "date": "2026-03-12",
+  "id": "B-00166"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00160",
+  "code": "Blood pressure",
+  "value": "145/79 mmHg",
+  "date": "2026-07-23",
+  "id": "B-00167"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00160",
+  "type": "telehealth",
+  "date": "2026-05-23",
+  "id": "B-00168"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00160",
+  "code": "Blood pressure",
+  "value": "127/71 mmHg",
+  "date": "2026-01-14",
+  "id": "B-00169"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00160",
+  "type": "lab visit",
+  "date": "2026-04-06",
+  "id": "B-00170"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00160",
+  "code": "Blood pressure",
+  "value": "143/84 mmHg",
+  "date": "2026-07-18",
+  "id": "B-00171"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00160",
+  "type": "lab visit",
+  "date": "2026-03-02",
+  "id": "B-00172"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00160",
+  "code": "Blood pressure",
+  "value": "128/92 mmHg",
+  "date": "2026-05-14",
+  "id": "B-00173"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00160",
+  "type": "lab visit",
+  "date": "2026-08-17",
+  "id": "B-00174"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00160",
+  "code": "Blood pressure",
+  "value": "125/87 mmHg",
+  "date": "2026-05-27",
+  "id": "B-00175"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00160",
+  "type": "lab visit",
+  "date": "2026-09-09",
+  "id": "B-00176"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00160",
+  "code": "Blood pressure",
+  "value": "124/71 mmHg",
+  "date": "2026-03-11",
+  "id": "B-00177"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00160",
+  "type": "office visit",
+  "date": "2026-08-20",
+  "id": "B-00178"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00160",
+  "code": "Blood pressure",
+  "value": "123/90 mmHg",
+  "date": "2026-08-16",
+  "id": "B-00179"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00160",
+  "type": "office visit",
+  "date": "2026-06-13",
+  "id": "B-00180"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00160",
+  "code": "HbA1c",
+  "value": "8.9 %",
+  "date": "2026-08-20",
+  "id": "B-00181"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00160",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "positive",
+  "date": "2026-05-14",
+  "id": "B-00182"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Jackson-Johnson, Tony",
+  "birthDate": "04/05/1968",
+  "gender": "F",
+  "zip": "43201",
+  "phone": "614-555-1771",
+  "mrn": "B8792046",
+  "id": "B-00183"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00183",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-02-15",
+  "status": "active",
+  "id": "B-00184"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00183",
+  "code": "Blood pressure",
+  "value": "147/77 mmHg",
+  "date": "2026-02-07",
+  "id": "B-00185"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00183",
+  "type": "telehealth",
+  "date": "2026-09-16",
+  "id": "B-00186"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00183",
+  "code": "Blood pressure",
+  "value": "140/92 mmHg",
+  "date": "2026-10-09",
+  "id": "B-00187"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00183",
+  "type": "telehealth",
+  "date": "2026-03-02",
+  "id": "B-00188"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00183",
+  "code": "Blood pressure",
+  "value": "120/71 mmHg",
+  "date": "2026-07-21",
+  "id": "B-00189"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00183",
+  "type": "telehealth",
+  "date": "2026-06-23",
+  "id": "B-00190"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00183",
+  "code": "Blood pressure",
+  "value": "147/79 mmHg",
+  "date": "2026-03-15",
+  "id": "B-00191"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00183",
+  "type": "office visit",
+  "date": "2026-09-18",
+  "id": "B-00192"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00183",
+  "code": "Blood pressure",
+  "value": "137/84 mmHg",
+  "date": "2026-01-21",
+  "id": "B-00193"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00183",
+  "type": "office visit",
+  "date": "2026-01-20",
+  "id": "B-00194"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00183",
+  "code": "Blood pressure",
+  "value": "120/90 mmHg",
+  "date": "2026-06-20",
+  "id": "B-00195"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00183",
+  "type": "telehealth",
+  "date": "2026-09-23",
+  "id": "B-00196"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00183",
+  "code": "Blood pressure",
+  "value": "141/72 mmHg",
+  "date": "2026-09-21",
+  "id": "B-00197"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00183",
+  "type": "office visit",
+  "date": "2026-06-17",
+  "id": "B-00198"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00183",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-07-14",
+  "id": "B-00199"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00183",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-07-04",
+  "id": "B-00200"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00183",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-10-18",
+  "id": "B-00201"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00183",
+  "medication": "Vasotec 10 mg",
+  "authoredOn": "2026-04-04",
+  "status": "active",
+  "id": "B-00202"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Robinson, Mike",
+  "birthDate": "11/14/1955",
+  "gender": "M",
+  "zip": "43220",
+  "phone": "614-555-7252",
+  "mrn": "B3479264",
+  "id": "B-00203"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00203",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-02",
+  "status": "active",
+  "id": "B-00204"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00203",
+  "code": "Blood pressure",
+  "value": "129/85 mmHg",
+  "date": "2026-05-20",
+  "id": "B-00205"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00203",
+  "type": "office visit",
+  "date": "2026-02-25",
+  "id": "B-00206"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00203",
+  "code": "Blood pressure",
+  "value": "127/75 mmHg",
+  "date": "2026-01-26",
+  "id": "B-00207"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00203",
+  "type": "lab visit",
+  "date": "2026-09-29",
+  "id": "B-00208"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00203",
+  "code": "Blood pressure",
+  "value": "126/88 mmHg",
+  "date": "2026-04-30",
+  "id": "B-00209"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00203",
+  "type": "office visit",
+  "date": "2026-02-21",
+  "id": "B-00210"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00203",
+  "code": "Blood pressure",
+  "value": "138/78 mmHg",
+  "date": "2026-08-30",
+  "id": "B-00211"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00203",
+  "type": "office visit",
+  "date": "2026-03-12",
+  "id": "B-00212"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00203",
+  "code": "Blood pressure",
+  "value": "112/85 mmHg",
+  "date": "2026-03-22",
+  "id": "B-00213"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00203",
+  "type": "telehealth",
+  "date": "2026-09-01",
+  "id": "B-00214"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00203",
+  "code": "Blood pressure",
+  "value": "142/88 mmHg",
+  "date": "2026-04-13",
+  "id": "B-00215"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00203",
+  "type": "telehealth",
+  "date": "2026-06-14",
+  "id": "B-00216"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00203",
+  "code": "Blood pressure",
+  "value": "130/88 mmHg",
+  "date": "2026-01-31",
+  "id": "B-00217"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00203",
+  "type": "office visit",
+  "date": "2026-10-21",
+  "id": "B-00218"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00203",
+  "code": "Blood pressure",
+  "value": "126/85 mmHg",
+  "date": "2026-01-20",
+  "id": "B-00219"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00203",
+  "type": "office visit",
+  "date": "2026-08-02",
+  "id": "B-00220"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00203",
+  "code": "Blood pressure",
+  "value": "123/69 mmHg",
+  "date": "2026-07-23",
+  "id": "B-00221"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00203",
+  "type": "telehealth",
+  "date": "2026-04-06",
+  "id": "B-00222"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00203",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-06-29",
+  "id": "B-00223"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00203",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-02-05",
+  "id": "B-00224"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00203",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-03-27",
+  "id": "B-00225"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00203",
+  "medication": "Amoxil 500 mg",
+  "authoredOn": "2026-06-07",
+  "status": "active",
+  "id": "B-00226"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "White, Chris",
+  "birthDate": "09/28/1961",
+  "gender": "M",
+  "zip": "43201",
+  "phone": "614-555-9797",
+  "mrn": "B1236293",
+  "id": "B-00227"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00227",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-17",
+  "status": "active",
+  "id": "B-00228"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00227",
+  "code": "Blood pressure",
+  "value": "138/82 mmHg",
+  "date": "2026-10-16",
+  "id": "B-00229"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00227",
+  "type": "office visit",
+  "date": "2026-10-14",
+  "id": "B-00230"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00227",
+  "code": "Blood pressure",
+  "value": "141/89 mmHg",
+  "date": "2026-06-07",
+  "id": "B-00231"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00227",
+  "type": "lab visit",
+  "date": "2026-01-12",
+  "id": "B-00232"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00227",
+  "code": "Blood pressure",
+  "value": "137/76 mmHg",
+  "date": "2026-01-02",
+  "id": "B-00233"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00227",
+  "type": "lab visit",
+  "date": "2026-04-22",
+  "id": "B-00234"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00227",
+  "code": "Blood pressure",
+  "value": "116/69 mmHg",
+  "date": "2026-08-05",
+  "id": "B-00235"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00227",
+  "type": "telehealth",
+  "date": "2026-02-02",
+  "id": "B-00236"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00227",
+  "code": "Blood pressure",
+  "value": "146/69 mmHg",
+  "date": "2026-02-05",
+  "id": "B-00237"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00227",
+  "type": "telehealth",
+  "date": "2026-01-17",
+  "id": "B-00238"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00227",
+  "code": "Blood pressure",
+  "value": "130/81 mmHg",
+  "date": "2026-04-03",
+  "id": "B-00239"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00227",
+  "type": "office visit",
+  "date": "2026-08-04",
+  "id": "B-00240"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00227",
+  "code": "Blood pressure",
+  "value": "135/80 mmHg",
+  "date": "2026-08-18",
+  "id": "B-00241"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00227",
+  "type": "telehealth",
+  "date": "2026-07-12",
+  "id": "B-00242"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00227",
+  "code": "Blood pressure",
+  "value": "117/89 mmHg",
+  "date": "2026-10-04",
+  "id": "B-00243"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00227",
+  "type": "office visit",
+  "date": "2026-06-28",
+  "id": "B-00244"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00227",
+  "code": "Blood pressure",
+  "value": "119/73 mmHg",
+  "date": "2026-10-03",
+  "id": "B-00245"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00227",
+  "type": "telehealth",
+  "date": "2026-09-28",
+  "id": "B-00246"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00227",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-05-26",
+  "id": "B-00247"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00227",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-02-12",
+  "id": "B-00248"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00227",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-09-26",
+  "id": "B-00249"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00227",
+  "medication": "Aldactone 25 mg",
+  "authoredOn": "2026-05-01",
+  "status": "active",
+  "id": "B-00250"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Brown-Lee, Tom",
+  "birthDate": "07/06/1963",
+  "gender": "F",
+  "zip": "43201",
+  "phone": null,
+  "mrn": "B1946973",
+  "id": "B-00251"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00251",
+  "code": "Blood pressure",
+  "value": "142/74 mmHg",
+  "date": "2026-06-20",
+  "id": "B-00252"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00251",
+  "type": "telehealth",
+  "date": "2026-01-08",
+  "id": "B-00253"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00251",
+  "code": "Blood pressure",
+  "value": "125/74 mmHg",
+  "date": "2026-03-02",
+  "id": "B-00254"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00251",
+  "type": "lab visit",
+  "date": "2026-09-03",
+  "id": "B-00255"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00251",
+  "code": "Blood pressure",
+  "value": "127/90 mmHg",
+  "date": "2026-04-15",
+  "id": "B-00256"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00251",
+  "type": "telehealth",
+  "date": "2026-05-03",
+  "id": "B-00257"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00251",
+  "code": "Blood pressure",
+  "value": "147/78 mmHg",
+  "date": "2026-05-25",
+  "id": "B-00258"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00251",
+  "type": "telehealth",
+  "date": "2026-08-27",
+  "id": "B-00259"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00251",
+  "code": "Blood pressure",
+  "value": "146/88 mmHg",
+  "date": "2026-07-03",
+  "id": "B-00260"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00251",
+  "type": "telehealth",
+  "date": "2026-05-14",
+  "id": "B-00261"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00251",
+  "code": "Blood pressure",
+  "value": "135/84 mmHg",
+  "date": "2026-09-12",
+  "id": "B-00262"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00251",
+  "type": "telehealth",
+  "date": "2026-02-20",
+  "id": "B-00263"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00251",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-09-29",
+  "id": "B-00264"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00251",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-07-14",
+  "id": "B-00265"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00251",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-08-09",
+  "id": "B-00266"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00251",
+  "medication": "Amoxil 500 mg",
+  "authoredOn": "2026-07-20",
+  "status": "active",
+  "id": "B-00267"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Wihte, Kate",
+  "birthDate": "11/10/1951",
+  "gender": "M",
+  "zip": "43223",
+  "phone": "614-555-7126",
+  "mrn": "B9376888",
+  "id": "B-00268"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00268",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-11",
+  "status": "active",
+  "id": "B-00269"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00268",
+  "code": "Blood pressure",
+  "value": "118/84 mmHg",
+  "date": "2026-01-22",
+  "id": "B-00270"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00268",
+  "type": "office visit",
+  "date": "2026-04-19",
+  "id": "B-00271"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00268",
+  "code": "Blood pressure",
+  "value": "148/83 mmHg",
+  "date": "2026-05-19",
+  "id": "B-00272"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00268",
+  "type": "office visit",
+  "date": "2026-02-08",
+  "id": "B-00273"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00268",
+  "code": "Blood pressure",
+  "value": "129/85 mmHg",
+  "date": "2026-10-16",
+  "id": "B-00274"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00268",
+  "type": "lab visit",
+  "date": "2026-01-17",
+  "id": "B-00275"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00268",
+  "code": "Blood pressure",
+  "value": "123/78 mmHg",
+  "date": "2026-01-09",
+  "id": "B-00276"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00268",
+  "type": "office visit",
+  "date": "2026-10-28",
+  "id": "B-00277"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00268",
+  "code": "Blood pressure",
+  "value": "121/92 mmHg",
+  "date": "2026-07-23",
+  "id": "B-00278"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00268",
+  "type": "office visit",
+  "date": "2026-06-03",
+  "id": "B-00279"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00268",
+  "code": "Blood pressure",
+  "value": "122/86 mmHg",
+  "date": "2026-05-04",
+  "id": "B-00280"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00268",
+  "type": "lab visit",
+  "date": "2026-07-19",
+  "id": "B-00281"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00268",
+  "code": "Blood pressure",
+  "value": "146/78 mmHg",
+  "date": "2026-07-16",
+  "id": "B-00282"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00268",
+  "type": "lab visit",
+  "date": "2026-03-13",
+  "id": "B-00283"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00268",
+  "code": "Blood pressure",
+  "value": "117/84 mmHg",
+  "date": "2026-06-27",
+  "id": "B-00284"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00268",
+  "type": "office visit",
+  "date": "2026-02-20",
+  "id": "B-00285"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00268",
+  "code": "Blood pressure",
+  "value": "139/75 mmHg",
+  "date": "2026-02-08",
+  "id": "B-00286"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00268",
+  "type": "telehealth",
+  "date": "2026-07-23",
+  "id": "B-00287"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00268",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "positive",
+  "date": "2026-05-07",
+  "id": "B-00288"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "King, Jess",
+  "birthDate": "01/20/1978",
+  "gender": "F",
+  "zip": "43220",
+  "phone": "614-555-1319",
+  "mrn": "B2376369",
+  "id": "B-00289"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00289",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-29",
+  "status": "active",
+  "id": "B-00290"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00289",
+  "code": "Blood pressure",
+  "value": "127/78 mmHg",
+  "date": "2026-07-12",
+  "id": "B-00291"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00289",
+  "type": "telehealth",
+  "date": "2026-07-21",
+  "id": "B-00292"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00289",
+  "code": "Blood pressure",
+  "value": "135/71 mmHg",
+  "date": "2026-10-16",
+  "id": "B-00293"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00289",
+  "type": "office visit",
+  "date": "2026-10-31",
+  "id": "B-00294"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00289",
+  "code": "Blood pressure",
+  "value": "146/73 mmHg",
+  "date": "2026-10-09",
+  "id": "B-00295"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00289",
+  "type": "office visit",
+  "date": "2026-08-25",
+  "id": "B-00296"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00289",
+  "code": "Blood pressure",
+  "value": "125/82 mmHg",
+  "date": "2026-05-30",
+  "id": "B-00297"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00289",
+  "type": "lab visit",
+  "date": "2026-02-05",
+  "id": "B-00298"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00289",
+  "code": "Blood pressure",
+  "value": "138/89 mmHg",
+  "date": "2026-09-13",
+  "id": "B-00299"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00289",
+  "type": "office visit",
+  "date": "2026-06-05",
+  "id": "B-00300"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00289",
+  "code": "Blood pressure",
+  "value": "127/76 mmHg",
+  "date": "2026-03-20",
+  "id": "B-00301"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00289",
+  "type": "lab visit",
+  "date": "2026-08-05",
+  "id": "B-00302"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00289",
+  "code": "Blood pressure",
+  "value": "136/70 mmHg",
+  "date": "2026-08-18",
+  "id": "B-00303"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00289",
+  "type": "lab visit",
+  "date": "2026-09-03",
+  "id": "B-00304"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00289",
+  "code": "Blood pressure",
+  "value": "137/85 mmHg",
+  "date": "2026-09-17",
+  "id": "B-00305"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00289",
+  "type": "lab visit",
+  "date": "2026-08-03",
+  "id": "B-00306"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00289",
+  "code": "Blood pressure",
+  "value": "146/69 mmHg",
+  "date": "2026-07-04",
+  "id": "B-00307"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00289",
+  "type": "lab visit",
+  "date": "2026-10-02",
+  "id": "B-00308"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00289",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-03-16",
+  "id": "B-00309"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00289",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-06-08",
+  "id": "B-00310"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00289",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-08-01",
+  "id": "B-00311"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "B-00289",
+  "text": "Chronic kidney disease, stage 3 (moderate)",
+  "code": "N18.30",
+  "recorded": "2026-02-11",
+  "id": "B-00312"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00289",
+  "code": "eGFR",
+  "value": "42 mL/min/1.73m2",
+  "date": "2026-04-28",
+  "id": "B-00313"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Baker, Debbie",
+  "birthDate": "04/02/1964",
+  "gender": "M",
+  "zip": "43223",
+  "phone": "614-555-2290",
+  "mrn": "B9396422",
+  "id": "B-00314"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00314",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-27",
+  "status": "active",
+  "id": "B-00315"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00314",
+  "code": "Blood pressure",
+  "value": "119/76 mmHg",
+  "date": "2026-09-08",
+  "id": "B-00316"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00314",
+  "type": "lab visit",
+  "date": "2026-06-10",
+  "id": "B-00317"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00314",
+  "code": "Blood pressure",
+  "value": "136/87 mmHg",
+  "date": "2026-07-20",
+  "id": "B-00318"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00314",
+  "type": "lab visit",
+  "date": "2026-02-28",
+  "id": "B-00319"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00314",
+  "code": "Blood pressure",
+  "value": "134/79 mmHg",
+  "date": "2026-08-23",
+  "id": "B-00320"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00314",
+  "type": "lab visit",
+  "date": "2026-03-30",
+  "id": "B-00321"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00314",
+  "code": "Blood pressure",
+  "value": "131/87 mmHg",
+  "date": "2026-10-30",
+  "id": "B-00322"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00314",
+  "type": "office visit",
+  "date": "2026-03-10",
+  "id": "B-00323"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00314",
+  "code": "Blood pressure",
+  "value": "132/71 mmHg",
+  "date": "2026-05-03",
+  "id": "B-00324"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00314",
+  "type": "telehealth",
+  "date": "2026-03-01",
+  "id": "B-00325"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00314",
+  "code": "Blood pressure",
+  "value": "123/79 mmHg",
+  "date": "2026-03-14",
+  "id": "B-00326"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00314",
+  "type": "lab visit",
+  "date": "2026-07-18",
+  "id": "B-00327"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00314",
+  "code": "Blood pressure",
+  "value": "138/87 mmHg",
+  "date": "2026-03-12",
+  "id": "B-00328"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00314",
+  "type": "lab visit",
+  "date": "2026-07-16",
+  "id": "B-00329"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00314",
+  "code": "Blood pressure",
+  "value": "139/73 mmHg",
+  "date": "2026-09-07",
+  "id": "B-00330"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00314",
+  "type": "lab visit",
+  "date": "2026-10-03",
+  "id": "B-00331"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00314",
+  "code": "HbA1c",
+  "value": "8.9 %",
+  "date": "2026-08-20",
+  "id": "B-00332"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00314",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "positive",
+  "date": "2026-10-17",
+  "id": "B-00333"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Scott, Barb",
+  "birthDate": "09/25/1949",
+  "gender": "M",
+  "zip": "43211",
+  "phone": null,
+  "mrn": "B1517756",
+  "id": "B-00334"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00334",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-19",
+  "status": "active",
+  "id": "B-00335"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00334",
+  "code": "Blood pressure",
+  "value": "143/78 mmHg",
+  "date": "2026-10-25",
+  "id": "B-00336"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00334",
+  "type": "office visit",
+  "date": "2026-02-17",
+  "id": "B-00337"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00334",
+  "code": "Blood pressure",
+  "value": "141/88 mmHg",
+  "date": "2026-07-03",
+  "id": "B-00338"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00334",
+  "type": "office visit",
+  "date": "2026-10-01",
+  "id": "B-00339"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00334",
+  "code": "Blood pressure",
+  "value": "137/74 mmHg",
+  "date": "2026-08-08",
+  "id": "B-00340"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00334",
+  "type": "office visit",
+  "date": "2026-09-11",
+  "id": "B-00341"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00334",
+  "code": "Blood pressure",
+  "value": "129/78 mmHg",
+  "date": "2026-05-26",
+  "id": "B-00342"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00334",
+  "type": "telehealth",
+  "date": "2026-10-08",
+  "id": "B-00343"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00334",
+  "code": "Blood pressure",
+  "value": "148/72 mmHg",
+  "date": "2026-10-17",
+  "id": "B-00344"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00334",
+  "type": "telehealth",
+  "date": "2026-06-25",
+  "id": "B-00345"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00334",
+  "code": "Blood pressure",
+  "value": "115/69 mmHg",
+  "date": "2026-02-20",
+  "id": "B-00346"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00334",
+  "type": "lab visit",
+  "date": "2026-08-24",
+  "id": "B-00347"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00334",
+  "code": "Blood pressure",
+  "value": "113/71 mmHg",
+  "date": "2026-03-22",
+  "id": "B-00348"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00334",
+  "type": "telehealth",
+  "date": "2026-08-22",
+  "id": "B-00349"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00334",
+  "code": "Blood pressure",
+  "value": "112/81 mmHg",
+  "date": "2026-04-14",
+  "id": "B-00350"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00334",
+  "type": "lab visit",
+  "date": "2026-03-09",
+  "id": "B-00351"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00334",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "positive",
+  "date": "2026-04-26",
+  "id": "B-00352"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Anderson, Katherine",
+  "birthDate": "10/14/1978",
+  "gender": "M",
+  "zip": "43221",
+  "phone": null,
+  "mrn": "B2596917",
+  "id": "B-00353"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00353",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-15",
+  "status": "active",
+  "id": "B-00354"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00353",
+  "code": "Blood pressure",
+  "value": "130/92 mmHg",
+  "date": "2026-01-14",
+  "id": "B-00355"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00353",
+  "type": "lab visit",
+  "date": "2026-06-04",
+  "id": "B-00356"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00353",
+  "code": "Blood pressure",
+  "value": "125/84 mmHg",
+  "date": "2026-09-18",
+  "id": "B-00357"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00353",
+  "type": "office visit",
+  "date": "2026-07-20",
+  "id": "B-00358"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00353",
+  "code": "Blood pressure",
+  "value": "130/88 mmHg",
+  "date": "2026-01-28",
+  "id": "B-00359"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00353",
+  "type": "office visit",
+  "date": "2026-09-11",
+  "id": "B-00360"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00353",
+  "code": "Blood pressure",
+  "value": "136/71 mmHg",
+  "date": "2026-05-04",
+  "id": "B-00361"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00353",
+  "type": "telehealth",
+  "date": "2026-02-06",
+  "id": "B-00362"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00353",
+  "code": "Blood pressure",
+  "value": "145/68 mmHg",
+  "date": "2026-07-04",
+  "id": "B-00363"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00353",
+  "type": "telehealth",
+  "date": "2026-03-09",
+  "id": "B-00364"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00353",
+  "code": "Blood pressure",
+  "value": "136/86 mmHg",
+  "date": "2026-08-04",
+  "id": "B-00365"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00353",
+  "type": "telehealth",
+  "date": "2026-10-07",
+  "id": "B-00366"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00353",
+  "code": "Blood pressure",
+  "value": "123/92 mmHg",
+  "date": "2026-08-30",
+  "id": "B-00367"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00353",
+  "type": "office visit",
+  "date": "2026-01-09",
+  "id": "B-00368"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00353",
+  "code": "Blood pressure",
+  "value": "116/68 mmHg",
+  "date": "2026-05-15",
+  "id": "B-00369"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00353",
+  "type": "office visit",
+  "date": "2026-01-21",
+  "id": "B-00370"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00353",
+  "code": "Blood pressure",
+  "value": "115/80 mmHg",
+  "date": "2026-09-17",
+  "id": "B-00371"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00353",
+  "type": "telehealth",
+  "date": "2026-09-14",
+  "id": "B-00372"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00353",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-09-05",
+  "id": "B-00373"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00353",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-03-15",
+  "id": "B-00374"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00353",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-04-20",
+  "id": "B-00375"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "B-00353",
+  "text": "Chronic kidney disease, stage 3 (moderate)",
+  "code": "N18.30",
+  "recorded": "2026-02-02",
+  "id": "B-00376"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00353",
+  "code": "eGFR",
+  "value": "42 mL/min/1.73m2",
+  "date": "2026-02-27",
+  "id": "B-00377"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Walker-Martin, Joe",
+  "birthDate": "08/17/1968",
+  "gender": "F",
+  "zip": "43201",
+  "phone": "614-555-5061",
+  "mrn": "B1923227",
+  "id": "B-00378"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00378",
+  "code": "Blood pressure",
+  "value": "148/77 mmHg",
+  "date": "2026-05-05",
+  "id": "B-00379"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00378",
+  "type": "telehealth",
+  "date": "2026-07-08",
+  "id": "B-00380"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00378",
+  "code": "Blood pressure",
+  "value": "143/92 mmHg",
+  "date": "2026-04-11",
+  "id": "B-00381"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00378",
+  "type": "lab visit",
+  "date": "2026-10-07",
+  "id": "B-00382"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00378",
+  "code": "Blood pressure",
+  "value": "127/72 mmHg",
+  "date": "2026-01-04",
+  "id": "B-00383"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00378",
+  "type": "telehealth",
+  "date": "2026-01-13",
+  "id": "B-00384"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00378",
+  "code": "Blood pressure",
+  "value": "126/85 mmHg",
+  "date": "2026-06-27",
+  "id": "B-00385"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00378",
+  "type": "lab visit",
+  "date": "2026-01-05",
+  "id": "B-00386"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00378",
+  "code": "Blood pressure",
+  "value": "133/68 mmHg",
+  "date": "2026-07-12",
+  "id": "B-00387"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00378",
+  "type": "lab visit",
+  "date": "2026-06-07",
+  "id": "B-00388"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00378",
+  "code": "Blood pressure",
+  "value": "118/74 mmHg",
+  "date": "2026-09-29",
+  "id": "B-00389"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00378",
+  "type": "office visit",
+  "date": "2026-08-03",
+  "id": "B-00390"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00378",
+  "code": "Blood pressure",
+  "value": "143/69 mmHg",
+  "date": "2026-03-14",
+  "id": "B-00391"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00378",
+  "type": "lab visit",
+  "date": "2026-05-24",
+  "id": "B-00392"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00378",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-05-30",
+  "id": "B-00393"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00378",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-10-25",
+  "id": "B-00394"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00378",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-08-10",
+  "id": "B-00395"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00378",
+  "medication": "Aldactone 25 mg",
+  "authoredOn": "2026-07-18",
+  "status": "active",
+  "id": "B-00396"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Thomas, Liz",
+  "birthDate": "10/18/1946",
+  "gender": "M",
+  "zip": "43211",
+  "phone": "614-555-4608",
+  "mrn": "B2828260",
+  "id": "B-00397"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00397",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-27",
+  "status": "active",
+  "id": "B-00398"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00397",
+  "code": "Blood pressure",
+  "value": "138/85 mmHg",
+  "date": "2026-09-03",
+  "id": "B-00399"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00397",
+  "type": "office visit",
+  "date": "2026-02-14",
+  "id": "B-00400"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00397",
+  "code": "Blood pressure",
+  "value": "129/80 mmHg",
+  "date": "2026-03-12",
+  "id": "B-00401"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00397",
+  "type": "telehealth",
+  "date": "2026-04-13",
+  "id": "B-00402"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00397",
+  "code": "Blood pressure",
+  "value": "145/75 mmHg",
+  "date": "2026-10-06",
+  "id": "B-00403"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00397",
+  "type": "office visit",
+  "date": "2026-07-15",
+  "id": "B-00404"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00397",
+  "code": "Blood pressure",
+  "value": "134/83 mmHg",
+  "date": "2026-10-06",
+  "id": "B-00405"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00397",
+  "type": "telehealth",
+  "date": "2026-06-26",
+  "id": "B-00406"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00397",
+  "code": "Blood pressure",
+  "value": "148/84 mmHg",
+  "date": "2026-06-14",
+  "id": "B-00407"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00397",
+  "type": "telehealth",
+  "date": "2026-05-19",
+  "id": "B-00408"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00397",
+  "code": "Blood pressure",
+  "value": "123/68 mmHg",
+  "date": "2026-06-13",
+  "id": "B-00409"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00397",
+  "type": "lab visit",
+  "date": "2026-04-23",
+  "id": "B-00410"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00397",
+  "code": "Blood pressure",
+  "value": "113/92 mmHg",
+  "date": "2026-05-24",
+  "id": "B-00411"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00397",
+  "type": "office visit",
+  "date": "2026-08-30",
+  "id": "B-00412"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00397",
+  "code": "Blood pressure",
+  "value": "145/79 mmHg",
+  "date": "2026-10-27",
+  "id": "B-00413"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00397",
+  "type": "office visit",
+  "date": "2026-03-23",
+  "id": "B-00414"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00397",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "positive",
+  "date": "2026-08-18",
+  "id": "B-00415"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Young, Liz",
+  "birthDate": "01/08/1985",
+  "gender": "M",
+  "zip": "43201",
+  "phone": "614-555-6413",
+  "mrn": "B1473227",
+  "id": "B-00416"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00416",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-22",
+  "status": "active",
+  "id": "B-00417"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00416",
+  "code": "Blood pressure",
+  "value": "125/75 mmHg",
+  "date": "2026-02-04",
+  "id": "B-00418"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00416",
+  "type": "telehealth",
+  "date": "2026-05-12",
+  "id": "B-00419"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00416",
+  "code": "Blood pressure",
+  "value": "118/91 mmHg",
+  "date": "2026-01-01",
+  "id": "B-00420"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00416",
+  "type": "office visit",
+  "date": "2026-07-17",
+  "id": "B-00421"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00416",
+  "code": "Blood pressure",
+  "value": "140/91 mmHg",
+  "date": "2026-08-03",
+  "id": "B-00422"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00416",
+  "type": "office visit",
+  "date": "2026-07-31",
+  "id": "B-00423"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00416",
+  "code": "Blood pressure",
+  "value": "143/80 mmHg",
+  "date": "2026-06-29",
+  "id": "B-00424"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00416",
+  "type": "lab visit",
+  "date": "2026-07-12",
+  "id": "B-00425"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00416",
+  "code": "Blood pressure",
+  "value": "118/83 mmHg",
+  "date": "2026-10-23",
+  "id": "B-00426"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00416",
+  "type": "lab visit",
+  "date": "2026-04-26",
+  "id": "B-00427"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00416",
+  "code": "Blood pressure",
+  "value": "122/82 mmHg",
+  "date": "2026-02-07",
+  "id": "B-00428"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00416",
+  "type": "office visit",
+  "date": "2026-05-31",
+  "id": "B-00429"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00416",
+  "code": "Blood pressure",
+  "value": "113/78 mmHg",
+  "date": "2026-05-14",
+  "id": "B-00430"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00416",
+  "type": "office visit",
+  "date": "2026-02-07",
+  "id": "B-00431"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00416",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-08-12",
+  "id": "B-00432"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00416",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-03-11",
+  "id": "B-00433"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00416",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-03-20",
+  "id": "B-00434"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00416",
+  "medication": "Amoxil 500 mg",
+  "authoredOn": "2026-07-30",
+  "status": "active",
+  "id": "B-00435"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Thompson, Anthony",
+  "birthDate": "08/26/1960",
+  "gender": "F",
+  "zip": "43206",
+  "phone": "614-555-2545",
+  "mrn": "B1582647",
+  "id": "B-00436"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00436",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-11",
+  "status": "active",
+  "id": "B-00437"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00436",
+  "code": "Blood pressure",
+  "value": "138/87 mmHg",
+  "date": "2026-02-15",
+  "id": "B-00438"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00436",
+  "type": "office visit",
+  "date": "2026-08-15",
+  "id": "B-00439"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00436",
+  "code": "Blood pressure",
+  "value": "125/81 mmHg",
+  "date": "2026-09-06",
+  "id": "B-00440"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00436",
+  "type": "lab visit",
+  "date": "2026-07-11",
+  "id": "B-00441"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00436",
+  "code": "Blood pressure",
+  "value": "115/84 mmHg",
+  "date": "2026-03-23",
+  "id": "B-00442"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00436",
+  "type": "office visit",
+  "date": "2026-06-09",
+  "id": "B-00443"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00436",
+  "code": "Blood pressure",
+  "value": "144/80 mmHg",
+  "date": "2026-03-11",
+  "id": "B-00444"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00436",
+  "type": "lab visit",
+  "date": "2026-10-19",
+  "id": "B-00445"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00436",
+  "code": "Blood pressure",
+  "value": "113/73 mmHg",
+  "date": "2026-04-09",
+  "id": "B-00446"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00436",
+  "type": "office visit",
+  "date": "2026-01-30",
+  "id": "B-00447"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00436",
+  "code": "Blood pressure",
+  "value": "127/69 mmHg",
+  "date": "2026-08-22",
+  "id": "B-00448"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00436",
+  "type": "office visit",
+  "date": "2026-07-04",
+  "id": "B-00449"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00436",
+  "code": "Blood pressure",
+  "value": "124/76 mmHg",
+  "date": "2026-07-08",
+  "id": "B-00450"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00436",
+  "type": "telehealth",
+  "date": "2026-09-16",
+  "id": "B-00451"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00436",
+  "code": "Blood pressure",
+  "value": "137/88 mmHg",
+  "date": "2026-03-05",
+  "id": "B-00452"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00436",
+  "type": "lab visit",
+  "date": "2026-01-16",
+  "id": "B-00453"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00436",
+  "code": "Blood pressure",
+  "value": "127/79 mmHg",
+  "date": "2026-09-08",
+  "id": "B-00454"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00436",
+  "type": "lab visit",
+  "date": "2026-08-17",
+  "id": "B-00455"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00436",
+  "code": "Blood pressure",
+  "value": "123/83 mmHg",
+  "date": "2026-10-28",
+  "id": "B-00456"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00436",
+  "type": "lab visit",
+  "date": "2026-06-29",
+  "id": "B-00457"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00436",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-06-13",
+  "id": "B-00458"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00436",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-03-19",
+  "id": "B-00459"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00436",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-08-17",
+  "id": "B-00460"
+ },
+ {
+  "resourceType": "Condition",
+  "patient": "B-00436",
+  "text": "Chronic kidney disease, stage 3 (moderate)",
+  "code": "N18.30",
+  "recorded": "2026-02-19",
+  "id": "B-00461"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00436",
+  "code": "eGFR",
+  "value": "42 mL/min/1.73m2",
+  "date": "2026-02-28",
+  "id": "B-00462"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Moore-Anderson, Susan",
+  "birthDate": "07/15/1972",
+  "gender": "M",
+  "zip": "43205",
+  "phone": "614-555-1993",
+  "mrn": "B5620085",
+  "id": "B-00463"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00463",
+  "medication": "levothyroxine 75 mcg",
+  "authoredOn": "2026-01-20",
+  "status": "active",
+  "id": "B-00464"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00463",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-01-19",
+  "status": "active",
+  "id": "B-00465"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00463",
+  "code": "Blood pressure",
+  "value": "136/84 mmHg",
+  "date": "2026-06-02",
+  "id": "B-00466"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00463",
+  "type": "telehealth",
+  "date": "2026-01-28",
+  "id": "B-00467"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00463",
+  "code": "Blood pressure",
+  "value": "121/72 mmHg",
+  "date": "2026-04-13",
+  "id": "B-00468"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00463",
+  "type": "telehealth",
+  "date": "2026-07-29",
+  "id": "B-00469"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00463",
+  "code": "Blood pressure",
+  "value": "148/82 mmHg",
+  "date": "2026-03-15",
+  "id": "B-00470"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00463",
+  "type": "telehealth",
+  "date": "2026-04-03",
+  "id": "B-00471"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00463",
+  "code": "Blood pressure",
+  "value": "117/83 mmHg",
+  "date": "2026-06-20",
+  "id": "B-00472"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00463",
+  "type": "lab visit",
+  "date": "2026-04-01",
+  "id": "B-00473"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00463",
+  "code": "Blood pressure",
+  "value": "132/88 mmHg",
+  "date": "2026-01-30",
+  "id": "B-00474"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00463",
+  "type": "office visit",
+  "date": "2026-08-20",
+  "id": "B-00475"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00463",
+  "code": "Blood pressure",
+  "value": "129/74 mmHg",
+  "date": "2026-03-28",
+  "id": "B-00476"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00463",
+  "type": "lab visit",
+  "date": "2026-03-23",
+  "id": "B-00477"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00463",
+  "code": "Blood pressure",
+  "value": "143/92 mmHg",
+  "date": "2026-02-15",
+  "id": "B-00478"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00463",
+  "type": "office visit",
+  "date": "2026-08-11",
+  "id": "B-00479"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00463",
+  "code": "Blood pressure",
+  "value": "139/80 mmHg",
+  "date": "2026-08-08",
+  "id": "B-00480"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00463",
+  "type": "telehealth",
+  "date": "2026-07-16",
+  "id": "B-00481"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00463",
+  "code": "Blood pressure",
+  "value": "112/69 mmHg",
+  "date": "2026-10-01",
+  "id": "B-00482"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00463",
+  "type": "office visit",
+  "date": "2026-07-11",
+  "id": "B-00483"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00463",
+  "code": "Blood pressure",
+  "value": "112/78 mmHg",
+  "date": "2026-09-29",
+  "id": "B-00484"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00463",
+  "type": "office visit",
+  "date": "2026-01-10",
+  "id": "B-00485"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00463",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "positive",
+  "date": "2026-03-06",
+  "id": "B-00486"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Scott, Jessica",
+  "birthDate": "02/25/1945",
+  "gender": "M",
+  "zip": "43214",
+  "phone": "614-555-7658",
+  "mrn": "B1002847",
+  "id": "B-00487"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00487",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-02",
+  "status": "active",
+  "id": "B-00488"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00487",
+  "code": "Blood pressure",
+  "value": "115/85 mmHg",
+  "date": "2026-08-10",
+  "id": "B-00489"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00487",
+  "type": "lab visit",
+  "date": "2026-09-05",
+  "id": "B-00490"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00487",
+  "code": "Blood pressure",
+  "value": "144/92 mmHg",
+  "date": "2026-04-01",
+  "id": "B-00491"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00487",
+  "type": "lab visit",
+  "date": "2026-10-24",
+  "id": "B-00492"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00487",
+  "code": "Blood pressure",
+  "value": "123/91 mmHg",
+  "date": "2026-03-07",
+  "id": "B-00493"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00487",
+  "type": "office visit",
+  "date": "2026-07-18",
+  "id": "B-00494"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00487",
+  "code": "Blood pressure",
+  "value": "132/84 mmHg",
+  "date": "2026-07-16",
+  "id": "B-00495"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00487",
+  "type": "telehealth",
+  "date": "2026-05-08",
+  "id": "B-00496"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00487",
+  "code": "Blood pressure",
+  "value": "129/80 mmHg",
+  "date": "2026-06-25",
+  "id": "B-00497"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00487",
+  "type": "telehealth",
+  "date": "2026-08-20",
+  "id": "B-00498"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00487",
+  "code": "Blood pressure",
+  "value": "120/72 mmHg",
+  "date": "2026-07-31",
+  "id": "B-00499"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00487",
+  "type": "lab visit",
+  "date": "2026-09-20",
+  "id": "B-00500"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00487",
+  "code": "Blood pressure",
+  "value": "131/90 mmHg",
+  "date": "2026-10-08",
+  "id": "B-00501"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00487",
+  "type": "telehealth",
+  "date": "2026-10-11",
+  "id": "B-00502"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00487",
+  "code": "Blood pressure",
+  "value": "125/74 mmHg",
+  "date": "2026-04-18",
+  "id": "B-00503"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00487",
+  "type": "lab visit",
+  "date": "2026-05-29",
+  "id": "B-00504"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00487",
+  "code": "Blood pressure",
+  "value": "134/89 mmHg",
+  "date": "2026-03-09",
+  "id": "B-00505"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00487",
+  "type": "lab visit",
+  "date": "2026-04-02",
+  "id": "B-00506"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00487",
+  "code": "Blood pressure",
+  "value": "144/85 mmHg",
+  "date": "2026-06-15",
+  "id": "B-00507"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00487",
+  "type": "lab visit",
+  "date": "2026-03-01",
+  "id": "B-00508"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00487",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-10-04",
+  "id": "B-00509"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00487",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-09-02",
+  "id": "B-00510"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00487",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-06-27",
+  "id": "B-00511"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Davis-Anderson, Barb",
+  "birthDate": "01/06/1970",
+  "gender": "F",
+  "zip": "43201",
+  "phone": null,
+  "mrn": "B5808610",
+  "id": "B-00512"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00512",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-02-18",
+  "status": "active",
+  "id": "B-00513"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00512",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-01-16",
+  "status": "active",
+  "id": "B-00514"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00512",
+  "code": "Blood pressure",
+  "value": "132/84 mmHg",
+  "date": "2026-04-23",
+  "id": "B-00515"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00512",
+  "type": "office visit",
+  "date": "2026-09-24",
+  "id": "B-00516"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00512",
+  "code": "Blood pressure",
+  "value": "116/84 mmHg",
+  "date": "2026-03-23",
+  "id": "B-00517"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00512",
+  "type": "telehealth",
+  "date": "2026-10-06",
+  "id": "B-00518"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00512",
+  "code": "Blood pressure",
+  "value": "146/80 mmHg",
+  "date": "2026-02-17",
+  "id": "B-00519"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00512",
+  "type": "telehealth",
+  "date": "2026-04-24",
+  "id": "B-00520"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00512",
+  "code": "Blood pressure",
+  "value": "125/89 mmHg",
+  "date": "2026-06-19",
+  "id": "B-00521"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00512",
+  "type": "telehealth",
+  "date": "2026-07-04",
+  "id": "B-00522"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00512",
+  "code": "Blood pressure",
+  "value": "130/74 mmHg",
+  "date": "2026-09-29",
+  "id": "B-00523"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00512",
+  "type": "telehealth",
+  "date": "2026-10-15",
+  "id": "B-00524"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00512",
+  "code": "Blood pressure",
+  "value": "112/71 mmHg",
+  "date": "2026-06-27",
+  "id": "B-00525"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00512",
+  "type": "telehealth",
+  "date": "2026-05-04",
+  "id": "B-00526"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00512",
+  "code": "Blood pressure",
+  "value": "127/69 mmHg",
+  "date": "2026-06-14",
+  "id": "B-00527"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00512",
+  "type": "telehealth",
+  "date": "2026-02-28",
+  "id": "B-00528"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00512",
+  "code": "Blood pressure",
+  "value": "136/76 mmHg",
+  "date": "2026-10-04",
+  "id": "B-00529"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00512",
+  "type": "lab visit",
+  "date": "2026-05-25",
+  "id": "B-00530"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00512",
+  "code": "Blood pressure",
+  "value": "113/84 mmHg",
+  "date": "2026-07-11",
+  "id": "B-00531"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00512",
+  "type": "lab visit",
+  "date": "2026-09-18",
+  "id": "B-00532"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00512",
+  "code": "Blood pressure",
+  "value": "140/83 mmHg",
+  "date": "2026-01-23",
+  "id": "B-00533"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00512",
+  "type": "telehealth",
+  "date": "2026-04-09",
+  "id": "B-00534"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00512",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-03-15",
+  "id": "B-00535"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00512",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-04-27",
+  "id": "B-00536"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00512",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-02-04",
+  "id": "B-00537"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Johnson, Jim",
+  "birthDate": "12/18/1982",
+  "gender": "M",
+  "zip": "43214",
+  "phone": "614-555-1936",
+  "mrn": "B3151093",
+  "id": "B-00538"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00538",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-13",
+  "status": "active",
+  "id": "B-00539"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00538",
+  "code": "Blood pressure",
+  "value": "135/84 mmHg",
+  "date": "2026-01-06",
+  "id": "B-00540"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00538",
+  "type": "lab visit",
+  "date": "2026-05-03",
+  "id": "B-00541"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00538",
+  "code": "Blood pressure",
+  "value": "122/92 mmHg",
+  "date": "2026-09-21",
+  "id": "B-00542"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00538",
+  "type": "office visit",
+  "date": "2026-08-17",
+  "id": "B-00543"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00538",
+  "code": "Blood pressure",
+  "value": "122/73 mmHg",
+  "date": "2026-10-17",
+  "id": "B-00544"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00538",
+  "type": "lab visit",
+  "date": "2026-03-16",
+  "id": "B-00545"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00538",
+  "code": "Blood pressure",
+  "value": "142/79 mmHg",
+  "date": "2026-01-21",
+  "id": "B-00546"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00538",
+  "type": "office visit",
+  "date": "2026-09-07",
+  "id": "B-00547"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00538",
+  "code": "Blood pressure",
+  "value": "126/70 mmHg",
+  "date": "2026-05-16",
+  "id": "B-00548"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00538",
+  "type": "telehealth",
+  "date": "2026-04-30",
+  "id": "B-00549"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00538",
+  "code": "Blood pressure",
+  "value": "114/89 mmHg",
+  "date": "2026-04-16",
+  "id": "B-00550"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00538",
+  "type": "lab visit",
+  "date": "2026-07-04",
+  "id": "B-00551"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00538",
+  "code": "Blood pressure",
+  "value": "136/83 mmHg",
+  "date": "2026-08-21",
+  "id": "B-00552"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00538",
+  "type": "office visit",
+  "date": "2026-01-21",
+  "id": "B-00553"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00538",
+  "code": "Blood pressure",
+  "value": "132/71 mmHg",
+  "date": "2026-09-24",
+  "id": "B-00554"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00538",
+  "type": "lab visit",
+  "date": "2026-05-21",
+  "id": "B-00555"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00538",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-06-15",
+  "id": "B-00556"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00538",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-05-01",
+  "id": "B-00557"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00538",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-08-13",
+  "id": "B-00558"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Adams, Daniel",
+  "birthDate": "03/02/1978",
+  "gender": "M",
+  "zip": "43206",
+  "phone": "614-555-2122",
+  "mrn": "B9088465",
+  "id": "B-00559"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00559",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-01-15",
+  "status": "active",
+  "id": "B-00560"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00559",
+  "code": "Blood pressure",
+  "value": "114/85 mmHg",
+  "date": "2026-09-15",
+  "id": "B-00561"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00559",
+  "type": "office visit",
+  "date": "2026-02-17",
+  "id": "B-00562"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00559",
+  "code": "Blood pressure",
+  "value": "142/89 mmHg",
+  "date": "2026-03-08",
+  "id": "B-00563"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00559",
+  "type": "lab visit",
+  "date": "2026-10-04",
+  "id": "B-00564"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00559",
+  "code": "Blood pressure",
+  "value": "112/92 mmHg",
+  "date": "2026-08-09",
+  "id": "B-00565"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00559",
+  "type": "lab visit",
+  "date": "2026-08-04",
+  "id": "B-00566"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00559",
+  "code": "Blood pressure",
+  "value": "135/69 mmHg",
+  "date": "2026-09-29",
+  "id": "B-00567"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00559",
+  "type": "telehealth",
+  "date": "2026-04-28",
+  "id": "B-00568"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00559",
+  "code": "Blood pressure",
+  "value": "142/92 mmHg",
+  "date": "2026-07-15",
+  "id": "B-00569"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00559",
+  "type": "telehealth",
+  "date": "2026-10-29",
+  "id": "B-00570"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00559",
+  "code": "Blood pressure",
+  "value": "148/71 mmHg",
+  "date": "2026-08-06",
+  "id": "B-00571"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00559",
+  "type": "office visit",
+  "date": "2026-05-11",
+  "id": "B-00572"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00559",
+  "code": "Blood pressure",
+  "value": "142/92 mmHg",
+  "date": "2026-04-30",
+  "id": "B-00573"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00559",
+  "type": "office visit",
+  "date": "2026-05-26",
+  "id": "B-00574"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00559",
+  "code": "Blood pressure",
+  "value": "146/81 mmHg",
+  "date": "2026-05-12",
+  "id": "B-00575"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00559",
+  "type": "office visit",
+  "date": "2026-01-03",
+  "id": "B-00576"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00559",
+  "code": "Blood pressure",
+  "value": "112/86 mmHg",
+  "date": "2026-09-25",
+  "id": "B-00577"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00559",
+  "type": "office visit",
+  "date": "2026-09-24",
+  "id": "B-00578"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00559",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "positive",
+  "date": "2026-05-17",
+  "id": "B-00579"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00559",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-07-12",
+  "id": "B-00580"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00559",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-03-27",
+  "id": "B-00581"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Walker, Liz",
+  "birthDate": "07/04/1960",
+  "gender": "M",
+  "zip": "43221",
+  "phone": "614-555-1651",
+  "mrn": "B4417412",
+  "id": "B-00582"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00582",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-01-31",
+  "status": "active",
+  "id": "B-00583"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00582",
+  "code": "Blood pressure",
+  "value": "112/73 mmHg",
+  "date": "2026-02-14",
+  "id": "B-00584"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00582",
+  "type": "telehealth",
+  "date": "2026-07-24",
+  "id": "B-00585"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00582",
+  "code": "Blood pressure",
+  "value": "134/89 mmHg",
+  "date": "2026-07-22",
+  "id": "B-00586"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00582",
+  "type": "telehealth",
+  "date": "2026-10-28",
+  "id": "B-00587"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00582",
+  "code": "Blood pressure",
+  "value": "124/84 mmHg",
+  "date": "2026-01-08",
+  "id": "B-00588"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00582",
+  "type": "lab visit",
+  "date": "2026-02-05",
+  "id": "B-00589"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00582",
+  "code": "Blood pressure",
+  "value": "117/85 mmHg",
+  "date": "2026-05-26",
+  "id": "B-00590"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00582",
+  "type": "lab visit",
+  "date": "2026-10-14",
+  "id": "B-00591"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00582",
+  "code": "Blood pressure",
+  "value": "134/79 mmHg",
+  "date": "2026-05-22",
+  "id": "B-00592"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00582",
+  "type": "office visit",
+  "date": "2026-04-10",
+  "id": "B-00593"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00582",
+  "code": "Blood pressure",
+  "value": "141/80 mmHg",
+  "date": "2026-10-22",
+  "id": "B-00594"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00582",
+  "type": "office visit",
+  "date": "2026-05-14",
+  "id": "B-00595"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00582",
+  "code": "Blood pressure",
+  "value": "123/81 mmHg",
+  "date": "2026-09-17",
+  "id": "B-00596"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00582",
+  "type": "office visit",
+  "date": "2026-10-14",
+  "id": "B-00597"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00582",
+  "code": "Blood pressure",
+  "value": "116/84 mmHg",
+  "date": "2026-05-31",
+  "id": "B-00598"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00582",
+  "type": "telehealth",
+  "date": "2026-03-01",
+  "id": "B-00599"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00582",
+  "code": "Blood pressure",
+  "value": "144/76 mmHg",
+  "date": "2026-10-03",
+  "id": "B-00600"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00582",
+  "type": "lab visit",
+  "date": "2026-05-09",
+  "id": "B-00601"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00582",
+  "code": "Blood pressure",
+  "value": "140/80 mmHg",
+  "date": "2026-10-16",
+  "id": "B-00602"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00582",
+  "type": "telehealth",
+  "date": "2026-05-05",
+  "id": "B-00603"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00582",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-09-23",
+  "id": "B-00604"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00582",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-02-15",
+  "id": "B-00605"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00582",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-06-13",
+  "id": "B-00606"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Martin, Elizabeth",
+  "birthDate": "10/17/1982",
+  "gender": "F",
+  "zip": "43214",
+  "phone": "614-555-4346",
+  "mrn": "B5418274",
+  "id": "B-00607"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00607",
+  "code": "Blood pressure",
+  "value": "133/79 mmHg",
+  "date": "2026-04-05",
+  "id": "B-00608"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00607",
+  "type": "telehealth",
+  "date": "2026-08-06",
+  "id": "B-00609"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00607",
+  "code": "Blood pressure",
+  "value": "125/81 mmHg",
+  "date": "2026-07-10",
+  "id": "B-00610"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00607",
+  "type": "telehealth",
+  "date": "2026-07-25",
+  "id": "B-00611"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00607",
+  "code": "Blood pressure",
+  "value": "129/82 mmHg",
+  "date": "2026-04-03",
+  "id": "B-00612"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00607",
+  "type": "lab visit",
+  "date": "2026-03-09",
+  "id": "B-00613"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00607",
+  "code": "Blood pressure",
+  "value": "148/89 mmHg",
+  "date": "2026-04-28",
+  "id": "B-00614"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00607",
+  "type": "office visit",
+  "date": "2026-05-19",
+  "id": "B-00615"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00607",
+  "code": "Blood pressure",
+  "value": "127/85 mmHg",
+  "date": "2026-08-10",
+  "id": "B-00616"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00607",
+  "type": "telehealth",
+  "date": "2026-04-11",
+  "id": "B-00617"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00607",
+  "code": "Blood pressure",
+  "value": "121/91 mmHg",
+  "date": "2026-03-18",
+  "id": "B-00618"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00607",
+  "type": "telehealth",
+  "date": "2026-01-05",
+  "id": "B-00619"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00607",
+  "code": "Blood pressure",
+  "value": "123/81 mmHg",
+  "date": "2026-09-13",
+  "id": "B-00620"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00607",
+  "type": "office visit",
+  "date": "2026-09-22",
+  "id": "B-00621"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00607",
+  "code": "Blood pressure",
+  "value": "146/91 mmHg",
+  "date": "2026-06-11",
+  "id": "B-00622"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00607",
+  "type": "telehealth",
+  "date": "2026-06-03",
+  "id": "B-00623"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00607",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-02-25",
+  "id": "B-00624"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00607",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-04-25",
+  "id": "B-00625"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00607",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "positive",
+  "date": "2026-06-11",
+  "id": "B-00626"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Wilson, Thomas",
+  "birthDate": "07/05/1961",
+  "gender": "F",
+  "zip": "43220",
+  "phone": null,
+  "mrn": "B3034027",
+  "id": "B-00627"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00627",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-01-19",
+  "status": "active",
+  "id": "B-00628"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00627",
+  "code": "Blood pressure",
+  "value": "113/69 mmHg",
+  "date": "2026-07-02",
+  "id": "B-00629"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00627",
+  "type": "telehealth",
+  "date": "2026-09-01",
+  "id": "B-00630"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00627",
+  "code": "Blood pressure",
+  "value": "141/85 mmHg",
+  "date": "2026-05-20",
+  "id": "B-00631"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00627",
+  "type": "lab visit",
+  "date": "2026-08-16",
+  "id": "B-00632"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00627",
+  "code": "Blood pressure",
+  "value": "120/90 mmHg",
+  "date": "2026-10-04",
+  "id": "B-00633"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00627",
+  "type": "office visit",
+  "date": "2026-10-30",
+  "id": "B-00634"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00627",
+  "code": "Blood pressure",
+  "value": "141/88 mmHg",
+  "date": "2026-10-16",
+  "id": "B-00635"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00627",
+  "type": "telehealth",
+  "date": "2026-09-26",
+  "id": "B-00636"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00627",
+  "code": "Blood pressure",
+  "value": "146/77 mmHg",
+  "date": "2026-06-27",
+  "id": "B-00637"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00627",
+  "type": "telehealth",
+  "date": "2026-10-04",
+  "id": "B-00638"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00627",
+  "code": "Blood pressure",
+  "value": "126/70 mmHg",
+  "date": "2026-08-15",
+  "id": "B-00639"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00627",
+  "type": "telehealth",
+  "date": "2026-07-07",
+  "id": "B-00640"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00627",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-04-21",
+  "id": "B-00641"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00627",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-02-01",
+  "id": "B-00642"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00627",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-04-11",
+  "id": "B-00643"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Lee, William",
+  "birthDate": "10/04/1984",
+  "gender": "M",
+  "zip": "43214",
+  "phone": "614-555-4492",
+  "mrn": "B4879150",
+  "id": "B-00644"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00644",
+  "medication": "omeprazole 20 mg",
+  "authoredOn": "2026-02-05",
+  "status": "active",
+  "id": "B-00645"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00644",
+  "code": "Blood pressure",
+  "value": "114/78 mmHg",
+  "date": "2026-02-11",
+  "id": "B-00646"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00644",
+  "type": "office visit",
+  "date": "2026-01-29",
+  "id": "B-00647"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00644",
+  "code": "Blood pressure",
+  "value": "129/92 mmHg",
+  "date": "2026-07-20",
+  "id": "B-00648"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00644",
+  "type": "office visit",
+  "date": "2026-10-06",
+  "id": "B-00649"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00644",
+  "code": "Blood pressure",
+  "value": "142/73 mmHg",
+  "date": "2026-04-09",
+  "id": "B-00650"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00644",
+  "type": "telehealth",
+  "date": "2026-07-15",
+  "id": "B-00651"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00644",
+  "code": "Blood pressure",
+  "value": "112/71 mmHg",
+  "date": "2026-05-08",
+  "id": "B-00652"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00644",
+  "type": "telehealth",
+  "date": "2026-08-15",
+  "id": "B-00653"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00644",
+  "code": "Blood pressure",
+  "value": "127/91 mmHg",
+  "date": "2026-01-18",
+  "id": "B-00654"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00644",
+  "type": "office visit",
+  "date": "2026-08-24",
+  "id": "B-00655"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00644",
+  "code": "Blood pressure",
+  "value": "118/84 mmHg",
+  "date": "2026-04-17",
+  "id": "B-00656"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00644",
+  "type": "telehealth",
+  "date": "2026-07-19",
+  "id": "B-00657"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00644",
+  "code": "Blood pressure",
+  "value": "131/78 mmHg",
+  "date": "2026-03-23",
+  "id": "B-00658"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00644",
+  "type": "lab visit",
+  "date": "2026-01-22",
+  "id": "B-00659"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00644",
+  "code": "Blood pressure",
+  "value": "147/84 mmHg",
+  "date": "2026-03-04",
+  "id": "B-00660"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00644",
+  "type": "telehealth",
+  "date": "2026-09-04",
+  "id": "B-00661"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00644",
+  "code": "Blood pressure",
+  "value": "131/74 mmHg",
+  "date": "2026-07-04",
+  "id": "B-00662"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00644",
+  "type": "office visit",
+  "date": "2026-04-22",
+  "id": "B-00663"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00644",
+  "code": "Blood pressure",
+  "value": "119/75 mmHg",
+  "date": "2026-08-11",
+  "id": "B-00664"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00644",
+  "type": "telehealth",
+  "date": "2026-01-08",
+  "id": "B-00665"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00644",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-06-22",
+  "id": "B-00666"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00644",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-08-22",
+  "id": "B-00667"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00644",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-02-05",
+  "id": "B-00668"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Jones-Miller, Rick",
+  "birthDate": "02/08/1967",
+  "gender": "F",
+  "zip": "43214",
+  "phone": "614-555-3584",
+  "mrn": "B6677780",
+  "id": "B-00669"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00669",
+  "medication": "amlodipine 5 mg",
+  "authoredOn": "2026-02-04",
+  "status": "active",
+  "id": "B-00670"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00669",
+  "code": "Blood pressure",
+  "value": "127/78 mmHg",
+  "date": "2026-02-02",
+  "id": "B-00671"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00669",
+  "type": "lab visit",
+  "date": "2026-10-03",
+  "id": "B-00672"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00669",
+  "code": "Blood pressure",
+  "value": "136/74 mmHg",
+  "date": "2026-09-26",
+  "id": "B-00673"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00669",
+  "type": "lab visit",
+  "date": "2026-09-12",
+  "id": "B-00674"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00669",
+  "code": "Blood pressure",
+  "value": "147/72 mmHg",
+  "date": "2026-05-25",
+  "id": "B-00675"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00669",
+  "type": "telehealth",
+  "date": "2026-07-29",
+  "id": "B-00676"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00669",
+  "code": "Blood pressure",
+  "value": "132/71 mmHg",
+  "date": "2026-02-19",
+  "id": "B-00677"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00669",
+  "type": "lab visit",
+  "date": "2026-02-04",
+  "id": "B-00678"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00669",
+  "code": "Blood pressure",
+  "value": "114/72 mmHg",
+  "date": "2026-04-02",
+  "id": "B-00679"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00669",
+  "type": "office visit",
+  "date": "2026-04-14",
+  "id": "B-00680"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00669",
+  "code": "Blood pressure",
+  "value": "118/83 mmHg",
+  "date": "2026-04-09",
+  "id": "B-00681"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00669",
+  "type": "office visit",
+  "date": "2026-01-17",
+  "id": "B-00682"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00669",
+  "code": "Blood pressure",
+  "value": "148/88 mmHg",
+  "date": "2026-07-18",
+  "id": "B-00683"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00669",
+  "type": "lab visit",
+  "date": "2026-09-08",
+  "id": "B-00684"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00669",
+  "code": "Blood pressure",
+  "value": "145/87 mmHg",
+  "date": "2026-10-30",
+  "id": "B-00685"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00669",
+  "type": "telehealth",
+  "date": "2026-01-26",
+  "id": "B-00686"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00669",
+  "code": "Blood pressure",
+  "value": "135/75 mmHg",
+  "date": "2026-02-06",
+  "id": "B-00687"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00669",
+  "type": "office visit",
+  "date": "2026-04-17",
+  "id": "B-00688"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00669",
+  "category": "social-history",
+  "code": "Food insecurity screen",
+  "value": "negative",
+  "date": "2026-03-13",
+  "id": "B-00689"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00669",
+  "category": "social-history",
+  "code": "Transportation screen",
+  "value": "negative",
+  "date": "2026-03-04",
+  "id": "B-00690"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00669",
+  "category": "social-history",
+  "code": "Financial strain screen",
+  "value": "negative",
+  "date": "2026-09-01",
+  "id": "B-00691"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Smiht, Jennifer",
+  "birthDate": "04/08/1950",
+  "gender": "M",
+  "zip": "43201",
+  "phone": "614-555-5979",
+  "mrn": "B7005628",
+  "id": "B-00692"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00692",
+  "medication": "Advil 400 mg",
+  "authoredOn": "2026-02-13",
+  "status": "active",
+  "id": "B-00693"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00692",
+  "medication": "Coumadin 5 mg",
+  "authoredOn": "2026-01-22",
+  "status": "active",
+  "id": "B-00694"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00692",
+  "code": "Blood pressure",
+  "value": "139/91 mmHg",
+  "date": "2026-06-15",
+  "id": "B-00695"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00692",
+  "type": "lab visit",
+  "date": "2026-05-04",
+  "id": "B-00696"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00692",
+  "code": "Blood pressure",
+  "value": "148/85 mmHg",
+  "date": "2026-04-20",
+  "id": "B-00697"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00692",
+  "type": "telehealth",
+  "date": "2026-10-09",
+  "id": "B-00698"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00692",
+  "code": "Blood pressure",
+  "value": "128/79 mmHg",
+  "date": "2026-08-20",
+  "id": "B-00699"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00692",
+  "type": "telehealth",
+  "date": "2026-07-23",
+  "id": "B-00700"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00692",
+  "code": "Blood pressure",
+  "value": "112/91 mmHg",
+  "date": "2026-01-18",
+  "id": "B-00701"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00692",
+  "type": "telehealth",
+  "date": "2026-01-09",
+  "id": "B-00702"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00692",
+  "code": "Blood pressure",
+  "value": "145/72 mmHg",
+  "date": "2026-06-04",
+  "id": "B-00703"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00692",
+  "type": "office visit",
+  "date": "2026-06-03",
+  "id": "B-00704"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00692",
+  "code": "Blood pressure",
+  "value": "126/74 mmHg",
+  "date": "2026-06-11",
+  "id": "B-00705"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00692",
+  "type": "office visit",
+  "date": "2026-05-22",
+  "id": "B-00706"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00692",
+  "code": "Blood pressure",
+  "value": "147/84 mmHg",
+  "date": "2026-10-12",
+  "id": "B-00707"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00692",
+  "type": "lab visit",
+  "date": "2026-10-20",
+  "id": "B-00708"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Martin-Moore, Tony",
+  "birthDate": "01/03/1935",
+  "gender": "M",
+  "zip": "43221",
+  "phone": "614-555-2591",
+  "mrn": "B5191903",
+  "id": "B-00709"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00709",
+  "medication": "Advil 400 mg",
+  "authoredOn": "2026-01-15",
+  "status": "active",
+  "id": "B-00710"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00709",
+  "medication": "Coumadin 5 mg",
+  "authoredOn": "2026-02-20",
+  "status": "active",
+  "id": "B-00711"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00709",
+  "code": "Blood pressure",
+  "value": "148/80 mmHg",
+  "date": "2026-02-10",
+  "id": "B-00712"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00709",
+  "type": "office visit",
+  "date": "2026-06-21",
+  "id": "B-00713"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00709",
+  "code": "Blood pressure",
+  "value": "134/81 mmHg",
+  "date": "2026-08-02",
+  "id": "B-00714"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00709",
+  "type": "office visit",
+  "date": "2026-04-27",
+  "id": "B-00715"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00709",
+  "code": "Blood pressure",
+  "value": "112/88 mmHg",
+  "date": "2026-07-15",
+  "id": "B-00716"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00709",
+  "type": "office visit",
+  "date": "2026-06-06",
+  "id": "B-00717"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00709",
+  "code": "Blood pressure",
+  "value": "145/69 mmHg",
+  "date": "2026-06-13",
+  "id": "B-00718"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00709",
+  "type": "lab visit",
+  "date": "2026-10-17",
+  "id": "B-00719"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Harris, Bill",
+  "birthDate": "12/21/1945",
+  "gender": "F",
+  "zip": "43221",
+  "phone": "614-555-7313",
+  "mrn": "B7591477",
+  "id": "B-00720"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00720",
+  "medication": "Advil 400 mg",
+  "authoredOn": "2026-01-29",
+  "status": "active",
+  "id": "B-00721"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00720",
+  "medication": "Coumadin 5 mg",
+  "authoredOn": "2026-01-22",
+  "status": "active",
+  "id": "B-00722"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00720",
+  "code": "Blood pressure",
+  "value": "120/92 mmHg",
+  "date": "2026-03-11",
+  "id": "B-00723"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00720",
+  "type": "telehealth",
+  "date": "2026-10-14",
+  "id": "B-00724"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00720",
+  "code": "Blood pressure",
+  "value": "124/83 mmHg",
+  "date": "2026-07-22",
+  "id": "B-00725"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00720",
+  "type": "lab visit",
+  "date": "2026-10-20",
+  "id": "B-00726"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00720",
+  "code": "Blood pressure",
+  "value": "124/85 mmHg",
+  "date": "2026-09-26",
+  "id": "B-00727"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00720",
+  "type": "office visit",
+  "date": "2026-05-05",
+  "id": "B-00728"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00720",
+  "code": "Blood pressure",
+  "value": "116/76 mmHg",
+  "date": "2026-08-09",
+  "id": "B-00729"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00720",
+  "type": "telehealth",
+  "date": "2026-10-22",
+  "id": "B-00730"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00720",
+  "code": "Blood pressure",
+  "value": "117/71 mmHg",
+  "date": "2026-07-31",
+  "id": "B-00731"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00720",
+  "type": "telehealth",
+  "date": "2026-07-07",
+  "id": "B-00732"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00720",
+  "code": "Blood pressure",
+  "value": "134/74 mmHg",
+  "date": "2026-06-14",
+  "id": "B-00733"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00720",
+  "type": "telehealth",
+  "date": "2026-01-13",
+  "id": "B-00734"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00720",
+  "code": "Blood pressure",
+  "value": "131/73 mmHg",
+  "date": "2026-06-29",
+  "id": "B-00735"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00720",
+  "type": "lab visit",
+  "date": "2026-08-15",
+  "id": "B-00736"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Smith, Margaret",
+  "birthDate": "04/08/1962",
+  "gender": "M",
+  "zip": "43201",
+  "phone": "614-555-9935",
+  "mrn": "B7271672",
+  "id": "B-00737"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00737",
+  "medication": "Advil 400 mg",
+  "authoredOn": "2026-01-10",
+  "status": "active",
+  "id": "B-00738"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00737",
+  "medication": "Coumadin 5 mg",
+  "authoredOn": "2026-02-21",
+  "status": "active",
+  "id": "B-00739"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00737",
+  "code": "Blood pressure",
+  "value": "145/92 mmHg",
+  "date": "2026-05-13",
+  "id": "B-00740"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00737",
+  "type": "lab visit",
+  "date": "2026-09-05",
+  "id": "B-00741"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00737",
+  "code": "Blood pressure",
+  "value": "121/90 mmHg",
+  "date": "2026-01-10",
+  "id": "B-00742"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00737",
+  "type": "telehealth",
+  "date": "2026-10-26",
+  "id": "B-00743"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00737",
+  "code": "Blood pressure",
+  "value": "145/69 mmHg",
+  "date": "2026-05-11",
+  "id": "B-00744"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00737",
+  "type": "office visit",
+  "date": "2026-01-31",
+  "id": "B-00745"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00737",
+  "code": "Blood pressure",
+  "value": "130/74 mmHg",
+  "date": "2026-05-19",
+  "id": "B-00746"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00737",
+  "type": "office visit",
+  "date": "2026-08-27",
+  "id": "B-00747"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00737",
+  "code": "Blood pressure",
+  "value": "112/70 mmHg",
+  "date": "2026-07-18",
+  "id": "B-00748"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00737",
+  "type": "lab visit",
+  "date": "2026-05-19",
+  "id": "B-00749"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00737",
+  "code": "Blood pressure",
+  "value": "135/71 mmHg",
+  "date": "2026-01-10",
+  "id": "B-00750"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00737",
+  "type": "telehealth",
+  "date": "2026-07-17",
+  "id": "B-00751"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00737",
+  "code": "Blood pressure",
+  "value": "126/80 mmHg",
+  "date": "2026-09-18",
+  "id": "B-00752"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00737",
+  "type": "lab visit",
+  "date": "2026-02-20",
+  "id": "B-00753"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00737",
+  "code": "Blood pressure",
+  "value": "132/83 mmHg",
+  "date": "2026-09-30",
+  "id": "B-00754"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00737",
+  "type": "office visit",
+  "date": "2026-04-06",
+  "id": "B-00755"
+ },
+ {
+  "resourceType": "Patient",
+  "name": "Walker, Rick",
+  "birthDate": "05/03/1959",
+  "gender": "M",
+  "zip": "43201",
+  "phone": "614-555-7227",
+  "mrn": "B1666934",
+  "id": "B-00756"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00756",
+  "medication": "Advil 400 mg",
+  "authoredOn": "2026-01-16",
+  "status": "active",
+  "id": "B-00757"
+ },
+ {
+  "resourceType": "MedicationRequest",
+  "patient": "B-00756",
+  "medication": "Coumadin 5 mg",
+  "authoredOn": "2026-01-23",
+  "status": "active",
+  "id": "B-00758"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00756",
+  "code": "Blood pressure",
+  "value": "129/75 mmHg",
+  "date": "2026-03-19",
+  "id": "B-00759"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00756",
+  "type": "telehealth",
+  "date": "2026-07-21",
+  "id": "B-00760"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00756",
+  "code": "Blood pressure",
+  "value": "120/70 mmHg",
+  "date": "2026-07-15",
+  "id": "B-00761"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00756",
+  "type": "lab visit",
+  "date": "2026-04-27",
+  "id": "B-00762"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00756",
+  "code": "Blood pressure",
+  "value": "138/75 mmHg",
+  "date": "2026-10-21",
+  "id": "B-00763"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00756",
+  "type": "office visit",
+  "date": "2026-08-07",
+  "id": "B-00764"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00756",
+  "code": "Blood pressure",
+  "value": "131/87 mmHg",
+  "date": "2026-06-18",
+  "id": "B-00765"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00756",
+  "type": "telehealth",
+  "date": "2026-10-05",
+  "id": "B-00766"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00756",
+  "code": "Blood pressure",
+  "value": "120/74 mmHg",
+  "date": "2026-03-12",
+  "id": "B-00767"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00756",
+  "type": "lab visit",
+  "date": "2026-10-05",
+  "id": "B-00768"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00756",
+  "code": "Blood pressure",
+  "value": "124/72 mmHg",
+  "date": "2026-06-08",
+  "id": "B-00769"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00756",
+  "type": "lab visit",
+  "date": "2026-09-26",
+  "id": "B-00770"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00756",
+  "code": "Blood pressure",
+  "value": "120/81 mmHg",
+  "date": "2026-03-16",
+  "id": "B-00771"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00756",
+  "type": "lab visit",
+  "date": "2026-10-17",
+  "id": "B-00772"
+ },
+ {
+  "resourceType": "Observation",
+  "patient": "B-00756",
+  "code": "Blood pressure",
+  "value": "122/78 mmHg",
+  "date": "2026-02-04",
+  "id": "B-00773"
+ },
+ {
+  "resourceType": "Encounter",
+  "patient": "B-00756",
+  "type": "lab visit",
+  "date": "2026-09-30",
+  "id": "B-00774"
+ }
+]
