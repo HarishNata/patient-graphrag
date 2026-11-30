@@ -1,0 +1,42 @@
+{
+ "43201": {
+  "deprivation_decile": 4,
+  "pharmacy_miles": 0.6
+ },
+ "43203": {
+  "deprivation_decile": 9,
+  "pharmacy_miles": 2.8
+ },
+ "43205": {
+  "deprivation_decile": 8,
+  "pharmacy_miles": 2.1
+ },
+ "43206": {
+  "deprivation_decile": 6,
+  "pharmacy_miles": 1.0
+ },
+ "43207": {
+  "deprivation_decile": 9,
+  "pharmacy_miles": 3.5
+ },
+ "43211": {
+  "deprivation_decile": 10,
+  "pharmacy_miles": 3.9
+ },
+ "43214": {
+  "deprivation_decile": 2,
+  "pharmacy_miles": 0.5
+ },
+ "43220": {
+  "deprivation_decile": 1,
+  "pharmacy_miles": 0.7
+ },
+ "43221": {
+  "deprivation_decile": 2,
+  "pharmacy_miles": 0.9
+ },
+ "43223": {
+  "deprivation_decile": 9,
+  "pharmacy_miles": 3.1
+ }
+}
