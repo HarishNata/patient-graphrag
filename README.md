@@ -209,9 +209,8 @@ This prototype uses synthetic data only. A real deployment would need:
 
 ## License
 
-TBD. Confirm with your research supervisor and your university's policy before choosing one
-(MIT is a common default for research code).
+MIT License
 
 ## Acknowledgements
 
-Research conducted under the supervision of [Professor Name], [Department / University].
+Research conducted under the supervision of Macarius Donneyong, Department of Pharmacology / The Ohio State University.
